@@ -1,0 +1,225 @@
+Namespace(input='ca1m-val-42897552', skip_n=1, start_n=1, max_n=99999, pinhole=False, camera='rgb', detector='owl', thresh2d=0.1, thresh3d=0.5, labels=['lvisplus'], detector_hw=960, write_name='boxer', skip_viz=True, cache2d=True, cache3d=False, no_sdp=True, no_csv=False, force_cpu=False, gt2d=False, fuse=True, track=False, ckpt='/home/ogo/AER1515_Project/boxer/ckpts/boxernet_hw960in2x6d768-c88128f8.ckpt', force_precision=None, output_dir='/home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1', viz_headless=False)
+==> Created output folder /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552
+==> filtering out: wall: 26
+Found 153 frames in /home/ogo/AER1515_Project/boxer/sample_data/ca1m-val-42897552/42897552
+==> Using device cuda
+==> Using text prompts (lvisplus):
+['aerosol_can', 'air_conditioner', 'airplane', 'alarm_clock', 'alcohol', 'alligator', 'almond', 'ambulance', 'amplifier', 'anklet', 'antenna', 'apple', 'applesauce', 'apricot', 'apron', 'aquarium', 'arctic_(type_of_shoe)', 'armband', 'armchair', 'armoire', 'armor', 'artichoke', 'trash_can', 'ashtray', 'asparagus', 'atomizer', 'avocado', 'award', 'awning', 'ax', 'baboon', 'baby_buggy', 'basketball_backboard', 'backpack', 'handbag', 'suitcase', 'bagel', 'bagpipe', 'baguet', 'bait', 'ball', 'ballet_skirt', 'balloon', 'bamboo', 'banana', 'Band_Aid', 'bandage', 'bandanna', 'banjo', 'banner', 'barbell', 'barge', 'barrel', 'barrette', 'barrow', 'baseball_base', 'baseball', 'baseball_bat', 'baseball_cap', 'baseball_glove', 'basket', 'basketball', 'bass_horn', 'bat_(animal)']
+    ... and 1156 more (total: 1220)
+==> Loading cached 2D BBs from /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/owl_2dbbs.csv
+==> Loaded 135 frames of 2D BBs from cache
+Loading checkpoint from "/home/ogo/AER1515_Project/boxer/ckpts/boxernet_hw960in2x6d768-c88128f8.ckpt"
+==> Loaded checkpoint: 320/320 tensors, 85.81M/85.81M params (100.0%)
+==> Will resize images to 960x960 for boxernet
+==================================================
+  BOXERNET ARCHITECTURE (85.80M params)
+==================================================
+  dino: DinoV3Wrapper (28.70M)
+  head: AleHead (0.12M)
+  input2emb: Linear (0.30M)
+  query2emb: Linear (0.00M)
+  self_attn: AttentionBlockV2 (14.17M)
+  cross_attn: AttentionBlockV2 (42.51M)
+==================================================
+BoxerNet:   0%|          | 0/153 [00:00<?, ?it/s]BoxerNet:   0%|          | 0/153 [00:01<?, ?it/s, 16 2D, 15 3D | load:42ms owl:0ms boxer:1161ms csv:1ms]BoxerNet:   1%|          | 1/153 [00:01<03:03,  1.21s/it, 16 2D, 15 3D | load:42ms owl:0ms boxer:1161ms csv:1ms]BoxerNet:   1%|          | 1/153 [00:01<03:03,  1.21s/it, 18 2D, 15 3D | load:3ms owl:0ms boxer:52ms csv:5ms]   BoxerNet:   1%|          | 1/153 [00:01<03:03,  1.21s/it, 22 2D, 18 3D | load:4ms owl:0ms boxer:28ms csv:1ms]BoxerNet:   1%|          | 1/153 [00:01<03:03,  1.21s/it, 21 2D, 18 3D | load:23ms owl:0ms boxer:40ms csv:6ms]BoxerNet:   3%|▎         | 4/153 [00:01<00:40,  3.67it/s, 21 2D, 18 3D | load:23ms owl:0ms boxer:40ms csv:6ms]BoxerNet:   3%|▎         | 4/153 [00:01<00:40,  3.67it/s, 26 2D, 22 3D | load:5ms owl:0ms boxer:32ms csv:1ms] BoxerNet:   3%|▎         | 4/153 [00:01<00:40,  3.67it/s, 31 2D, 29 3D | load:19ms owl:0ms boxer:40ms csv:1ms]BoxerNet:   3%|▎         | 4/153 [00:01<00:40,  3.67it/s, 31 2D, 27 3D | load:5ms owl:0ms boxer:44ms csv:1ms] BoxerNet:   5%|▍         | 7/153 [00:01<00:22,  6.53it/s, 31 2D, 27 3D | load:5ms owl:0ms boxer:44ms csv:1ms]BoxerNet:   5%|▍         | 7/153 [00:01<00:22,  6.53it/s, 27 2D, 23 3D | load:5ms owl:0ms boxer:44ms csv:1ms]BoxerNet:   5%|▍         | 7/153 [00:01<00:22,  6.53it/s, 17 2D, 13 3D | load:5ms owl:0ms boxer:40ms csv:1ms]BoxerNet:   5%|▍         | 7/153 [00:01<00:22,  6.53it/s, 14 2D, 14 3D | load:9ms owl:0ms boxer:54ms csv:1ms]BoxerNet:   7%|▋         | 10/153 [00:01<00:15,  9.10it/s, 14 2D, 14 3D | load:9ms owl:0ms boxer:54ms csv:1ms]BoxerNet:   7%|▋         | 10/153 [00:01<00:15,  9.10it/s, 15 2D, 14 3D | load:3ms owl:0ms boxer:44ms csv:4ms]BoxerNet:   7%|▋         | 10/153 [00:01<00:15,  9.10it/s, 19 2D, 17 3D | load:3ms owl:0ms boxer:59ms csv:4ms]BoxerNet:   8%|▊         | 12/153 [00:01<00:13, 10.51it/s, 19 2D, 17 3D | load:3ms owl:0ms boxer:59ms csv:4ms]BoxerNet:   8%|▊         | 12/153 [00:01<00:13, 10.51it/s, 19 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:   8%|▊         | 12/153 [00:01<00:13, 10.51it/s, 20 2D, 17 3D | load:5ms owl:0ms boxer:44ms csv:1ms]BoxerNet:   9%|▉         | 14/153 [00:01<00:11, 12.19it/s, 20 2D, 17 3D | load:5ms owl:0ms boxer:44ms csv:1ms]BoxerNet:   9%|▉         | 14/153 [00:01<00:11, 12.19it/s, 17 2D, 15 3D | load:4ms owl:0ms boxer:50ms csv:1ms]BoxerNet:   9%|▉         | 14/153 [00:01<00:11, 12.19it/s, 14 2D, 11 3D | load:3ms owl:0ms boxer:27ms csv:1ms]BoxerNet:   9%|▉         | 14/153 [00:02<00:11, 12.19it/s, 9 2D, 7 3D | load:23ms owl:0ms boxer:42ms csv:5ms] BoxerNet:  11%|█         | 17/153 [00:02<00:09, 14.17it/s, 9 2D, 7 3D | load:23ms owl:0ms boxer:42ms csv:5ms]BoxerNet:  11%|█         | 17/153 [00:02<00:09, 14.17it/s, 9 2D, 7 3D | load:4ms owl:0ms boxer:35ms csv:4ms] BoxerNet:  11%|█         | 17/153 [00:02<00:09, 14.17it/s, 13 2D, 11 3D | load:5ms owl:0ms boxer:33ms csv:5ms]BoxerNet:  11%|█         | 17/153 [00:02<00:09, 14.17it/s, 11 2D, 9 3D | load:9ms owl:0ms boxer:50ms csv:1ms] BoxerNet:  13%|█▎        | 20/153 [00:02<00:08, 15.84it/s, 11 2D, 9 3D | load:9ms owl:0ms boxer:50ms csv:1ms]BoxerNet:  13%|█▎        | 20/153 [00:02<00:08, 15.84it/s, 9 2D, 9 3D | load:3ms owl:0ms boxer:44ms csv:3ms] BoxerNet:  13%|█▎        | 20/153 [00:02<00:08, 15.84it/s, 7 2D, 7 3D | load:3ms owl:0ms boxer:47ms csv:3ms]BoxerNet:  14%|█▍        | 22/153 [00:02<00:07, 16.62it/s, 7 2D, 7 3D | load:3ms owl:0ms boxer:47ms csv:3ms]BoxerNet:  14%|█▍        | 22/153 [00:02<00:07, 16.62it/s, 10 2D, 8 3D | load:4ms owl:0ms boxer:53ms csv:1ms]BoxerNet:  14%|█▍        | 22/153 [00:02<00:07, 16.62it/s, 10 2D, 7 3D | load:3ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  16%|█▌        | 24/153 [00:02<00:07, 17.21it/s, 10 2D, 7 3D | load:3ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  16%|█▌        | 24/153 [00:02<00:07, 17.21it/s, 12 2D, 7 3D | load:4ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  16%|█▌        | 24/153 [00:02<00:07, 17.21it/s, 6 2D, 2 3D | load:3ms owl:0ms boxer:39ms csv:1ms] BoxerNet:  16%|█▌        | 24/153 [00:02<00:07, 17.21it/s, 5 2D, 2 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  18%|█▊        | 27/153 [00:02<00:06, 18.50it/s, 5 2D, 2 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  18%|█▊        | 27/153 [00:02<00:06, 18.50it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:53ms csv:1ms]BoxerNet:  18%|█▊        | 27/153 [00:02<00:06, 18.50it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:52ms csv:1ms]BoxerNet:  19%|█▉        | 29/153 [00:02<00:06, 18.28it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:52ms csv:1ms]BoxerNet:  19%|█▉        | 29/153 [00:02<00:06, 18.28it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:28ms csv:1ms]BoxerNet:  19%|█▉        | 29/153 [00:02<00:06, 18.28it/s, 1 2D, 0 3D | load:16ms owl:0ms boxer:44ms csv:0ms]BoxerNet:  19%|█▉        | 29/153 [00:02<00:06, 18.28it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:47ms csv:1ms] BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 0 dets | load:3ms owl:0ms]                       BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  21%|██        | 32/153 [00:02<00:06, 19.11it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  24%|██▍       | 37/153 [00:02<00:04, 24.84it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  24%|██▍       | 37/153 [00:02<00:04, 24.84it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  24%|██▍       | 37/153 [00:03<00:04, 24.84it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  24%|██▍       | 37/153 [00:03<00:04, 24.84it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  24%|██▍       | 37/153 [00:03<00:04, 24.84it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  27%|██▋       | 41/153 [00:03<00:04, 26.81it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  27%|██▋       | 41/153 [00:03<00:04, 26.81it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  27%|██▋       | 41/153 [00:03<00:04, 26.81it/s, 0 dets | load:30ms owl:0ms]BoxerNet:  27%|██▋       | 41/153 [00:03<00:04, 26.81it/s, 2 2D, 2 3D | load:32ms owl:0ms boxer:44ms csv:2ms]BoxerNet:  29%|██▉       | 44/153 [00:03<00:04, 25.12it/s, 2 2D, 2 3D | load:32ms owl:0ms boxer:44ms csv:2ms]BoxerNet:  29%|██▉       | 44/153 [00:03<00:04, 25.12it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:42ms csv:1ms] BoxerNet:  29%|██▉       | 44/153 [00:03<00:04, 25.12it/s, 0 dets | load:3ms owl:0ms]                       BoxerNet:  29%|██▉       | 44/153 [00:03<00:04, 25.12it/s, 0 dets | load:31ms owl:0ms]BoxerNet:  29%|██▉       | 44/153 [00:03<00:04, 25.12it/s, 0 dets | load:33ms owl:0ms]BoxerNet:  31%|███▏      | 48/153 [00:03<00:03, 27.69it/s, 0 dets | load:33ms owl:0ms]BoxerNet:  31%|███▏      | 48/153 [00:03<00:03, 27.69it/s, 0 dets | load:32ms owl:0ms]BoxerNet:  31%|███▏      | 48/153 [00:03<00:03, 27.69it/s, 0 dets | load:34ms owl:0ms]BoxerNet:  31%|███▏      | 48/153 [00:03<00:03, 27.69it/s, 1 2D, 1 3D | load:33ms owl:0ms boxer:51ms csv:1ms]BoxerNet:  33%|███▎      | 51/153 [00:03<00:04, 24.96it/s, 1 2D, 1 3D | load:33ms owl:0ms boxer:51ms csv:1ms]BoxerNet:  33%|███▎      | 51/153 [00:03<00:04, 24.96it/s, 2 2D, 2 3D | load:4ms owl:0ms boxer:42ms csv:1ms] BoxerNet:  33%|███▎      | 51/153 [00:03<00:04, 24.96it/s, 5 2D, 5 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  33%|███▎      | 51/153 [00:03<00:04, 24.96it/s, 4 2D, 3 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  35%|███▌      | 54/153 [00:03<00:04, 23.79it/s, 4 2D, 3 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  35%|███▌      | 54/153 [00:03<00:04, 23.79it/s, 2 2D, 0 3D | load:3ms owl:0ms boxer:42ms csv:0ms]BoxerNet:  35%|███▌      | 54/153 [00:03<00:04, 23.79it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  35%|███▌      | 54/153 [00:03<00:04, 23.79it/s, 0 dets | load:3ms owl:0ms]                       BoxerNet:  37%|███▋      | 57/153 [00:03<00:03, 25.24it/s, 0 dets | load:3ms owl:0ms]BoxerNet:  37%|███▋      | 57/153 [00:03<00:03, 25.24it/s, 1 2D, 1 3D | load:32ms owl:0ms boxer:51ms csv:1ms]BoxerNet:  37%|███▋      | 57/153 [00:03<00:03, 25.24it/s, 2 2D, 1 3D | load:3ms owl:0ms boxer:44ms csv:1ms] BoxerNet:  37%|███▋      | 57/153 [00:03<00:03, 25.24it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  39%|███▉      | 60/153 [00:03<00:04, 22.13it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  39%|███▉      | 60/153 [00:03<00:04, 22.13it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:39ms csv:1ms]BoxerNet:  39%|███▉      | 60/153 [00:03<00:04, 22.13it/s, 1 2D, 1 3D | load:4ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  39%|███▉      | 60/153 [00:04<00:04, 22.13it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  41%|████      | 63/153 [00:04<00:04, 22.23it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  41%|████      | 63/153 [00:04<00:04, 22.23it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  41%|████      | 63/153 [00:04<00:04, 22.23it/s, 1 2D, 1 3D | load:4ms owl:0ms boxer:39ms csv:1ms]BoxerNet:  41%|████      | 63/153 [00:04<00:04, 22.23it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  43%|████▎     | 66/153 [00:04<00:03, 21.99it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  43%|████▎     | 66/153 [00:04<00:03, 21.99it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:53ms csv:1ms]BoxerNet:  43%|████▎     | 66/153 [00:04<00:03, 21.99it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  43%|████▎     | 66/153 [00:04<00:03, 21.99it/s, 1 2D, 0 3D | load:3ms owl:0ms boxer:41ms csv:0ms]BoxerNet:  45%|████▌     | 69/153 [00:04<00:03, 21.47it/s, 1 2D, 0 3D | load:3ms owl:0ms boxer:41ms csv:0ms]BoxerNet:  45%|████▌     | 69/153 [00:04<00:03, 21.47it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:33ms csv:2ms]BoxerNet:  45%|████▌     | 69/153 [00:04<00:03, 21.47it/s, 5 2D, 4 3D | load:7ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  45%|████▌     | 69/153 [00:04<00:03, 21.47it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  47%|████▋     | 72/153 [00:04<00:03, 21.34it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  47%|████▋     | 72/153 [00:04<00:03, 21.34it/s, 4 2D, 4 3D | load:5ms owl:0ms boxer:39ms csv:3ms]BoxerNet:  47%|████▋     | 72/153 [00:04<00:03, 21.34it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:37ms csv:1ms]BoxerNet:  47%|████▋     | 72/153 [00:04<00:03, 21.34it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  49%|████▉     | 75/153 [00:04<00:03, 21.41it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  49%|████▉     | 75/153 [00:04<00:03, 21.41it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  49%|████▉     | 75/153 [00:04<00:03, 21.41it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  49%|████▉     | 75/153 [00:04<00:03, 21.41it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  51%|█████     | 78/153 [00:04<00:03, 21.34it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  51%|█████     | 78/153 [00:04<00:03, 21.34it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  51%|█████     | 78/153 [00:04<00:03, 21.34it/s, 6 2D, 6 3D | load:3ms owl:0ms boxer:38ms csv:1ms]BoxerNet:  51%|█████     | 78/153 [00:04<00:03, 21.34it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:51ms csv:1ms]BoxerNet:  53%|█████▎    | 81/153 [00:04<00:03, 20.96it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:51ms csv:1ms]BoxerNet:  53%|█████▎    | 81/153 [00:04<00:03, 20.96it/s, 6 2D, 6 3D | load:3ms owl:0ms boxer:27ms csv:2ms]BoxerNet:  53%|█████▎    | 81/153 [00:04<00:03, 20.96it/s, 6 2D, 6 3D | load:22ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  53%|█████▎    | 81/153 [00:05<00:03, 20.96it/s, 6 2D, 6 3D | load:4ms owl:0ms boxer:43ms csv:1ms] BoxerNet:  55%|█████▍    | 84/153 [00:05<00:03, 20.78it/s, 6 2D, 6 3D | load:4ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  55%|█████▍    | 84/153 [00:05<00:03, 20.78it/s, 5 2D, 5 3D | load:3ms owl:0ms boxer:28ms csv:1ms]BoxerNet:  55%|█████▍    | 84/153 [00:05<00:03, 20.78it/s, 3 2D, 3 3D | load:19ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  55%|█████▍    | 84/153 [00:05<00:03, 20.78it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:41ms csv:1ms] BoxerNet:  57%|█████▋    | 87/153 [00:05<00:03, 20.91it/s, 1 2D, 1 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  57%|█████▋    | 87/153 [00:05<00:03, 20.91it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  57%|█████▋    | 87/153 [00:05<00:03, 20.91it/s, 5 2D, 5 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  57%|█████▋    | 87/153 [00:05<00:03, 20.91it/s, 7 2D, 7 3D | load:3ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  59%|█████▉    | 90/153 [00:05<00:02, 21.25it/s, 7 2D, 7 3D | load:3ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  59%|█████▉    | 90/153 [00:05<00:02, 21.25it/s, 6 2D, 6 3D | load:3ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  59%|█████▉    | 90/153 [00:05<00:02, 21.25it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  59%|█████▉    | 90/153 [00:05<00:02, 21.25it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:54ms csv:1ms]BoxerNet:  61%|██████    | 93/153 [00:05<00:02, 20.49it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:54ms csv:1ms]BoxerNet:  61%|██████    | 93/153 [00:05<00:02, 20.49it/s, 4 2D, 4 3D | load:3ms owl:0ms boxer:49ms csv:1ms]BoxerNet:  61%|██████    | 93/153 [00:05<00:02, 20.49it/s, 3 2D, 3 3D | load:3ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  61%|██████    | 93/153 [00:05<00:02, 20.49it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  63%|██████▎   | 96/153 [00:05<00:02, 20.52it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  63%|██████▎   | 96/153 [00:05<00:02, 20.52it/s, 2 2D, 2 3D | load:3ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  63%|██████▎   | 96/153 [00:05<00:02, 20.52it/s, 3 2D, 2 3D | load:3ms owl:0ms boxer:29ms csv:3ms]BoxerNet:  63%|██████▎   | 96/153 [00:05<00:02, 20.52it/s, 3 2D, 3 3D | load:21ms owl:0ms boxer:41ms csv:4ms]BoxerNet:  65%|██████▍   | 99/153 [00:05<00:02, 20.32it/s, 3 2D, 3 3D | load:21ms owl:0ms boxer:41ms csv:4ms]BoxerNet:  65%|██████▍   | 99/153 [00:05<00:02, 20.32it/s, 1 2D, 1 3D | load:5ms owl:0ms boxer:39ms csv:2ms] BoxerNet:  65%|██████▍   | 99/153 [00:05<00:02, 20.32it/s, 0 dets | load:7ms owl:0ms]                       BoxerNet:  65%|██████▍   | 99/153 [00:05<00:02, 20.32it/s, 2 2D, 2 3D | load:34ms owl:0ms boxer:49ms csv:1ms]BoxerNet:  67%|██████▋   | 102/153 [00:05<00:02, 20.70it/s, 2 2D, 2 3D | load:34ms owl:0ms boxer:49ms csv:1ms]BoxerNet:  67%|██████▋   | 102/153 [00:05<00:02, 20.70it/s, 5 2D, 5 3D | load:3ms owl:0ms boxer:44ms csv:1ms] BoxerNet:  67%|██████▋   | 102/153 [00:06<00:02, 20.70it/s, 8 2D, 8 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  67%|██████▋   | 102/153 [00:06<00:02, 20.70it/s, 9 2D, 9 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  69%|██████▊   | 105/153 [00:06<00:02, 21.04it/s, 9 2D, 9 3D | load:3ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  69%|██████▊   | 105/153 [00:06<00:02, 21.04it/s, 15 2D, 15 3D | load:3ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  69%|██████▊   | 105/153 [00:06<00:02, 21.04it/s, 18 2D, 18 3D | load:3ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  69%|██████▊   | 105/153 [00:06<00:02, 21.04it/s, 20 2D, 20 3D | load:3ms owl:0ms boxer:56ms csv:1ms]BoxerNet:  71%|███████   | 108/153 [00:06<00:02, 20.54it/s, 20 2D, 20 3D | load:3ms owl:0ms boxer:56ms csv:1ms]BoxerNet:  71%|███████   | 108/153 [00:06<00:02, 20.54it/s, 18 2D, 18 3D | load:4ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  71%|███████   | 108/153 [00:06<00:02, 20.54it/s, 21 2D, 21 3D | load:3ms owl:0ms boxer:32ms csv:5ms]BoxerNet:  71%|███████   | 108/153 [00:06<00:02, 20.54it/s, 18 2D, 18 3D | load:19ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  73%|███████▎  | 111/153 [00:06<00:02, 20.09it/s, 18 2D, 18 3D | load:19ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  73%|███████▎  | 111/153 [00:06<00:02, 20.09it/s, 16 2D, 15 3D | load:3ms owl:0ms boxer:33ms csv:1ms] BoxerNet:  73%|███████▎  | 111/153 [00:06<00:02, 20.09it/s, 14 2D, 14 3D | load:8ms owl:0ms boxer:38ms csv:5ms]BoxerNet:  73%|███████▎  | 111/153 [00:06<00:02, 20.09it/s, 18 2D, 17 3D | load:5ms owl:0ms boxer:30ms csv:1ms]BoxerNet:  75%|███████▍  | 114/153 [00:06<00:01, 21.13it/s, 18 2D, 17 3D | load:5ms owl:0ms boxer:30ms csv:1ms]BoxerNet:  75%|███████▍  | 114/153 [00:06<00:01, 21.13it/s, 19 2D, 19 3D | load:20ms owl:0ms boxer:52ms csv:1ms]BoxerNet:  75%|███████▍  | 114/153 [00:06<00:01, 21.13it/s, 37 2D, 37 3D | load:5ms owl:0ms boxer:46ms csv:1ms] BoxerNet:  75%|███████▍  | 114/153 [00:06<00:01, 21.13it/s, 46 2D, 46 3D | load:5ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  76%|███████▋  | 117/153 [00:06<00:01, 19.62it/s, 46 2D, 46 3D | load:5ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  76%|███████▋  | 117/153 [00:06<00:01, 19.62it/s, 44 2D, 44 3D | load:3ms owl:0ms boxer:47ms csv:1ms]BoxerNet:  76%|███████▋  | 117/153 [00:06<00:01, 19.62it/s, 49 2D, 49 3D | load:5ms owl:0ms boxer:52ms csv:1ms]BoxerNet:  78%|███████▊  | 119/153 [00:06<00:01, 19.27it/s, 49 2D, 49 3D | load:5ms owl:0ms boxer:52ms csv:1ms]BoxerNet:  78%|███████▊  | 119/153 [00:06<00:01, 19.27it/s, 41 2D, 41 3D | load:3ms owl:0ms boxer:50ms csv:1ms]BoxerNet:  78%|███████▊  | 119/153 [00:06<00:01, 19.27it/s, 47 2D, 47 3D | load:5ms owl:0ms boxer:51ms csv:2ms]BoxerNet:  79%|███████▉  | 121/153 [00:06<00:01, 18.86it/s, 47 2D, 47 3D | load:5ms owl:0ms boxer:51ms csv:2ms]BoxerNet:  79%|███████▉  | 121/153 [00:06<00:01, 18.86it/s, 35 2D, 35 3D | load:3ms owl:0ms boxer:50ms csv:1ms]BoxerNet:  79%|███████▉  | 121/153 [00:06<00:01, 18.86it/s, 36 2D, 36 3D | load:5ms owl:0ms boxer:53ms csv:1ms]BoxerNet:  80%|████████  | 123/153 [00:06<00:01, 18.47it/s, 36 2D, 36 3D | load:5ms owl:0ms boxer:53ms csv:1ms]BoxerNet:  80%|████████  | 123/153 [00:07<00:01, 18.47it/s, 33 2D, 32 3D | load:4ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  80%|████████  | 123/153 [00:07<00:01, 18.47it/s, 28 2D, 28 3D | load:4ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  80%|████████  | 123/153 [00:07<00:01, 18.47it/s, 27 2D, 27 3D | load:12ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  82%|████████▏ | 126/153 [00:07<00:01, 18.72it/s, 27 2D, 27 3D | load:12ms owl:0ms boxer:46ms csv:1ms]BoxerNet:  82%|████████▏ | 126/153 [00:07<00:01, 18.72it/s, 28 2D, 28 3D | load:5ms owl:0ms boxer:53ms csv:1ms] BoxerNet:  82%|████████▏ | 126/153 [00:07<00:01, 18.72it/s, 28 2D, 26 3D | load:4ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  84%|████████▎ | 128/153 [00:07<00:01, 18.60it/s, 28 2D, 26 3D | load:4ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  84%|████████▎ | 128/153 [00:07<00:01, 18.60it/s, 26 2D, 24 3D | load:5ms owl:0ms boxer:43ms csv:1ms]BoxerNet:  84%|████████▎ | 128/153 [00:07<00:01, 18.60it/s, 18 2D, 16 3D | load:5ms owl:0ms boxer:41ms csv:1ms]BoxerNet:  84%|████████▎ | 128/153 [00:07<00:01, 18.60it/s, 18 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  86%|████████▌ | 131/153 [00:07<00:01, 19.31it/s, 18 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  86%|████████▌ | 131/153 [00:07<00:01, 19.31it/s, 19 2D, 19 3D | load:4ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  86%|████████▌ | 131/153 [00:07<00:01, 19.31it/s, 15 2D, 15 3D | load:5ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  86%|████████▌ | 131/153 [00:07<00:01, 19.31it/s, 20 2D, 20 3D | load:3ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  88%|████████▊ | 134/153 [00:07<00:00, 19.61it/s, 20 2D, 20 3D | load:3ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  88%|████████▊ | 134/153 [00:07<00:00, 19.61it/s, 22 2D, 22 3D | load:5ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  88%|████████▊ | 134/153 [00:07<00:00, 19.61it/s, 18 2D, 18 3D | load:4ms owl:0ms boxer:24ms csv:3ms]BoxerNet:  88%|████████▊ | 134/153 [00:07<00:00, 19.61it/s, 18 2D, 18 3D | load:23ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  90%|████████▉ | 137/153 [00:07<00:00, 19.46it/s, 18 2D, 18 3D | load:23ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  90%|████████▉ | 137/153 [00:07<00:00, 19.46it/s, 15 2D, 14 3D | load:3ms owl:0ms boxer:39ms csv:1ms] BoxerNet:  90%|████████▉ | 137/153 [00:07<00:00, 19.46it/s, 17 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  90%|████████▉ | 137/153 [00:07<00:00, 19.46it/s, 18 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  92%|█████████▏| 140/153 [00:07<00:00, 19.98it/s, 18 2D, 16 3D | load:3ms owl:0ms boxer:45ms csv:1ms]BoxerNet:  92%|█████████▏| 140/153 [00:07<00:00, 19.98it/s, 26 2D, 25 3D | load:3ms owl:0ms boxer:40ms csv:1ms]BoxerNet:  92%|█████████▏| 140/153 [00:07<00:00, 19.98it/s, 24 2D, 24 3D | load:13ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  93%|█████████▎| 142/153 [00:07<00:00, 19.95it/s, 24 2D, 24 3D | load:13ms owl:0ms boxer:42ms csv:1ms]BoxerNet:  93%|█████████▎| 142/153 [00:08<00:00, 19.95it/s, 24 2D, 21 3D | load:5ms owl:0ms boxer:49ms csv:1ms] BoxerNet:  93%|█████████▎| 142/153 [00:08<00:00, 19.95it/s, 28 2D, 26 3D | load:4ms owl:0ms boxer:44ms csv:2ms]BoxerNet:  94%|█████████▍| 144/153 [00:08<00:00, 19.66it/s, 28 2D, 26 3D | load:4ms owl:0ms boxer:44ms csv:2ms]BoxerNet:  94%|█████████▍| 144/153 [00:08<00:00, 19.66it/s, 36 2D, 35 3D | load:6ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  94%|█████████▍| 144/153 [00:08<00:00, 19.66it/s, 37 2D, 35 3D | load:5ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  95%|█████████▌| 146/153 [00:08<00:00, 19.44it/s, 37 2D, 35 3D | load:5ms owl:0ms boxer:48ms csv:1ms]BoxerNet:  95%|█████████▌| 146/153 [00:08<00:00, 19.44it/s, 58 2D, 57 3D | load:5ms owl:0ms boxer:44ms csv:1ms]BoxerNet:  95%|█████████▌| 146/153 [00:08<00:00, 19.44it/s, 61 2D, 59 3D | load:4ms owl:0ms boxer:50ms csv:2ms]BoxerNet:  97%|█████████▋| 148/153 [00:08<00:00, 19.21it/s, 61 2D, 59 3D | load:4ms owl:0ms boxer:50ms csv:2ms]BoxerNet:  97%|█████████▋| 148/153 [00:08<00:00, 19.21it/s, 62 2D, 62 3D | load:3ms owl:0ms boxer:45ms csv:2ms]BoxerNet:  97%|█████████▋| 148/153 [00:08<00:00, 19.21it/s, 72 2D, 70 3D | load:5ms owl:0ms boxer:47ms csv:2ms]BoxerNet:  98%|█████████▊| 150/153 [00:08<00:00, 19.20it/s, 72 2D, 70 3D | load:5ms owl:0ms boxer:47ms csv:2ms]BoxerNet:  98%|█████████▊| 150/153 [00:08<00:00, 19.20it/s, 65 2D, 65 3D | load:4ms owl:0ms boxer:48ms csv:2ms]BoxerNet:  98%|█████████▊| 150/153 [00:08<00:00, 19.20it/s, 65 2D, 64 3D | load:4ms owl:0ms boxer:45ms csv:2ms]BoxerNet:  99%|█████████▉| 152/153 [00:08<00:00, 19.11it/s, 65 2D, 64 3D | load:4ms owl:0ms boxer:45ms csv:2ms]BoxerNet:  99%|█████████▉| 152/153 [00:08<00:00, 19.11it/s, 68 2D, 67 3D | load:4ms owl:0ms boxer:31ms csv:2ms]BoxerNet: 100%|██████████| 153/153 [00:08<00:00, 17.95it/s, 68 2D, 67 3D | load:4ms owl:0ms boxer:31ms csv:2ms]
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Removing SDP inputs
+==> Saved 3D BBs to /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/boxer_3dbbs.csv
+==> Saved 2D BBs to /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/owl_2dbbs.csv
+
+==> Running fusion on /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/boxer_3dbbs.csv
+==> Loading OBBs from /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/boxer_3dbbs.csv
+==> Loaded 2013 OBBs from 132 timestamps
+
+============================================================
+FUSING 2013 OBBs
+============================================================
+Filtered 1466 detections below conf_threshold=0.55 (2013 -> 547)
+
+============================================================
+FUSION PERFORMANCE BREAKDOWN (547 detections)
+============================================================
+
+[1/4] Computing 3D IoU matrix...
+
+[IoU MC2D] Computing for 547x547 = 299,209 box pairs
+  [IoU MC2D] Distance check: 0.039s
+  [IoU MC2D] Eliminated 265,150/299,209 pairs (88.6%)
+  [IoU MC2D] Computing IoU for 34,059 candidate pairs...
+  [IoU MC2D] 2D sampling: 0.001s (64 samples/box)
+  [IoU MC2D] Compute: 0.028s, Total: 0.220s
+  ✓ IoU matrix: 0.220s
+
+[2/4] Clustering detections...
+Found 134 clusters from similarity graph
+  ✓ Found 134 clusters: 0.002s
+
+[3/4] Fusing clusters...
+  ✓ Fused 134 instances: 0.153s
+
+[4/4] Filtering by minimum detections...
+  ✓ 40 instances after filtering: 0.000s
+
+============================================================
+TIMING SUMMARY:
+  1. IoU computation:      0.220s ( 58.7%)
+  2. Clustering:           0.002s (  0.4%)
+  3. Fusion:               0.153s ( 40.8%)
+  4. Filtering:            0.000s (  0.0%)
+  ----------------------------------
+  TOTAL:                   0.375s
+============================================================
+
+==> Fused into 40 static instances
+==> Saved 40 fused OBBs to /home/ogo/AER1515_Project/results/ca1m/owl_rgb_t0.1/ca1m-val-42897552/boxer_3dbbs_fused.csv

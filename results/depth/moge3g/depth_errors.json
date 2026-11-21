@@ -1,0 +1,110 @@
+{
+  "ca1m-val-45662921": {
+    "abs_rel": 0.07005375528765538,
+    "abs_err_m": 0.163723225086632,
+    "scale": 0.9839531415884716,
+    "delta1": 0.9603584099096,
+    "frames": 1135,
+    "seconds": 951.8,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-45261179": {
+    "abs_rel": 0.07832434553586479,
+    "abs_err_m": 0.09632791426431919,
+    "scale": 1.0293177200215204,
+    "delta1": 0.9361187889462427,
+    "frames": 280,
+    "seconds": 227.8,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-47115543": {
+    "abs_rel": 0.14813730822876095,
+    "abs_err_m": 0.3819796985760331,
+    "scale": 0.8799735125473568,
+    "delta1": 0.7704288446335567,
+    "frames": 700,
+    "seconds": 574.9,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-45261143": {
+    "abs_rel": 0.06977000630136128,
+    "abs_err_m": 0.1416738578668711,
+    "scale": 0.9722542973178806,
+    "delta1": 0.9500421697443182,
+    "frames": 660,
+    "seconds": 536.3,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-45261615": {
+    "abs_rel": 0.04888799071714685,
+    "abs_err_m": 0.1014815021673052,
+    "scale": 0.9985621497898028,
+    "delta1": 0.990077898769305,
+    "frames": 518,
+    "seconds": 421.4,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-42897545": {
+    "abs_rel": 0.055006452027096676,
+    "abs_err_m": 0.06413156605923354,
+    "scale": 1.0100559076266502,
+    "delta1": 0.9705382997123756,
+    "frames": 335,
+    "seconds": 274.2,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-45261133": {
+    "abs_rel": 0.05013402038209619,
+    "abs_err_m": 0.06851465420344813,
+    "scale": 1.0251122736814302,
+    "delta1": 0.9812719107118175,
+    "frames": 1432,
+    "seconds": 1180.1,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-42897552": {
+    "abs_rel": 0.05840267038408231,
+    "abs_err_m": 0.09343009172370295,
+    "scale": 1.0155632244302082,
+    "delta1": 0.9811104118049919,
+    "frames": 154,
+    "seconds": 124.6,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-45663113": {
+    "abs_rel": 0.054424563973891796,
+    "abs_err_m": 0.0986367296114641,
+    "scale": 0.9860057134652939,
+    "delta1": 0.9757508007644273,
+    "frames": 387,
+    "seconds": 314.6,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ca1m-val-42897521": {
+    "abs_rel": 0.057709704357275064,
+    "abs_err_m": 0.08140606078065853,
+    "scale": 1.0144453969102867,
+    "delta1": 0.9691372030053739,
+    "frames": 566,
+    "seconds": 459.2,
+    "model": "Ruicheng/moge-3-vitg",
+    "params_m": 1251
+  },
+  "ALL": {
+    "abs_rel": 0.06963664940676922,
+    "abs_err_m": 0.13693678743659468,
+    "scale": 0.9888773817422228,
+    "delta1": 0.9467907179742817,
+    "frames": 6167,
+    "seconds": 5064.9
+  }
+}

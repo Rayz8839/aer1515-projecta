@@ -1,16 +1,26 @@
 #!/usr/bin/env python3
-"""Predict metric depth for every CA-1M frame with Depth Anything 3 (DA3METRIC-LARGE).
+"""Predict metric depth for every CA-1M frame with Depth Anything 3.
+
+Two modes:
+  * single image (default, DA3METRIC-LARGE): each frame on its own, no pose.
+    Output is converted to metres with DA3's rule depth_m = focal_px * output / 300,
+    focal length taken at DA3's processing resolution.
+  * multi-view (--chunk N, DA3NESTED-GIANT-LARGE-1.1): N consecutive frames at once,
+    with the iPad's ARKit camera poses and intrinsics (--poses). Output is already in
+    metres; DA3 fits its predicted poses to the given ones and takes the metric
+    scale from them (library default, align_to_input_ext_scale=True).
 
 Runs in its own env (.venv-da3). For each frame it:
-  1. predicts depth from the single colour image (no other frames, no pose),
-  2. converts to metres: depth_m = focal_px * output / 300, with the focal length
-     taken at DA3's processing resolution (same as DA3's own apply_metric_scaling),
+  1. predicts depth (one of the modes above),
+  2. converts to metres if needed,
   3. saves it like CA-1M's LiDAR depth: uint16 PNG in millimetres,
      results/depth/da3metric/<seq>/<frame>.png,
   4. compares it with the iPad LiDAR depth (on pixels where LiDAR is valid).
 
     .venv-da3/bin/python ca1m_eval/da3_depth.py                 # all 10 sequences
     .venv-da3/bin/python ca1m_eval/da3_depth.py --seqs ca1m-val-42897552 --max_frames 5
+    .venv-da3/bin/python ca1m_eval/da3_depth.py --model depth-anything/DA3NESTED-GIANT-LARGE-1.1 \
+        --name da3nested --chunk 16 --poses                    # multi-view with ARKit poses
 """
 
 import argparse
@@ -54,7 +64,10 @@ def main():
     ap.add_argument("--name", default="da3metric", help="output folder under results/depth/")
     ap.add_argument("--max_frames", type=int, default=None)
     ap.add_argument("--process_res", type=int, default=504)
+    ap.add_argument("--chunk", type=int, default=1, help="frames per multi-view call (1 = single image)")
+    ap.add_argument("--poses", action="store_true", help="give DA3 the ARKit poses + intrinsics (multi-view)")
     args = ap.parse_args()
+    focal_rule = "METRIC" in args.model.upper() and "NESTED" not in args.model.upper()
 
     from depth_anything_3.api import DepthAnything3
 
@@ -68,27 +81,37 @@ def main():
         tags = tags[: args.max_frames] if args.max_frames else tags
         os.makedirs(os.path.join(out_root, seq), exist_ok=True)
         errs, t0 = [], time.time()
-        for tag in tags:
-            wide = os.path.join(data_dir, tag + ".wide")
-            img = np.array(Image.open(os.path.join(wide, "image.png")).convert("RGB"))
-            H, W = img.shape[:2]
-            K = np.array(json.load(open(os.path.join(wide, "image", "K.json"))))
+        for i0 in range(0, len(tags), args.chunk):
+            chunk = tags[i0:i0 + args.chunk]
+            imgs, Ks, w2cs = [], [], []
+            for tag in chunk:
+                wide = os.path.join(data_dir, tag + ".wide")
+                imgs.append(np.array(Image.open(os.path.join(wide, "image.png")).convert("RGB")))
+                Ks.append(np.array(json.load(open(os.path.join(wide, "image", "K.json"))), dtype=np.float64))
+                c2w = np.array(json.load(open(os.path.join(data_dir, tag + ".gt", "RT.json"))), dtype=np.float64)
+                w2cs.append(np.linalg.inv(c2w))                    # RT.json is camera-to-world
+            H, W = imgs[0].shape[:2]
+            kw = dict(extrinsics=np.stack(w2cs).astype(np.float32), intrinsics=np.stack(Ks).astype(np.float32)) \
+                if args.poses else {}
             with torch.no_grad():
-                pred = model.inference([img], process_res=args.process_res)
-            raw = pred.depth[0]                                   # (h, w) at processing res
-            h, w = raw.shape
-            # focal length rescaled to DA3's processing resolution
-            f_proc = 0.5 * (K[0, 0] * w / W + K[1, 1] * h / H)
-            depth_m = raw * f_proc / 300.0
-            cv2.imwrite(os.path.join(out_root, seq, tag + ".png"),
-                        np.clip(depth_m * 1000.0, 0, 65535).astype(np.uint16))
-
-            lidar = np.array(Image.open(os.path.join(wide, "depth.png"))).astype(np.float32) / 1000.0
-            d_at_lidar = cv2.resize(depth_m, (lidar.shape[1], lidar.shape[0]), interpolation=cv2.INTER_LINEAR)
-            errs.append(depth_errors(d_at_lidar, lidar))
+                pred = model.inference(imgs, process_res=args.process_res, **kw)
+            for j, tag in enumerate(chunk):
+                raw = pred.depth[j]                               # (h, w) at processing res
+                h, w = raw.shape
+                if focal_rule:                                    # DA3METRIC: focal length at processing res
+                    K = Ks[j]
+                    f_proc = 0.5 * (K[0, 0] * w / W + K[1, 1] * h / H)
+                    depth_m = raw * f_proc / 300.0
+                else:                                             # nested / pose-aligned: already metres
+                    depth_m = raw
+                cv2.imwrite(os.path.join(out_root, seq, tag + ".png"),
+                            np.clip(depth_m * 1000.0, 0, 65535).astype(np.uint16))
+                lidar = np.array(Image.open(os.path.join(data_dir, tag + ".wide", "depth.png"))).astype(np.float32) / 1000.0
+                d_at_lidar = cv2.resize(depth_m, (lidar.shape[1], lidar.shape[0]), interpolation=cv2.INTER_LINEAR)
+                errs.append(depth_errors(d_at_lidar, lidar))
         dt = time.time() - t0
         agg = {k: float(np.mean([e[k] for e in errs])) for k in ("abs_rel", "abs_err_m", "scale", "delta1")}
-        agg.update(frames=len(tags), seconds=round(dt, 1), proc_hw=[int(h), int(w)])
+        agg.update(frames=len(tags), seconds=round(dt, 1), proc_hw=[int(h), int(w)], model=args.model, chunk=args.chunk, poses=args.poses)
         summary[seq] = agg
         print(f"{seq}: {len(tags)} frames in {dt:.0f}s | AbsRel {agg['abs_rel']:.3f} | "
               f"mean err {agg['abs_err_m']:.3f} m | scale {agg['scale']:.3f} | within 25%: {agg['delta1']:.1%}",
