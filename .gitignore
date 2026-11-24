@@ -39,3 +39,7 @@ results/**
 !results/report/paper/*.pdf
 !results/report/paper/*.png
 !results/report/viz/*/ca1m-val-42897552/boxer_viz_current.jpg
+
+# 2D detector weights and outputs
+ckpts_det/
+!results/det2d/*/summary.json

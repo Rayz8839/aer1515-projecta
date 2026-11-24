@@ -1,0 +1,19 @@
+==> filtering out: wall: 49
+==> filtering out: wall: 27
+==> filtering out: floor: 12
+==> filtering out: wall: 33
+==> filtering out: wall: 32
+==> filtering out: wall: 31
+==> filtering out: wall: 38
+==> filtering out: wall: 26
+==> filtering out: floor: 17
+==> filtering out: wall: 42
+==> filtering out: wall: 39
+
+/home/ogo/AER1515_Project/results/ca1m/owl_rgbd_yoloworld  (10 seqs, 6156 GT/pred frames, 6124 frames with preds)
+               all   small  medium   large   AP@0.25
+per_frame    0.213   0.100   0.294   0.371   0.225
+per_scene    0.269   0.206   0.294   0.447   0.306
+per_frame: 65,219 true objects, 122,929 predicted boxes; found (recall) at IoU 0.05: 55.0%, at 0.25: 40.0%
+per_scene: 887 true objects, 687 predicted boxes; found (recall) at IoU 0.05: 50.6%, at 0.25: 42.2%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_yoloworld/metrics.json

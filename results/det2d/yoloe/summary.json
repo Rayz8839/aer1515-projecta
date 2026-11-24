@@ -1,0 +1,51 @@
+{
+  "detector": "yoloe",
+  "raw_from": "yoloe",
+  "thresh": 0.019,
+  "size_filter": true,
+  "boxes_per_frame": 21.98,
+  "frames": 6167,
+  "detector_fps": 47.73,
+  "timing": {
+    "ca1m-val-45662921": {
+      "frames": 1135,
+      "seconds": 24.9
+    },
+    "ca1m-val-45261179": {
+      "frames": 280,
+      "seconds": 5.8
+    },
+    "ca1m-val-47115543": {
+      "frames": 700,
+      "seconds": 14.8
+    },
+    "ca1m-val-45261143": {
+      "frames": 660,
+      "seconds": 13.5
+    },
+    "ca1m-val-45261615": {
+      "frames": 518,
+      "seconds": 10.5
+    },
+    "ca1m-val-42897545": {
+      "frames": 335,
+      "seconds": 6.8
+    },
+    "ca1m-val-45261133": {
+      "frames": 1432,
+      "seconds": 29.6
+    },
+    "ca1m-val-42897552": {
+      "frames": 154,
+      "seconds": 3.1
+    },
+    "ca1m-val-45663113": {
+      "frames": 387,
+      "seconds": 8.3
+    },
+    "ca1m-val-42897521": {
+      "frames": 566,
+      "seconds": 11.9
+    }
+  }
+}
