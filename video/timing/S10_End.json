@@ -1,0 +1,14 @@
+{
+ "_note": "no voice-over; beats are fixed frames (no cues needed)",
+ "beats": {
+  "title": 10,
+  "subtitle": 28,
+  "team": 44,
+  "credits": 62
+ },
+ "length": 105,
+ "est_words": 0,
+ "vo": "",
+ "cues": {},
+ "_note_v4": "end card shortened 150 -> 120 frames (v4) so the video totals 8982 frames = 4:59.4"
+}

@@ -1,0 +1,266 @@
+[
+{
+"word": "Our",
+"start": 3.07,
+"end": 3.19,
+"score": 0.938
+},
+{
+"word": "best",
+"start": 3.27,
+"end": 3.55,
+"score": 0.931
+},
+{
+"word": "Cambria",
+"start": 3.791,
+"end": 4.211,
+"score": 0.73
+},
+{
+"word": "Plus",
+"start": 4.231,
+"end": 4.551,
+"score": 0.755
+},
+{
+"word": "IMU",
+"start": 4.811,
+"end": 5.211,
+"score": 0.841
+},
+{
+"word": "pipeline",
+"start": 5.252,
+"end": 5.832,
+"score": 0.65
+},
+{
+"word": "is",
+"start": 5.952,
+"end": 6.052,
+"score": 0.636
+},
+{
+"word": "YOLO",
+"start": 6.152,
+"end": 6.612,
+"score": 0.832
+},
+{
+"word": "E-boxes,",
+"start": 6.853,
+"end": 7.473,
+"score": 0.944
+},
+{
+"word": "DH3",
+"start": 8.053,
+"end": 8.193,
+"score": 0.69
+},
+{
+"word": "nested",
+"start": 8.874,
+"end": 9.374,
+"score": 0.733
+},
+{
+"word": "depth",
+"start": 9.574,
+"end": 9.835,
+"score": 0.849
+},
+{
+"word": "and",
+"start": 10.115,
+"end": 10.215,
+"score": 0.869
+},
+{
+"word": "boxer",
+"start": 10.295,
+"end": 10.675,
+"score": 0.726
+},
+{
+"word": "fusion.",
+"start": 10.715,
+"end": 11.095,
+"score": 0.822
+},
+{
+"word": "It",
+"start": 11.736,
+"end": 11.816,
+"score": 0.808
+},
+{
+"word": "reaches",
+"start": 11.896,
+"end": 12.276,
+"score": 0.792
+},
+{
+"word": "0.188,",
+"start": 12.296,
+"end": 13.097,
+"score": 0.874
+},
+{
+"word": "89%",
+"start": 14.658,
+"end": 15.218,
+"score": 0.583
+},
+{
+"word": "better",
+"start": 15.298,
+"end": 15.618,
+"score": 0.926
+},
+{
+"word": "than",
+"start": 15.638,
+"end": 15.979,
+"score": 0.658
+},
+{
+"word": "node",
+"start": 16.059,
+"end": 16.259,
+"score": 0.476
+},
+{
+"word": "depth,",
+"start": 16.319,
+"end": 17.179,
+"score": 0.887
+},
+{
+"word": "87%",
+"start": 17.219,
+"end": 17.52,
+"score": 0.757
+},
+{
+"word": "of",
+"start": 18.04,
+"end": 18.12,
+"score": 0.978
+},
+{
+"word": "litter,",
+"start": 18.24,
+"end": 18.56,
+"score": 0.668
+},
+{
+"word": "closing",
+"start": 19.061,
+"end": 19.421,
+"score": 0.876
+},
+{
+"word": "76%",
+"start": 19.481,
+"end": 20.081,
+"score": 0.756
+},
+{
+"word": "of",
+"start": 20.602,
+"end": 20.682,
+"score": 0.863
+},
+{
+"word": "the",
+"start": 20.702,
+"end": 20.802,
+"score": 0.839
+},
+{
+"word": "gap.",
+"start": 20.822,
+"end": 21.102,
+"score": 0.932
+},
+{
+"word": "Even",
+"start": 21.883,
+"end": 22.063,
+"score": 0.851
+},
+{
+"word": "with",
+"start": 22.083,
+"end": 22.203,
+"score": 0.876
+},
+{
+"word": "the",
+"start": 22.243,
+"end": 22.323,
+"score": 0.885
+},
+{
+"word": "same",
+"start": 22.383,
+"end": 22.643,
+"score": 0.832
+},
+{
+"word": "YOLO",
+"start": 22.723,
+"end": 23.063,
+"score": 0.793
+},
+{
+"word": "E-boxes",
+"start": 23.143,
+"end": 23.684,
+"score": 0.878
+},
+{
+"word": "on",
+"start": 23.824,
+"end": 23.884,
+"score": 0.994
+},
+{
+"word": "every",
+"start": 24.084,
+"end": 24.384,
+"score": 0.956
+},
+{
+"word": "row,",
+"start": 24.484,
+"end": 24.704,
+"score": 0.978
+},
+{
+"word": "depth",
+"start": 25.165,
+"end": 25.405,
+"score": 0.892
+},
+{
+"word": "alone",
+"start": 25.585,
+"end": 25.825,
+"score": 0.967
+},
+{
+"word": "closes",
+"start": 25.905,
+"end": 26.265,
+"score": 0.794
+},
+{
+"word": "55%.",
+"start": 26.285,
+"end": 26.405,
+"score": 0.947
+}
+]

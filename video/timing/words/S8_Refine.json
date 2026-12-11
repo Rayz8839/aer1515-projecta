@@ -1,0 +1,350 @@
+[
+{
+"word": "We",
+"start": 0.111,
+"end": 0.231,
+"score": 0.584
+},
+{
+"word": "also",
+"start": 0.291,
+"end": 0.592,
+"score": 0.911
+},
+{
+"word": "tried",
+"start": 0.632,
+"end": 0.912,
+"score": 0.78
+},
+{
+"word": "replacing",
+"start": 0.972,
+"end": 1.513,
+"score": 0.927
+},
+{
+"word": "the",
+"start": 1.573,
+"end": 1.673,
+"score": 0.922
+},
+{
+"word": "averaging",
+"start": 1.833,
+"end": 2.333,
+"score": 0.857
+},
+{
+"word": "with",
+"start": 2.514,
+"end": 2.654,
+"score": 0.859
+},
+{
+"word": "multi-view",
+"start": 2.714,
+"end": 3.194,
+"score": 0.603
+},
+{
+"word": "refinement,",
+"start": 3.254,
+"end": 3.835,
+"score": 0.934
+},
+{
+"word": "fitting",
+"start": 4.155,
+"end": 4.415,
+"score": 0.855
+},
+{
+"word": "each",
+"start": 4.455,
+"end": 4.636,
+"score": 0.915
+},
+{
+"word": "box",
+"start": 4.736,
+"end": 5.036,
+"score": 0.989
+},
+{
+"word": "to",
+"start": 5.276,
+"end": 5.396,
+"score": 0.99
+},
+{
+"word": "every",
+"start": 5.497,
+"end": 5.737,
+"score": 0.896
+},
+{
+"word": "frame's",
+"start": 5.857,
+"end": 6.237,
+"score": 0.759
+},
+{
+"word": "2D",
+"start": 6.377,
+"end": 6.758,
+"score": 0.773
+},
+{
+"word": "detections",
+"start": 6.818,
+"end": 7.418,
+"score": 0.886
+},
+{
+"word": "and",
+"start": 7.819,
+"end": 7.919,
+"score": 0.945
+},
+{
+"word": "depth",
+"start": 7.979,
+"end": 8.199,
+"score": 0.691
+},
+{
+"word": "points",
+"start": 8.259,
+"end": 8.56,
+"score": 0.688
+},
+{
+"word": "with",
+"start": 8.98,
+"end": 9.18,
+"score": 0.591
+},
+{
+"word": "Levenberg",
+"start": 9.24,
+"end": 9.881,
+"score": 0.792
+},
+{
+"word": "Marquardt.",
+"start": 10.341,
+"end": 10.922,
+"score": 0.712
+},
+{
+"word": "At",
+"start": 11.302,
+"end": 11.403,
+"score": 0.796
+},
+{
+"word": "best,",
+"start": 11.503,
+"end": 11.823,
+"score": 0.929
+},
+{
+"word": "it",
+"start": 11.963,
+"end": 12.043,
+"score": 0.951
+},
+{
+"word": "dies",
+"start": 12.123,
+"end": 12.964,
+"score": 0.714
+},
+{
+"word": "0.173",
+"start": 13.124,
+"end": 13.825,
+"score": 0.777
+},
+{
+"word": "against",
+"start": 14.285,
+"end": 14.966,
+"score": 0.537
+},
+{
+"word": "0.175",
+"start": 15.146,
+"end": 16.147,
+"score": 0.749
+},
+{
+"word": "per",
+"start": 16.488,
+"end": 16.608,
+"score": 0.697
+},
+{
+"word": "scene.",
+"start": 16.728,
+"end": 17.008,
+"score": 0.855
+},
+{
+"word": "The",
+"start": 17.489,
+"end": 17.609,
+"score": 0.924
+},
+{
+"word": "evidence",
+"start": 17.709,
+"end": 18.049,
+"score": 0.945
+},
+{
+"word": "is",
+"start": 18.089,
+"end": 18.169,
+"score": 0.31
+},
+{
+"word": "biased.",
+"start": 18.209,
+"end": 18.65,
+"score": 0.706
+},
+{
+"word": "2D",
+"start": 19.09,
+"end": 19.291,
+"score": 0.61
+},
+{
+"word": "boxers",
+"start": 19.331,
+"end": 19.711,
+"score": 0.688
+},
+{
+"word": "often",
+"start": 19.791,
+"end": 20.031,
+"score": 0.933
+},
+{
+"word": "cut",
+"start": 20.151,
+"end": 20.352,
+"score": 0.803
+},
+{
+"word": "objects",
+"start": 20.472,
+"end": 20.832,
+"score": 0.784
+},
+{
+"word": "off,",
+"start": 21.052,
+"end": 21.192,
+"score": 0.813
+},
+{
+"word": "and",
+"start": 21.733,
+"end": 21.873,
+"score": 0.731
+},
+{
+"word": "depth",
+"start": 21.973,
+"end": 22.254,
+"score": 0.73
+},
+{
+"word": "sees",
+"start": 22.414,
+"end": 22.694,
+"score": 0.73
+},
+{
+"word": "on",
+"start": 22.774,
+"end": 22.834,
+"score": 0.989
+},
+{
+"word": "the",
+"start": 22.854,
+"end": 22.914,
+"score": 0.243
+},
+{
+"word": "front",
+"start": 22.994,
+"end": 23.235,
+"score": 0.939
+},
+{
+"word": "faces",
+"start": 23.275,
+"end": 23.775,
+"score": 0.844
+},
+{
+"word": "and",
+"start": 24.095,
+"end": 24.196,
+"score": 0.882
+},
+{
+"word": "clutter.",
+"start": 24.276,
+"end": 24.656,
+"score": 0.785
+},
+{
+"word": "Boxer",
+"start": 25.036,
+"end": 25.397,
+"score": 0.667
+},
+{
+"word": "nets",
+"start": 25.437,
+"end": 25.677,
+"score": 0.813
+},
+{
+"word": "averaged",
+"start": 25.897,
+"end": 26.278,
+"score": 0.858
+},
+{
+"word": "cases",
+"start": 26.598,
+"end": 26.918,
+"score": 0.654
+},
+{
+"word": "are",
+"start": 27.098,
+"end": 27.239,
+"score": 0.875
+},
+{
+"word": "simply",
+"start": 27.359,
+"end": 27.879,
+"score": 0.882
+},
+{
+"word": "better.",
+"start": 28.059,
+"end": 28.36,
+"score": 0.998
+}
+]

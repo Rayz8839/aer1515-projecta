@@ -195,6 +195,7 @@ def main():
     ap.add_argument("--json", default=None, help="write full results here")
     ap.add_argument("--iou", choices=["exact7", "mc9"], default="exact7",
                     help="exact7 = yaw-only analytic (paper-consistent); mc9 = full-rotation sampled")
+    ap.add_argument("--scene_only", action="store_true", help="skip per-frame scoring (e.g. for run_refine.py outputs)")
     args = ap.parse_args()
     global IOU_MODE
     IOU_MODE = args.iou
@@ -207,10 +208,10 @@ def main():
         if not os.path.exists(csv):
             missing.append(seq)
             continue
-        preds = read_obb_csv(csv)
+        preds = {} if args.scene_only else read_obb_csv(csv)
         n_frames_pred += len(preds)
         # Per frame. Frames with no predictions still contribute their GT (as misses).
-        for t, gidx in frames.items():
+        for t, gidx in ({} if args.scene_only else frames).items():
             g = gt[gidx]
             p = preds.get(t)
             if p is None or len(p) == 0:

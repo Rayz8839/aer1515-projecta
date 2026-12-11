@@ -1,0 +1,39 @@
+{
+ "beats": {
+  "so": 23,
+  "yoloe": 123,
+  "faster": 164,
+  "bottleneck": 200,
+  "limits": 216,
+  "registered": 286,
+  "untested": 425,
+  "failures": 515,
+  "close": 618,
+  "robot": 692,
+  "explores": 751,
+  "thanks": 869
+ },
+ "length": 895,
+ "est_words": 89,
+ "vo": "So: multi-view depth closes most of the gap to a depth sensor, YOLOE makes the pipeline almost three times faster at the same accuracy, and the 2D detector, not depth, is now the bottleneck.  Limits: we use CA-1M's poses, which are registered to a laser scan and cleaner than live ARKit tracking, so fully estimated poses are untested.  Failures are mostly small and distant objects; up close we match LiDAR. For a robot that's forgiving: as it explores and gets closer, those objects come into range. Thanks for watching.",
+ "cues": {
+  "so": "multi-view depth closes most of the gap",
+  "yoloe": "YOLOE makes the pipeline",
+  "faster": "almost three times faster",
+  "bottleneck": "the 2D detector, not depth,",
+  "limits": "Limits: we use CA-1M's poses,",
+  "registered": "registered to a laser scan",
+  "untested": "fully estimated poses are untested.",
+  "failures": "Failures are mostly small",
+  "close": "up close we match LiDAR.",
+  "robot": "For a robot that's forgiving:",
+  "explores": "as it explores and gets closer,",
+  "thanks": "Thanks for watching."
+ },
+ "audio": {
+  "stem": "S9_Conclusion",
+  "start_s": 0.151
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S9_Conclusion.wav",
+ "audio_offset_frames": 0
+}

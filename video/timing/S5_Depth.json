@@ -1,0 +1,47 @@
+{
+ "beats": {
+  "single_image": 46,
+  "da3_metric": 97,
+  "under9": 168,
+  "one_pct": 241,
+  "moge": 322,
+  "fourteen": 383,
+  "ten_cm": 472,
+  "multiview": 609,
+  "da3n": 716,
+  "poses": 793,
+  "halves": 960,
+  "reaches": 1006,
+  "fifty4": 1045,
+  "motion": 1189,
+  "under10": 1190,
+  "over40": 1191
+ },
+ "length": 1189,
+ "est_words": 100,
+ "vo": "Single-image depth barely helped. Depth Anything 3 Metric has under 9% depth error, yet closes only 1% of the gap. MoGe-3, the best single-image model, closes 14%. A few percent error is still ten centimetres at three metres, bigger than many objects.  Multi-view depth is what worked. DA3-Nested takes sixteen frames with their camera poses, which give it metric scale and keep depth consistent between frames. It halves the error to 4.3% and reaches 0.162, closing 54% of the gap. It does need the camera to move: under ten centimetres of motion, error climbs to 11%; over forty, it's 3.4%.",
+ "cues": {
+  "single_image": "Single-image depth barely helped",
+  "da3_metric": "Depth Anything 3 Metric",
+  "under9": "under 9% depth error",
+  "one_pct": "closes only 1%",
+  "moge": "MoGe-3, the best",
+  "fourteen": "closes 14%",
+  "ten_cm": "ten centimetres at three metres",
+  "multiview": "Multi-view depth",
+  "da3n": "DA3-Nested takes sixteen frames",
+  "poses": "camera poses",
+  "halves": "halves the error",
+  "reaches": "reaches 0.162",
+  "fifty4": "54% of the gap",
+  "motion": "need the camera to move",
+  "under10": "under ten centimetres",
+  "over40": "over forty"
+ },
+ "audio": {
+  "stem": "S5_Depth",
+  "start_s": 0.211
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S5_Depth.wav",
+ "audio_offset_frames": 0
+}

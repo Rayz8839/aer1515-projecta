@@ -1,0 +1,206 @@
+[
+{
+"word": "with",
+"start": 1.9,
+"end": 2.12,
+"score": 0.683
+},
+{
+"word": "true",
+"start": 2.36,
+"end": 2.64,
+"score": 0.71
+},
+{
+"word": "2d",
+"start": 3.101,
+"end": 3.301,
+"score": 0.742
+},
+{
+"word": "boxes",
+"start": 3.341,
+"end": 3.741,
+"score": 0.953
+},
+{
+"word": "and",
+"start": 3.821,
+"end": 3.921,
+"score": 0.931
+},
+{
+"word": "leader",
+"start": 3.961,
+"end": 4.321,
+"score": 0.725
+},
+{
+"word": "boxer",
+"start": 4.761,
+"end": 5.122,
+"score": 0.809
+},
+{
+"word": "which",
+"start": 5.142,
+"end": 5.282,
+"score": 0.951
+},
+{
+"word": "is",
+"start": 5.342,
+"end": 5.422,
+"score": 0.734
+},
+{
+"word": "0.45",
+"start": 5.502,
+"end": 6.342,
+"score": 0.671
+},
+{
+"word": "without",
+"start": 6.762,
+"end": 7.443,
+"score": 0.749
+},
+{
+"word": "v2",
+"start": 7.643,
+"end": 7.943,
+"score": 0.664
+},
+{
+"word": "boxes",
+"start": 7.983,
+"end": 8.463,
+"score": 0.829
+},
+{
+"word": "0.126",
+"start": 9.344,
+"end": 9.964,
+"score": 0.737
+},
+{
+"word": "without",
+"start": 10.364,
+"end": 10.744,
+"score": 0.908
+},
+{
+"word": "depth",
+"start": 10.864,
+"end": 11.825,
+"score": 0.63
+},
+{
+"word": "0.1",
+"start": 12.105,
+"end": 12.245,
+"score": 0.802
+},
+{
+"word": "so",
+"start": 12.725,
+"end": 12.925,
+"score": 0.851
+},
+{
+"word": "there",
+"start": 12.985,
+"end": 13.106,
+"score": 0.86
+},
+{
+"word": "are",
+"start": 13.126,
+"end": 13.226,
+"score": 0.46
+},
+{
+"word": "two",
+"start": 13.266,
+"end": 13.426,
+"score": 0.931
+},
+{
+"word": "gaps",
+"start": 13.486,
+"end": 13.826,
+"score": 0.774
+},
+{
+"word": "a",
+"start": 14.366,
+"end": 14.426,
+"score": 0.747
+},
+{
+"word": "detection",
+"start": 14.466,
+"end": 15.006,
+"score": 0.907
+},
+{
+"word": "gap",
+"start": 15.066,
+"end": 15.347,
+"score": 0.812
+},
+{
+"word": "and",
+"start": 15.787,
+"end": 15.847,
+"score": 0.385
+},
+{
+"word": "a",
+"start": 15.867,
+"end": 15.887,
+"score": 0.0
+},
+{
+"word": "depth",
+"start": 15.907,
+"end": 16.107,
+"score": 0.699
+},
+{
+"word": "gap",
+"start": 16.187,
+"end": 16.387,
+"score": 0.762
+},
+{
+"word": "we",
+"start": 16.827,
+"end": 16.947,
+"score": 0.822
+},
+{
+"word": "attack",
+"start": 16.987,
+"end": 17.368,
+"score": 0.885
+},
+{
+"word": "the",
+"start": 17.388,
+"end": 17.488,
+"score": 0.711
+},
+{
+"word": "depth",
+"start": 17.508,
+"end": 17.748,
+"score": 0.746
+},
+{
+"word": "first",
+"start": 17.808,
+"end": 18.048,
+"score": 0.88
+}
+]

@@ -1,0 +1,188 @@
+[
+{
+"word": "Our",
+"start": 0.215,
+"end": 0.315,
+"score": 0.952
+},
+{
+"word": "best",
+"start": 0.395,
+"end": 0.675,
+"score": 0.894
+},
+{
+"word": "Cambria",
+"start": 0.855,
+"end": 1.256,
+"score": 0.773
+},
+{
+"word": "Plus",
+"start": 1.276,
+"end": 1.576,
+"score": 0.74
+},
+{
+"word": "IMU",
+"start": 1.816,
+"end": 2.176,
+"score": 0.82
+},
+{
+"word": "pipeline",
+"start": 2.196,
+"end": 2.756,
+"score": 0.683
+},
+{
+"word": "is",
+"start": 2.856,
+"end": 2.956,
+"score": 0.626
+},
+{
+"word": "YOLO",
+"start": 3.036,
+"end": 3.477,
+"score": 0.744
+},
+{
+"word": "eBoxes,",
+"start": 3.657,
+"end": 4.257,
+"score": 0.941
+},
+{
+"word": "DH3",
+"start": 4.777,
+"end": 4.917,
+"score": 0.677
+},
+{
+"word": "nested",
+"start": 5.538,
+"end": 5.998,
+"score": 0.74
+},
+{
+"word": "depth",
+"start": 6.178,
+"end": 6.418,
+"score": 0.707
+},
+{
+"word": "and",
+"start": 6.678,
+"end": 6.778,
+"score": 0.773
+},
+{
+"word": "Boxer",
+"start": 6.838,
+"end": 7.178,
+"score": 0.708
+},
+{
+"word": "fusion.",
+"start": 7.218,
+"end": 7.579,
+"score": 0.977
+},
+{
+"word": "It",
+"start": 7.999,
+"end": 8.079,
+"score": 0.814
+},
+{
+"word": "reaches",
+"start": 8.139,
+"end": 8.479,
+"score": 0.941
+},
+{
+"word": "0.188,",
+"start": 8.499,
+"end": 8.899,
+"score": 0.796
+},
+{
+"word": "89%",
+"start": 9.099,
+"end": 9.239,
+"score": 0.836
+},
+{
+"word": "better",
+"start": 9.259,
+"end": 9.68,
+"score": 0.433
+},
+{
+"word": "than",
+"start": 9.92,
+"end": 10.58,
+"score": 0.53
+},
+{
+"word": "node",
+"start": 10.62,
+"end": 10.78,
+"score": 0.578
+},
+{
+"word": "depth,",
+"start": 10.82,
+"end": 11.04,
+"score": 0.43
+},
+{
+"word": "87%",
+"start": 11.06,
+"end": 11.12,
+"score": 0.754
+},
+{
+"word": "of",
+"start": 11.14,
+"end": 11.18,
+"score": 0.0
+},
+{
+"word": "litter,",
+"start": 11.26,
+"end": 11.561,
+"score": 0.803
+},
+{
+"word": "closing",
+"start": 11.581,
+"end": 11.861,
+"score": 0.397
+},
+{
+"word": "76%",
+"start": 11.881,
+"end": 12.001,
+"score": 0.961
+},
+{
+"word": "of",
+"start": 12.021,
+"end": 12.061,
+"score": 0.472
+},
+{
+"word": "the",
+"start": 12.081,
+"end": 12.141,
+"score": 0.009
+},
+{
+"word": "gap.",
+"start": 12.201,
+"end": 12.401,
+"score": 0.745
+}
+]

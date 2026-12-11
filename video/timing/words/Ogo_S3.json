@@ -1,0 +1,632 @@
+[
+{
+"word": "Boxer's",
+"start": 0.499,
+"end": 0.879,
+"score": 0.762
+},
+{
+"word": "evaluation",
+"start": 0.939,
+"end": 1.56,
+"score": 0.912
+},
+{
+"word": "code",
+"start": 1.6,
+"end": 1.82,
+"score": 0.791
+},
+{
+"word": "is",
+"start": 1.88,
+"end": 1.96,
+"score": 0.685
+},
+{
+"word": "unreleased,",
+"start": 2.06,
+"end": 2.601,
+"score": 0.935
+},
+{
+"word": "so",
+"start": 2.981,
+"end": 3.141,
+"score": 0.888
+},
+{
+"word": "we",
+"start": 3.181,
+"end": 3.342,
+"score": 0.827
+},
+{
+"word": "re-implemented",
+"start": 3.422,
+"end": 4.182,
+"score": 0.928
+},
+{
+"word": "it.",
+"start": 4.222,
+"end": 4.282,
+"score": 0.959
+},
+{
+"word": "A",
+"start": 5.063,
+"end": 5.103,
+"score": 0.535
+},
+{
+"word": "predicted",
+"start": 5.123,
+"end": 5.543,
+"score": 0.917
+},
+{
+"word": "box",
+"start": 5.603,
+"end": 5.844,
+"score": 0.955
+},
+{
+"word": "is",
+"start": 5.904,
+"end": 5.984,
+"score": 0.507
+},
+{
+"word": "correct",
+"start": 6.024,
+"end": 6.364,
+"score": 0.869
+},
+{
+"word": "if",
+"start": 6.484,
+"end": 6.564,
+"score": 0.84
+},
+{
+"word": "its",
+"start": 6.624,
+"end": 6.744,
+"score": 0.669
+},
+{
+"word": "3D",
+"start": 6.925,
+"end": 7.165,
+"score": 0.657
+},
+{
+"word": "intersection",
+"start": 7.225,
+"end": 7.885,
+"score": 0.928
+},
+{
+"word": "over",
+"start": 8.246,
+"end": 8.406,
+"score": 0.9
+},
+{
+"word": "union",
+"start": 8.566,
+"end": 8.806,
+"score": 0.877
+},
+{
+"word": "with",
+"start": 8.866,
+"end": 9.026,
+"score": 0.795
+},
+{
+"word": "a",
+"start": 9.086,
+"end": 9.127,
+"score": 0.262
+},
+{
+"word": "true",
+"start": 9.227,
+"end": 9.467,
+"score": 0.895
+},
+{
+"word": "box",
+"start": 9.527,
+"end": 9.827,
+"score": 0.997
+},
+{
+"word": "passes",
+"start": 9.947,
+"end": 10.408,
+"score": 0.875
+},
+{
+"word": "a",
+"start": 10.488,
+"end": 10.528,
+"score": 0.539
+},
+{
+"word": "threshold.",
+"start": 10.568,
+"end": 11.048,
+"score": 0.77
+},
+{
+"word": "That",
+"start": 11.589,
+"end": 11.749,
+"score": 0.885
+},
+{
+"word": "gives",
+"start": 11.809,
+"end": 12.029,
+"score": 0.637
+},
+{
+"word": "precision",
+"start": 12.069,
+"end": 12.589,
+"score": 0.858
+},
+{
+"word": "and",
+"start": 12.71,
+"end": 12.81,
+"score": 0.871
+},
+{
+"word": "recall.",
+"start": 12.87,
+"end": 13.31,
+"score": 0.915
+},
+{
+"word": "AP",
+"start": 14.031,
+"end": 14.391,
+"score": 0.806
+},
+{
+"word": "is",
+"start": 14.551,
+"end": 14.631,
+"score": 0.726
+},
+{
+"word": "the",
+"start": 14.671,
+"end": 14.791,
+"score": 0.829
+},
+{
+"word": "area",
+"start": 14.891,
+"end": 15.152,
+"score": 0.836
+},
+{
+"word": "under",
+"start": 15.252,
+"end": 15.452,
+"score": 0.874
+},
+{
+"word": "the",
+"start": 15.512,
+"end": 15.632,
+"score": 0.849
+},
+{
+"word": "precision-recall",
+"start": 15.672,
+"end": 16.713,
+"score": 0.883
+},
+{
+"word": "curve,",
+"start": 16.753,
+"end": 17.093,
+"score": 0.843
+},
+{
+"word": "and",
+"start": 17.614,
+"end": 17.714,
+"score": 0.824
+},
+{
+"word": "MAP",
+"start": 17.794,
+"end": 18.054,
+"score": 0.924
+},
+{
+"word": "averages",
+"start": 18.475,
+"end": 18.935,
+"score": 0.836
+},
+{
+"word": "it",
+"start": 19.095,
+"end": 19.175,
+"score": 0.591
+},
+{
+"word": "over",
+"start": 19.315,
+"end": 19.576,
+"score": 0.901
+},
+{
+"word": "IOU",
+"start": 19.796,
+"end": 20.136,
+"score": 0.52
+},
+{
+"word": "thresholds",
+"start": 20.176,
+"end": 20.676,
+"score": 0.75
+},
+{
+"word": "from",
+"start": 21.017,
+"end": 21.157,
+"score": 0.814
+},
+{
+"word": "0.05",
+"start": 21.177,
+"end": 21.377,
+"score": 0.964
+},
+{
+"word": "to",
+"start": 21.397,
+"end": 21.457,
+"score": 0.304
+},
+{
+"word": "0.5.",
+"start": 21.497,
+"end": 21.617,
+"score": 0.9
+},
+{
+"word": "3D",
+"start": 24.684,
+"end": 24.944,
+"score": 0.465
+},
+{
+"word": "IOU",
+"start": 25.084,
+"end": 25.505,
+"score": 0.854
+},
+{
+"word": "is",
+"start": 25.685,
+"end": 25.785,
+"score": 0.727
+},
+{
+"word": "harsh.",
+"start": 25.845,
+"end": 26.145,
+"score": 0.923
+},
+{
+"word": "Shift",
+"start": 26.986,
+"end": 27.226,
+"score": 0.916
+},
+{
+"word": "the",
+"start": 27.246,
+"end": 27.326,
+"score": 0.202
+},
+{
+"word": "box",
+"start": 27.366,
+"end": 27.606,
+"score": 0.998
+},
+{
+"word": "by",
+"start": 27.646,
+"end": 27.766,
+"score": 0.859
+},
+{
+"word": "10%",
+"start": 28.067,
+"end": 28.607,
+"score": 0.644
+},
+{
+"word": "of",
+"start": 28.687,
+"end": 28.767,
+"score": 0.891
+},
+{
+"word": "its",
+"start": 28.847,
+"end": 28.967,
+"score": 0.783
+},
+{
+"word": "size",
+"start": 29.067,
+"end": 29.388,
+"score": 0.834
+},
+{
+"word": "on",
+"start": 29.508,
+"end": 29.588,
+"score": 0.836
+},
+{
+"word": "each",
+"start": 29.688,
+"end": 29.828,
+"score": 0.819
+},
+{
+"word": "axis",
+"start": 29.948,
+"end": 30.348,
+"score": 0.936
+},
+{
+"word": "and",
+"start": 30.749,
+"end": 30.829,
+"score": 0.876
+},
+{
+"word": "IOU",
+"start": 31.029,
+"end": 31.389,
+"score": 0.772
+},
+{
+"word": "falls",
+"start": 31.469,
+"end": 31.75,
+"score": 0.691
+},
+{
+"word": "to",
+"start": 31.77,
+"end": 32.39,
+"score": 0.434
+},
+{
+"word": "0.57.",
+"start": 32.43,
+"end": 32.991,
+"score": 0.778
+},
+{
+"word": "For",
+"start": 33.711,
+"end": 33.871,
+"score": 0.805
+},
+{
+"word": "a",
+"start": 33.911,
+"end": 33.931,
+"score": 0.95
+},
+{
+"word": "10",
+"start": 34.051,
+"end": 34.211,
+"score": 0.74
+},
+{
+"word": "centimeter",
+"start": 34.231,
+"end": 34.712,
+"score": 0.767
+},
+{
+"word": "mug,",
+"start": 34.772,
+"end": 35.032,
+"score": 0.886
+},
+{
+"word": "that's",
+"start": 35.472,
+"end": 35.713,
+"score": 0.824
+},
+{
+"word": "just",
+"start": 36.033,
+"end": 36.293,
+"score": 0.794
+},
+{
+"word": "one",
+"start": 36.573,
+"end": 36.713,
+"score": 0.83
+},
+{
+"word": "centimeter.",
+"start": 36.793,
+"end": 37.294,
+"score": 0.827
+},
+{
+"word": "Our",
+"start": 38.094,
+"end": 38.235,
+"score": 0.732
+},
+{
+"word": "reproduction",
+"start": 38.315,
+"end": 38.895,
+"score": 0.872
+},
+{
+"word": "gives",
+"start": 38.975,
+"end": 39.175,
+"score": 0.808
+},
+{
+"word": "0.216",
+"start": 39.195,
+"end": 40.757,
+"score": 0.8
+},
+{
+"word": "with",
+"start": 40.917,
+"end": 41.077,
+"score": 0.79
+},
+{
+"word": "LIDAR",
+"start": 41.157,
+"end": 41.557,
+"score": 0.814
+},
+{
+"word": "and",
+"start": 42.058,
+"end": 42.678,
+"score": 0.708
+},
+{
+"word": "0.1",
+"start": 42.818,
+"end": 42.958,
+"score": 0.804
+},
+{
+"word": "without.",
+"start": 43.018,
+"end": 43.439,
+"score": 0.866
+},
+{
+"word": "Against",
+"start": 44.099,
+"end": 44.379,
+"score": 0.837
+},
+{
+"word": "the",
+"start": 44.399,
+"end": 44.499,
+"score": 0.65
+},
+{
+"word": "paper",
+"start": 44.539,
+"end": 44.82,
+"score": 0.822
+},
+{
+"word": "0.204",
+"start": 44.84,
+"end": 46.241,
+"score": 0.58
+},
+{
+"word": "and",
+"start": 46.641,
+"end": 46.721,
+"score": 0.894
+},
+{
+"word": "0.081.",
+"start": 46.781,
+"end": 48.002,
+"score": 0.658
+},
+{
+"word": "We",
+"start": 48.723,
+"end": 48.843,
+"score": 0.88
+},
+{
+"word": "use",
+"start": 48.923,
+"end": 49.043,
+"score": 0.857
+},
+{
+"word": "the",
+"start": 49.083,
+"end": 49.163,
+"score": 0.858
+},
+{
+"word": "same",
+"start": 49.183,
+"end": 49.403,
+"score": 0.85
+},
+{
+"word": "ranking",
+"start": 49.443,
+"end": 49.824,
+"score": 0.825
+},
+{
+"word": "so",
+"start": 50.144,
+"end": 50.284,
+"score": 0.833
+},
+{
+"word": "our",
+"start": 50.324,
+"end": 50.444,
+"score": 0.81
+},
+{
+"word": "score",
+"start": 50.504,
+"end": 50.844,
+"score": 0.817
+},
+{
+"word": "is",
+"start": 50.944,
+"end": 51.024,
+"score": 0.558
+},
+{
+"word": "validated.",
+"start": 51.085,
+"end": 51.665,
+"score": 0.904
+}
+]

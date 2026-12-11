@@ -1,0 +1,35 @@
+{
+ "beats": {
+  "averaging": 30,
+  "refinement": 82,
+  "lm": 278,
+  "ties": 340,
+  "scores": 395,
+  "biased": 526,
+  "cut_off": 574,
+  "front_faces": 660,
+  "averaged": 752,
+  "better": 814
+ },
+ "length": 861,
+ "est_words": 56,
+ "vo": "We also tried replacing the averaging with a multi-view refinement, fitting each box to every frame's 2D detections and depth points with Levenberg\u2013Marquardt. At best it ties: 0.173 against 0.175 per scene. The evidence is biased: 2D boxes often cut objects off, and depth sees only front faces and clutter. BoxerNet's averaged guesses are simply better.",
+ "cues": {
+  "averaging": "replacing the averaging",
+  "refinement": "multi-view refinement,",
+  "lm": "Levenberg\u2013Marquardt.",
+  "ties": "At best it ties:",
+  "scores": "0.173 against 0.175",
+  "biased": "The evidence is biased:",
+  "cut_off": "2D boxes often cut objects off,",
+  "front_faces": "depth sees only front faces",
+  "averaged": "BoxerNet's averaged guesses",
+  "better": "are simply better."
+ },
+ "audio": {
+  "stem": "S8_Refine",
+  "start_s": 0.111
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S8_Refine.wav",
+ "audio_offset_frames": 0
+}

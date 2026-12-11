@@ -1,0 +1,122 @@
+[
+{
+"word": "For",
+"start": 0.111,
+"end": 0.252,
+"score": 0.844
+},
+{
+"word": "a",
+"start": 0.272,
+"end": 0.293,
+"score": 0.009
+},
+{
+"word": "robot,",
+"start": 0.353,
+"end": 0.755,
+"score": 0.948
+},
+{
+"word": "that's",
+"start": 0.856,
+"end": 1.077,
+"score": 0.846
+},
+{
+"word": "forgiving",
+"start": 1.097,
+"end": 1.52,
+"score": 0.922
+},
+{
+"word": "because",
+"start": 1.6,
+"end": 1.902,
+"score": 0.862
+},
+{
+"word": "as",
+"start": 2.103,
+"end": 2.204,
+"score": 0.748
+},
+{
+"word": "it",
+"start": 2.264,
+"end": 2.324,
+"score": 0.708
+},
+{
+"word": "explores",
+"start": 2.425,
+"end": 2.908,
+"score": 0.813
+},
+{
+"word": "and",
+"start": 2.968,
+"end": 3.049,
+"score": 0.817
+},
+{
+"word": "gets",
+"start": 3.069,
+"end": 3.25,
+"score": 0.687
+},
+{
+"word": "closer,",
+"start": 3.31,
+"end": 3.733,
+"score": 0.88
+},
+{
+"word": "these",
+"start": 3.873,
+"end": 4.034,
+"score": 0.866
+},
+{
+"word": "objects",
+"start": 4.115,
+"end": 4.437,
+"score": 0.866
+},
+{
+"word": "come",
+"start": 4.477,
+"end": 4.638,
+"score": 0.893
+},
+{
+"word": "into",
+"start": 4.658,
+"end": 4.879,
+"score": 0.957
+},
+{
+"word": "range.",
+"start": 4.94,
+"end": 5.221,
+"score": 0.746
+},
+{
+"word": "Thanks",
+"start": 6.428,
+"end": 6.649,
+"score": 0.847
+},
+{
+"word": "for",
+"start": 6.67,
+"end": 6.77,
+"score": 0.95
+},
+{
+"word": "watching.",
+"start": 6.81,
+"end": 7.152,
+"score": 0.688
+}
+]

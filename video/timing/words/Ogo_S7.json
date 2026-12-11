@@ -1,0 +1,308 @@
+[
+{
+"word": "That",
+"start": 0.658,
+"end": 0.858,
+"score": 0.754
+},
+{
+"word": "being",
+"start": 0.878,
+"end": 1.078,
+"score": 0.926
+},
+{
+"word": "said,",
+"start": 1.138,
+"end": 1.378,
+"score": 0.973
+},
+{
+"word": "our",
+"start": 1.719,
+"end": 1.819,
+"score": 0.891
+},
+{
+"word": "best",
+"start": 1.879,
+"end": 2.079,
+"score": 0.988
+},
+{
+"word": "camera",
+"start": 2.139,
+"end": 2.479,
+"score": 0.896
+},
+{
+"word": "plus",
+"start": 2.499,
+"end": 2.719,
+"score": 0.848
+},
+{
+"word": "IMU",
+"start": 2.799,
+"end": 3.119,
+"score": 0.817
+},
+{
+"word": "pipeline",
+"start": 3.159,
+"end": 3.66,
+"score": 0.822
+},
+{
+"word": "is",
+"start": 4.08,
+"end": 4.16,
+"score": 0.978
+},
+{
+"word": "YOLO-E's",
+"start": 4.22,
+"end": 4.86,
+"score": 0.767
+},
+{
+"word": "2D",
+"start": 5.061,
+"end": 5.281,
+"score": 0.838
+},
+{
+"word": "boxes,",
+"start": 5.341,
+"end": 5.841,
+"score": 0.888
+},
+{
+"word": "DA3",
+"start": 6.461,
+"end": 7.142,
+"score": 0.746
+},
+{
+"word": "nested's",
+"start": 7.262,
+"end": 7.762,
+"score": 0.832
+},
+{
+"word": "depth,",
+"start": 8.162,
+"end": 8.483,
+"score": 0.872
+},
+{
+"word": "and",
+"start": 8.963,
+"end": 9.063,
+"score": 0.973
+},
+{
+"word": "Boxer's",
+"start": 9.123,
+"end": 9.563,
+"score": 0.794
+},
+{
+"word": "fusion.",
+"start": 9.663,
+"end": 10.124,
+"score": 0.878
+},
+{
+"word": "It",
+"start": 10.804,
+"end": 10.864,
+"score": 0.764
+},
+{
+"word": "reaches",
+"start": 10.944,
+"end": 11.264,
+"score": 0.908
+},
+{
+"word": "0.188,",
+"start": 11.925,
+"end": 12.525,
+"score": 0.563
+},
+{
+"word": "which",
+"start": 12.965,
+"end": 13.125,
+"score": 0.721
+},
+{
+"word": "is",
+"start": 13.185,
+"end": 13.265,
+"score": 0.714
+},
+{
+"word": "89%",
+"start": 13.285,
+"end": 14.266,
+"score": 0.575
+},
+{
+"word": "better",
+"start": 14.306,
+"end": 14.566,
+"score": 0.918
+},
+{
+"word": "than",
+"start": 14.606,
+"end": 14.746,
+"score": 0.909
+},
+{
+"word": "no",
+"start": 14.826,
+"end": 15.006,
+"score": 0.962
+},
+{
+"word": "depth,",
+"start": 15.066,
+"end": 16.447,
+"score": 0.709
+},
+{
+"word": "87%",
+"start": 16.607,
+"end": 16.887,
+"score": 0.714
+},
+{
+"word": "of",
+"start": 16.927,
+"end": 17.008,
+"score": 0.688
+},
+{
+"word": "LiDAR,",
+"start": 17.088,
+"end": 17.488,
+"score": 0.833
+},
+{
+"word": "and",
+"start": 17.748,
+"end": 17.848,
+"score": 0.728
+},
+{
+"word": "closes",
+"start": 17.908,
+"end": 18.288,
+"score": 0.875
+},
+{
+"word": "76%",
+"start": 18.348,
+"end": 19.269,
+"score": 0.445
+},
+{
+"word": "of",
+"start": 19.309,
+"end": 19.369,
+"score": 0.748
+},
+{
+"word": "the",
+"start": 19.409,
+"end": 19.469,
+"score": 0.987
+},
+{
+"word": "gap.",
+"start": 19.529,
+"end": 19.809,
+"score": 0.952
+},
+{
+"word": "Even",
+"start": 20.289,
+"end": 20.47,
+"score": 0.754
+},
+{
+"word": "with",
+"start": 20.51,
+"end": 20.67,
+"score": 0.751
+},
+{
+"word": "the",
+"start": 20.71,
+"end": 20.81,
+"score": 0.874
+},
+{
+"word": "same",
+"start": 20.87,
+"end": 21.13,
+"score": 0.792
+},
+{
+"word": "YOLO-E",
+"start": 21.21,
+"end": 21.65,
+"score": 0.852
+},
+{
+"word": "boxes",
+"start": 21.69,
+"end": 22.111,
+"score": 0.866
+},
+{
+"word": "on",
+"start": 22.211,
+"end": 22.291,
+"score": 0.877
+},
+{
+"word": "every",
+"start": 22.411,
+"end": 22.651,
+"score": 0.872
+},
+{
+"word": "row,",
+"start": 22.731,
+"end": 22.991,
+"score": 0.91
+},
+{
+"word": "depth",
+"start": 23.771,
+"end": 24.072,
+"score": 0.842
+},
+{
+"word": "alone",
+"start": 24.212,
+"end": 24.492,
+"score": 0.902
+},
+{
+"word": "closes",
+"start": 24.572,
+"end": 24.952,
+"score": 0.968
+},
+{
+"word": "55%.",
+"start": 24.972,
+"end": 25.112,
+"score": 0.972
+}
+]

@@ -1,0 +1,8 @@
+
+/home/ogo/AER1515_Project/results/synthetic/yoloe_da3n  (1 seqs, 199 GT/pred frames, 199 frames with preds)
+               all   small  medium   large   AP@0.25
+per_frame    0.541   0.503   0.422   0.728   0.589
+per_scene    0.658   0.692   0.422   0.872   0.745
+per_frame: 2,644 true objects, 3,885 predicted boxes; found (recall) at IoU 0.05: 75.8%, at 0.25: 66.8%
+per_scene: 46 true objects, 57 predicted boxes; found (recall) at IoU 0.05: 89.1%, at 0.25: 82.6%
+wrote /home/ogo/AER1515_Project/results/synthetic/yoloe_da3n/metrics.json

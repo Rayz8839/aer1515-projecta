@@ -1,0 +1,1 @@
+curves=all='0/0 0.25/0.225 0.75/0.785 1/1',colortemperature=temperature=5900:mix=0.6,eq=saturation=1.12,vignette=angle=PI/7:eval=init

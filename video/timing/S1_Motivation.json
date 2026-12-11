@@ -1,0 +1,113 @@
+{
+ "beats": {
+  "intro": 7,
+  "vision_pro": 227,
+  "quest": 248,
+  "robots": 301,
+  "mug": 392,
+  "boxer": 426,
+  "lifts": 505,
+  "depth_sensor": 612,
+  "cheap": 658,
+  "remove_depth": 722,
+  "drops": 794,
+  "question": 840,
+  "camera_imu": 887,
+  "component": 1013
+ },
+ "length": 1068,
+ "est_words": 109,
+ "vo": "Robots and AR headsets need to know what's around them in 3D: which objects are there, where they are, and how big. That powers Apple's Vision Pro, Meta Quest, and robots that map a room once and can later answer \"where's my mug?\"  Meta's Boxer model does this well. It lifts 2D detections into metric 3D boxes, but it leans on a depth sensor. Cheap devices don't have one, sensors fail, and pre-recorded video has none. Remove depth and Boxer's accuracy drops by more than half.  So our question: with only a camera and an IMU, how much of that gap can we close, and which component closes it?",
+ "cues": {
+  "intro": "Robots and AR headsets",
+  "vision_pro": "Apple's Vision Pro,",
+  "quest": "Meta Quest,",
+  "robots": "robots that map a room",
+  "mug": "\"where's my mug?\"",
+  "boxer": "Meta's Boxer model",
+  "lifts": "lifts 2D detections",
+  "depth_sensor": "leans on a depth sensor.",
+  "cheap": "Cheap devices don't have one,",
+  "remove_depth": "Remove depth",
+  "drops": "drops by more than half.",
+  "question": "So our question:",
+  "camera_imu": "only a camera and an IMU,",
+  "component": "which component closes it?"
+ },
+ "stock": [
+  {
+   "slot": "s1_01_visionpro",
+   "file": "C:\\AER1515_Video\\assets\\stock\\cut\\s1_01_visionpro.mp4",
+   "at": 197,
+   "len": 104,
+   "src": "C:\\AER1515_Video\\assets\\stock\\raw\\p_30172648.jpg",
+   "kind": "photo",
+   "crop": [
+    0,
+    2589,
+    4163,
+    2342
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "half": "L"
+  },
+  {
+   "slot": "s1_02_quest",
+   "file": "C:\\AER1515_Video\\assets\\stock\\cut\\s1_02_quest.mp4",
+   "at": 197,
+   "len": 104,
+   "src": "C:\\AER1515_Video\\assets\\stock\\raw\\v_7236941.mp4",
+   "kind": "video",
+   "crop": [
+    120,
+    330,
+    1200,
+    675
+   ],
+   "t_in": 3.0,
+   "half": "R"
+  },
+  {
+   "slot": "s1_03_robot_home",
+   "file": "C:\\AER1515_Video\\assets\\stock\\cut\\s1_03_robot_home.mp4",
+   "at": 301,
+   "len": 66,
+   "src": "C:\\AER1515_Video\\assets\\stock\\raw\\v_9029382.mp4",
+   "kind": "video",
+   "crop": [
+    0,
+    0,
+    3840,
+    2160
+   ],
+   "t_in": 0.5
+  },
+  {
+   "slot": "s1_06_phone_ar",
+   "file": "C:\\AER1515_Video\\assets\\stock\\cut\\s1_06_phone_ar.mp4",
+   "at": 658,
+   "len": 90,
+   "src": "C:\\AER1515_Video\\assets\\stock\\raw\\p_30332467.jpg",
+   "kind": "photo",
+   "crop": [
+    0,
+    156,
+    3000,
+    1688
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ],
+ "audio": {
+  "stem": "S1_Motivation",
+  "start_s": 0.198
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S1_Motivation.wav",
+ "audio_offset_frames": 0
+}

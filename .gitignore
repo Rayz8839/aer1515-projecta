@@ -26,11 +26,16 @@ results/**
 !results/ca1m/*/metrics.txt
 !results/ca1m/*/ca1m-val-42897552.log
 !results/ca1m/*/ca1m-val-42897552/*.csv
+!results/ca1m/*/refine_*.txt
+!results/ca1m/*/refine_*.json
+
+# run logs
+!results/logs/*.log
 
 # depth: error summary per model only (PNG depth maps are ~640 MB each)
 !results/depth/*/depth_errors.json
 
-# report figures, tables, paper source (viz/ frame dumps are ~140 MB)
+# report figures, tables, paper source
 !results/report/*.pdf
 !results/report/*.png
 !results/report/*.txt
@@ -38,7 +43,15 @@ results/**
 !results/report/paper/*.tex
 !results/report/paper/*.pdf
 !results/report/paper/*.png
-!results/report/viz/*/ca1m-val-42897552/boxer_viz_current.jpg
+!results/report/final/*.png
+!results/report/final/*.pdf
+!results/report/final/*.csv
+
+# synthetic-room experiment: metrics, box CSVs and logs (~4 MB)
+!results/synthetic/*/metrics.json
+!results/synthetic/*/metrics.txt
+!results/synthetic/*/ca1m-syn-room/*.csv
+!results/synthetic/logs/*.log
 
 # 2D detector weights and outputs
 ckpts_det/

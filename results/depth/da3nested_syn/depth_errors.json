@@ -1,0 +1,25 @@
+{
+  "ca1m-syn-room": {
+    "abs_rel": 0.010589030324481427,
+    "abs_err_m": 0.023928868444636466,
+    "scale": 0.9957615372538566,
+    "delta1": 0.997959318767678,
+    "frames": 200,
+    "seconds": 38.8,
+    "proc_hw": [
+      378,
+      504
+    ],
+    "model": "depth-anything/DA3NESTED-GIANT-LARGE-1.1",
+    "chunk": 16,
+    "poses": true
+  },
+  "ALL": {
+    "abs_rel": 0.010589030324481427,
+    "abs_err_m": 0.023928868444636466,
+    "scale": 0.9957615372538566,
+    "delta1": 0.997959318767678,
+    "frames": 200,
+    "seconds": 38.8
+  }
+}

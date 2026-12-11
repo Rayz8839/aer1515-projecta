@@ -1,0 +1,3 @@
+               all   small  medium   large   AP@0.25
+per_scene    0.093   0.054   0.105   0.285   0.091
+per_scene: 887 true objects, 810 predicted boxes; found (recall) at IoU 0.05: 38.7%, at 0.25: 24.5%

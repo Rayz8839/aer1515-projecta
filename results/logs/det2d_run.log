@@ -1,0 +1,109 @@
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 216/418 [00:00<00:00, 2153.92it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 2128.44it/s]
+ca1m-val-45662921: 1135 frames, 119 raw boxes/frame, 17.1 frames/s (detector only)
+ca1m-val-45261179: 280 frames, 84 raw boxes/frame, 17.3 frames/s (detector only)
+ca1m-val-47115543: 700 frames, 111 raw boxes/frame, 17.1 frames/s (detector only)
+ca1m-val-45261143: 660 frames, 61 raw boxes/frame, 17.0 frames/s (detector only)
+ca1m-val-45261615: 518 frames, 56 raw boxes/frame, 17.1 frames/s (detector only)
+ca1m-val-42897545: 335 frames, 47 raw boxes/frame, 16.9 frames/s (detector only)
+ca1m-val-45261133: 1432 frames, 85 raw boxes/frame, 16.9 frames/s (detector only)
+ca1m-val-42897552: 154 frames, 58 raw boxes/frame, 16.9 frames/s (detector only)
+ca1m-val-45663113: 387 frames, 144 raw boxes/frame, 16.9 frames/s (detector only)
+ca1m-val-42897521: 566 frames, 123 raw boxes/frame, 16.8 frames/s (detector only)
+owlv2b: cutoff 0.100 | size filter on | 22.0 boxes/frame | detector 17.0 frames/s
+Loading weights:   0%|          | 0/610 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 215/610 [00:00<00:00, 2120.26it/s]Loading weights:  71%|███████   | 433/610 [00:00<00:00, 2152.65it/s]Loading weights: 100%|██████████| 610/610 [00:00<00:00, 2129.81it/s]
+ca1m-val-45662921: 1135 frames, 120 raw boxes/frame, 7.7 frames/s (detector only)
+ca1m-val-45261179: 280 frames, 98 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-47115543: 700 frames, 118 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-45261143: 660 frames, 68 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-45261615: 518 frames, 64 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-42897545: 335 frames, 56 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-45261133: 1432 frames, 93 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-42897552: 154 frames, 59 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-45663113: 387 frames, 147 raw boxes/frame, 7.8 frames/s (detector only)
+ca1m-val-42897521: 566 frames, 118 raw boxes/frame, 7.8 frames/s (detector only)
+owlv2l: cutoff 0.100 | size filter on | 22.0 boxes/frame | detector 7.8 frames/s
+box budget (OWLv2 base at 0.1): 22.0 boxes/frame
+ca1m-val-45662921: 1135 frames, 96 raw boxes/frame, 39.4 frames/s (detector only)
+ca1m-val-45261179: 280 frames, 78 raw boxes/frame, 39.5 frames/s (detector only)
+ca1m-val-47115543: 700 frames, 102 raw boxes/frame, 40.6 frames/s (detector only)
+ca1m-val-45261143: 660 frames, 61 raw boxes/frame, 40.5 frames/s (detector only)
+ca1m-val-45261615: 518 frames, 59 raw boxes/frame, 40.6 frames/s (detector only)
+ca1m-val-42897545: 335 frames, 50 raw boxes/frame, 39.5 frames/s (detector only)
+ca1m-val-45261133: 1432 frames, 72 raw boxes/frame, 40.7 frames/s (detector only)
+ca1m-val-42897552: 154 frames, 56 raw boxes/frame, 39.4 frames/s (detector only)
+ca1m-val-45663113: 387 frames, 114 raw boxes/frame, 39.4 frames/s (detector only)
+ca1m-val-42897521: 566 frames, 109 raw boxes/frame, 39.3 frames/s (detector only)
+yoloworld: cutoff 0.042 | size filter on | 22.0 boxes/frame | detector 40.0 frames/s
+ca1m-val-45662921: 1135 frames, 59 raw boxes/frame, 45.6 frames/s (detector only)
+ca1m-val-45261179: 280 frames, 49 raw boxes/frame, 48.4 frames/s (detector only)
+ca1m-val-47115543: 700 frames, 63 raw boxes/frame, 47.1 frames/s (detector only)
+ca1m-val-45261143: 660 frames, 42 raw boxes/frame, 48.9 frames/s (detector only)
+ca1m-val-45261615: 518 frames, 38 raw boxes/frame, 49.3 frames/s (detector only)
+ca1m-val-42897545: 335 frames, 36 raw boxes/frame, 49.3 frames/s (detector only)
+ca1m-val-45261133: 1432 frames, 51 raw boxes/frame, 48.4 frames/s (detector only)
+ca1m-val-42897552: 154 frames, 34 raw boxes/frame, 50.1 frames/s (detector only)
+ca1m-val-45663113: 387 frames, 81 raw boxes/frame, 46.8 frames/s (detector only)
+ca1m-val-42897521: 566 frames, 61 raw boxes/frame, 47.5 frames/s (detector only)
+yoloe: cutoff 0.019 | size filter on | 22.0 boxes/frame | detector 47.7 frames/s
+owlv2b_nosize: cutoff 0.100 | size filter off | 42.5 boxes/frame | detector 17.0 frames/s
+               all   small  medium   large   AP@0.25
+per_frame    0.243   0.110   0.345   0.436   0.259
+per_scene    0.283   0.230   0.329   0.419   0.314
+per_frame: 65,219 true objects, 121,352 predicted boxes; found (recall) at IoU 0.05: 57.4%, at 0.25: 41.6%
+per_scene: 887 true objects, 915 predicted boxes; found (recall) at IoU 0.05: 57.0%, at 0.25: 43.3%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_owlv2b/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.184   0.079   0.238   0.379   0.188
+per_scene    0.172   0.128   0.186   0.377   0.176
+per_frame: 65,219 true objects, 121,824 predicted boxes; found (recall) at IoU 0.05: 52.7%, at 0.25: 35.1%
+per_scene: 887 true objects, 1,143 predicted boxes; found (recall) at IoU 0.05: 54.6%, at 0.25: 37.5%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_owlv2b/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.243   0.145   0.354   0.469   0.257
+per_scene    0.207   0.141   0.313   0.415   0.224
+per_frame: 65,219 true objects, 237,336 predicted boxes; found (recall) at IoU 0.05: 73.5%, at 0.25: 51.2%
+per_scene: 887 true objects, 1,837 predicted boxes; found (recall) at IoU 0.05: 62.9%, at 0.25: 44.1%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_owlv2b_nosize/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.171   0.086   0.241   0.412   0.169
+per_scene    0.112   0.071   0.189   0.366   0.112
+per_frame: 65,219 true objects, 237,950 predicted boxes; found (recall) at IoU 0.05: 65.0%, at 0.25: 41.4%
+per_scene: 887 true objects, 2,399 predicted boxes; found (recall) at IoU 0.05: 59.4%, at 0.25: 37.4%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_owlv2b_nosize/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.235   0.108   0.314   0.428   0.249
+per_scene    0.252   0.184   0.297   0.459   0.277
+per_frame: 65,219 true objects, 121,262 predicted boxes; found (recall) at IoU 0.05: 57.2%, at 0.25: 41.6%
+per_scene: 887 true objects, 932 predicted boxes; found (recall) at IoU 0.05: 56.0%, at 0.25: 43.6%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_owlv2l/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.180   0.077   0.223   0.372   0.186
+per_scene    0.163   0.108   0.182   0.395   0.173
+per_frame: 65,219 true objects, 121,717 predicted boxes; found (recall) at IoU 0.05: 52.4%, at 0.25: 35.2%
+per_scene: 887 true objects, 1,139 predicted boxes; found (recall) at IoU 0.05: 52.5%, at 0.25: 37.8%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_owlv2l/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.213   0.100   0.294   0.371   0.225
+per_scene    0.269   0.206   0.294   0.447   0.306
+per_frame: 65,219 true objects, 122,929 predicted boxes; found (recall) at IoU 0.05: 55.0%, at 0.25: 40.0%
+per_scene: 887 true objects, 687 predicted boxes; found (recall) at IoU 0.05: 50.6%, at 0.25: 42.2%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_yoloworld/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.162   0.073   0.204   0.325   0.162
+per_scene    0.184   0.145   0.172   0.418   0.193
+per_frame: 65,219 true objects, 123,398 predicted boxes; found (recall) at IoU 0.05: 50.8%, at 0.25: 33.8%
+per_scene: 887 true objects, 854 predicted boxes; found (recall) at IoU 0.05: 50.7%, at 0.25: 37.7%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_yoloworld/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.249   0.108   0.333   0.451   0.264
+per_scene    0.275   0.213   0.317   0.423   0.305
+per_frame: 65,219 true objects, 116,189 predicted boxes; found (recall) at IoU 0.05: 56.3%, at 0.25: 40.3%
+per_scene: 887 true objects, 806 predicted boxes; found (recall) at IoU 0.05: 52.0%, at 0.25: 41.7%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_rgbd_yoloe/metrics.json
+               all   small  medium   large   AP@0.25
+per_frame    0.188   0.079   0.229   0.389   0.191
+per_scene    0.175   0.135   0.173   0.389   0.187
+per_frame: 65,219 true objects, 116,722 predicted boxes; found (recall) at IoU 0.05: 51.6%, at 0.25: 33.8%
+per_scene: 887 true objects, 930 predicted boxes; found (recall) at IoU 0.05: 49.7%, at 0.25: 36.2%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_yoloe/metrics.json
+exit 0

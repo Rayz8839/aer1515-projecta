@@ -1,0 +1,67 @@
+/home/ogo/AER1515_Project/third_party/depth-anything-3/src/depth_anything_3/cfg.py:25: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("eval", eval)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING[XFORMERS]: xformers.ops.memory_efficient_attention and the related symbols are unavailable because mslk could not be imported: No module named 'mslk'
+  Install mslk from the PyTorch index matching your PyTorch build, e.g.:
+    pip install -U mslk --index-url https://download.pytorch.org/whl/cu132
+  See https://github.com/meta-pytorch/MSLK#release-compatibility-table
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+[97m[INFO ] Processed Images Done taking 0.16461825370788574 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 9.065812826156616 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.028838634490966797 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.04399275779724121 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7560346126556396 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.015810251235961914 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.04487276077270508 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7370235919952393 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0017275810241699219 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.0459589958190918 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7290287017822266 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.001963376998901367 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.04418206214904785 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.7557358741760254 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0015568733215332031 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.04277777671813965 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7296369075775146 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0014781951904296875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.03878021240234375 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7431728839874268 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0016355514526367188 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.05068516731262207 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7412455081939697 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.003380298614501953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.03796505928039551 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7374870777130127 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.016127347946166992 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.04668736457824707 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.739380121231079 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0015664100646972656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.03713107109069824 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.737036943435669 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0031304359436035156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.044936418533325195 seconds. Shape:  torch.Size([16, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 1.7434663772583008 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0017879009246826172 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.026762723922729492 seconds. Shape:  torch.Size([8, 3, 378, 504])[0m
+[97m[INFO ] Using camera conditions provided by the user[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.7564520835876465 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0032219886779785156 seconds[0m
+ca1m-syn-room: 200 frames in 39s | AbsRel 0.011 | mean err 0.024 m | scale 0.996 | within 25%: 99.8%
+ALL: 200 frames | AbsRel 0.011 | mean err 0.024 m | scale 0.996 | within 25%: 99.8%

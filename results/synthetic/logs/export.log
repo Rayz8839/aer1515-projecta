@@ -1,0 +1,406 @@
+00:00.484  blend            | Read blend: "C:\tmp\Room_export.blend"
+00:10.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00001.png'
+GT objects: 46
+frame 1 done
+00:16.156  render           | Saved: 'C:\tmp\syn_raw\rgb\00004.png'
+frame 4 done
+00:21.984  render           | Saved: 'C:\tmp\syn_raw\rgb\00007.png'
+frame 7 done
+00:25.094  render           | Saved: 'C:\tmp\syn_raw\rgb\00010.png'
+frame 10 done
+00:30.906  render           | Saved: 'C:\tmp\syn_raw\rgb\00013.png'
+frame 13 done
+00:36.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00016.png'
+frame 16 done
+00:52.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00019.png'
+frame 19 done
+00:57.703  render           | Saved: 'C:\tmp\syn_raw\rgb\00022.png'
+frame 22 done
+01:09.234  render           | Saved: 'C:\tmp\syn_raw\rgb\00025.png'
+frame 25 done
+01:15.219  render           | Saved: 'C:\tmp\syn_raw\rgb\00028.png'
+frame 28 done
+01:25.391  render           | Saved: 'C:\tmp\syn_raw\rgb\00031.png'
+frame 31 done
+01:30.937  render           | Saved: 'C:\tmp\syn_raw\rgb\00034.png'
+frame 34 done
+01:36.062  render           | Saved: 'C:\tmp\syn_raw\rgb\00037.png'
+frame 37 done
+01:42.219  render           | Saved: 'C:\tmp\syn_raw\rgb\00040.png'
+frame 40 done
+01:47.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00043.png'
+frame 43 done
+01:53.484  render           | Saved: 'C:\tmp\syn_raw\rgb\00046.png'
+frame 46 done
+01:58.281  render           | Saved: 'C:\tmp\syn_raw\rgb\00049.png'
+frame 49 done
+02:06.703  render           | Saved: 'C:\tmp\syn_raw\rgb\00052.png'
+frame 52 done
+02:11.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00055.png'
+frame 55 done
+02:18.281  render           | Saved: 'C:\tmp\syn_raw\rgb\00058.png'
+frame 58 done
+02:22.906  render           | Saved: 'C:\tmp\syn_raw\rgb\00061.png'
+frame 61 done
+02:29.797  render           | Saved: 'C:\tmp\syn_raw\rgb\00064.png'
+frame 64 done
+02:33.000  render           | Saved: 'C:\tmp\syn_raw\rgb\00067.png'
+frame 67 done
+02:38.016  render           | Saved: 'C:\tmp\syn_raw\rgb\00070.png'
+frame 70 done
+02:41.937  render           | Saved: 'C:\tmp\syn_raw\rgb\00073.png'
+frame 73 done
+02:50.953  render           | Saved: 'C:\tmp\syn_raw\rgb\00076.png'
+frame 76 done
+02:59.281  render           | Saved: 'C:\tmp\syn_raw\rgb\00079.png'
+frame 79 done
+03:07.687  render           | Saved: 'C:\tmp\syn_raw\rgb\00082.png'
+frame 82 done
+03:15.828  render           | Saved: 'C:\tmp\syn_raw\rgb\00085.png'
+frame 85 done
+03:20.609  render           | Saved: 'C:\tmp\syn_raw\rgb\00088.png'
+frame 88 done
+03:25.594  render           | Saved: 'C:\tmp\syn_raw\rgb\00091.png'
+frame 91 done
+03:30.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00094.png'
+frame 94 done
+03:34.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00097.png'
+frame 97 done
+03:41.437  render           | Saved: 'C:\tmp\syn_raw\rgb\00100.png'
+frame 100 done
+03:48.609  render           | Saved: 'C:\tmp\syn_raw\rgb\00103.png'
+frame 103 done
+03:58.828  render           | Saved: 'C:\tmp\syn_raw\rgb\00106.png'
+frame 106 done
+04:09.000  render           | Saved: 'C:\tmp\syn_raw\rgb\00109.png'
+frame 109 done
+04:19.469  render           | Saved: 'C:\tmp\syn_raw\rgb\00112.png'
+frame 112 done
+04:28.891  render           | Saved: 'C:\tmp\syn_raw\rgb\00115.png'
+frame 115 done
+04:41.172  render           | Saved: 'C:\tmp\syn_raw\rgb\00118.png'
+frame 118 done
+04:47.000  render           | Saved: 'C:\tmp\syn_raw\rgb\00121.png'
+frame 121 done
+04:53.156  render           | Saved: 'C:\tmp\syn_raw\rgb\00124.png'
+frame 124 done
+05:00.016  render           | Saved: 'C:\tmp\syn_raw\rgb\00127.png'
+frame 127 done
+05:04.375  render           | Saved: 'C:\tmp\syn_raw\rgb\00130.png'
+frame 130 done
+05:06.969  render           | Saved: 'C:\tmp\syn_raw\rgb\00133.png'
+frame 133 done
+05:11.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00136.png'
+frame 136 done
+05:18.453  render           | Saved: 'C:\tmp\syn_raw\rgb\00139.png'
+frame 139 done
+05:23.687  render           | Saved: 'C:\tmp\syn_raw\rgb\00142.png'
+frame 142 done
+05:29.203  render           | Saved: 'C:\tmp\syn_raw\rgb\00145.png'
+frame 145 done
+05:32.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00148.png'
+frame 148 done
+05:38.203  render           | Saved: 'C:\tmp\syn_raw\rgb\00151.png'
+frame 151 done
+05:43.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00154.png'
+frame 154 done
+05:49.859  render           | Saved: 'C:\tmp\syn_raw\rgb\00157.png'
+frame 157 done
+05:53.109  render           | Saved: 'C:\tmp\syn_raw\rgb\00160.png'
+frame 160 done
+05:55.609  render           | Saved: 'C:\tmp\syn_raw\rgb\00163.png'
+frame 163 done
+05:57.594  render           | Saved: 'C:\tmp\syn_raw\rgb\00166.png'
+frame 166 done
+05:59.844  render           | Saved: 'C:\tmp\syn_raw\rgb\00169.png'
+frame 169 done
+06:01.344  render           | Saved: 'C:\tmp\syn_raw\rgb\00172.png'
+frame 172 done
+06:03.281  render           | Saved: 'C:\tmp\syn_raw\rgb\00175.png'
+frame 175 done
+06:04.734  render           | Saved: 'C:\tmp\syn_raw\rgb\00178.png'
+frame 178 done
+06:07.984  render           | Saved: 'C:\tmp\syn_raw\rgb\00181.png'
+frame 181 done
+06:12.406  render           | Saved: 'C:\tmp\syn_raw\rgb\00184.png'
+frame 184 done
+06:19.109  render           | Saved: 'C:\tmp\syn_raw\rgb\00187.png'
+frame 187 done
+06:22.453  render           | Saved: 'C:\tmp\syn_raw\rgb\00190.png'
+frame 190 done
+06:27.562  render           | Saved: 'C:\tmp\syn_raw\rgb\00193.png'
+frame 193 done
+06:30.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00196.png'
+frame 196 done
+06:34.391  render           | Saved: 'C:\tmp\syn_raw\rgb\00199.png'
+frame 199 done
+06:36.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00202.png'
+frame 202 done
+06:38.594  render           | Saved: 'C:\tmp\syn_raw\rgb\00205.png'
+frame 205 done
+06:40.437  render           | Saved: 'C:\tmp\syn_raw\rgb\00208.png'
+frame 208 done
+06:42.766  render           | Saved: 'C:\tmp\syn_raw\rgb\00211.png'
+frame 211 done
+06:44.641  render           | Saved: 'C:\tmp\syn_raw\rgb\00214.png'
+frame 214 done
+06:48.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00217.png'
+frame 217 done
+06:53.031  render           | Saved: 'C:\tmp\syn_raw\rgb\00220.png'
+frame 220 done
+06:59.297  render           | Saved: 'C:\tmp\syn_raw\rgb\00223.png'
+frame 223 done
+07:04.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00226.png'
+frame 226 done
+07:10.703  render           | Saved: 'C:\tmp\syn_raw\rgb\00229.png'
+frame 229 done
+07:16.453  render           | Saved: 'C:\tmp\syn_raw\rgb\00232.png'
+frame 232 done
+07:22.016  render           | Saved: 'C:\tmp\syn_raw\rgb\00235.png'
+frame 235 done
+07:27.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00238.png'
+frame 238 done
+07:31.109  render           | Saved: 'C:\tmp\syn_raw\rgb\00241.png'
+frame 241 done
+07:33.109  render           | Saved: 'C:\tmp\syn_raw\rgb\00244.png'
+frame 244 done
+07:34.703  render           | Saved: 'C:\tmp\syn_raw\rgb\00247.png'
+frame 247 done
+07:36.078  render           | Saved: 'C:\tmp\syn_raw\rgb\00250.png'
+frame 250 done
+07:37.469  render           | Saved: 'C:\tmp\syn_raw\rgb\00253.png'
+frame 253 done
+07:46.781  render           | Saved: 'C:\tmp\syn_raw\rgb\00256.png'
+frame 256 done
+07:55.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00259.png'
+frame 259 done
+08:02.766  render           | Saved: 'C:\tmp\syn_raw\rgb\00262.png'
+frame 262 done
+08:05.250  render           | Saved: 'C:\tmp\syn_raw\rgb\00265.png'
+frame 265 done
+08:07.859  render           | Saved: 'C:\tmp\syn_raw\rgb\00268.png'
+frame 268 done
+08:10.156  render           | Saved: 'C:\tmp\syn_raw\rgb\00271.png'
+frame 271 done
+08:12.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00274.png'
+frame 274 done
+08:14.812  render           | Saved: 'C:\tmp\syn_raw\rgb\00277.png'
+frame 277 done
+08:17.391  render           | Saved: 'C:\tmp\syn_raw\rgb\00280.png'
+frame 280 done
+08:19.109  render           | Saved: 'C:\tmp\syn_raw\rgb\00283.png'
+frame 283 done
+08:21.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00286.png'
+frame 286 done
+08:23.766  render           | Saved: 'C:\tmp\syn_raw\rgb\00289.png'
+frame 289 done
+08:31.578  render           | Saved: 'C:\tmp\syn_raw\rgb\00292.png'
+frame 292 done
+08:39.062  render           | Saved: 'C:\tmp\syn_raw\rgb\00295.png'
+frame 295 done
+08:44.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00298.png'
+frame 298 done
+08:46.406  render           | Saved: 'C:\tmp\syn_raw\rgb\00301.png'
+frame 301 done
+08:49.516  render           | Saved: 'C:\tmp\syn_raw\rgb\00304.png'
+frame 304 done
+08:52.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00307.png'
+frame 307 done
+08:55.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00310.png'
+frame 310 done
+08:57.922  render           | Saved: 'C:\tmp\syn_raw\rgb\00313.png'
+frame 313 done
+09:00.375  render           | Saved: 'C:\tmp\syn_raw\rgb\00316.png'
+frame 316 done
+09:02.828  render           | Saved: 'C:\tmp\syn_raw\rgb\00319.png'
+frame 319 done
+09:05.250  render           | Saved: 'C:\tmp\syn_raw\rgb\00322.png'
+frame 322 done
+09:07.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00325.png'
+frame 325 done
+09:17.328  render           | Saved: 'C:\tmp\syn_raw\rgb\00328.png'
+frame 328 done
+09:23.156  render           | Saved: 'C:\tmp\syn_raw\rgb\00331.png'
+frame 331 done
+09:26.234  render           | Saved: 'C:\tmp\syn_raw\rgb\00334.png'
+frame 334 done
+09:29.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00337.png'
+frame 337 done
+09:31.469  render           | Saved: 'C:\tmp\syn_raw\rgb\00340.png'
+frame 340 done
+09:33.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00343.png'
+frame 343 done
+09:34.375  render           | Saved: 'C:\tmp\syn_raw\rgb\00346.png'
+frame 346 done
+09:39.812  render           | Saved: 'C:\tmp\syn_raw\rgb\00349.png'
+frame 349 done
+09:44.781  render           | Saved: 'C:\tmp\syn_raw\rgb\00352.png'
+frame 352 done
+09:49.859  render           | Saved: 'C:\tmp\syn_raw\rgb\00355.png'
+frame 355 done
+09:57.000  render           | Saved: 'C:\tmp\syn_raw\rgb\00358.png'
+frame 358 done
+10:03.703  render           | Saved: 'C:\tmp\syn_raw\rgb\00361.png'
+frame 361 done
+10:10.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00364.png'
+frame 364 done
+10:16.766  render           | Saved: 'C:\tmp\syn_raw\rgb\00367.png'
+frame 367 done
+10:20.766  render           | Saved: 'C:\tmp\syn_raw\rgb\00370.png'
+frame 370 done
+10:24.734  render           | Saved: 'C:\tmp\syn_raw\rgb\00373.png'
+frame 373 done
+10:28.687  render           | Saved: 'C:\tmp\syn_raw\rgb\00376.png'
+frame 376 done
+10:33.094  render           | Saved: 'C:\tmp\syn_raw\rgb\00379.png'
+frame 379 done
+10:36.891  render           | Saved: 'C:\tmp\syn_raw\rgb\00382.png'
+frame 382 done
+10:42.797  render           | Saved: 'C:\tmp\syn_raw\rgb\00385.png'
+frame 385 done
+10:48.516  render           | Saved: 'C:\tmp\syn_raw\rgb\00388.png'
+frame 388 done
+10:51.219  render           | Saved: 'C:\tmp\syn_raw\rgb\00391.png'
+frame 391 done
+10:52.656  render           | Saved: 'C:\tmp\syn_raw\rgb\00394.png'
+frame 394 done
+10:54.219  render           | Saved: 'C:\tmp\syn_raw\rgb\00397.png'
+frame 397 done
+10:55.625  render           | Saved: 'C:\tmp\syn_raw\rgb\00400.png'
+frame 400 done
+11:00.359  render           | Saved: 'C:\tmp\syn_raw\rgb\00403.png'
+frame 403 done
+11:05.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00406.png'
+frame 406 done
+11:09.812  render           | Saved: 'C:\tmp\syn_raw\rgb\00409.png'
+frame 409 done
+11:13.828  render           | Saved: 'C:\tmp\syn_raw\rgb\00412.png'
+frame 412 done
+11:17.484  render           | Saved: 'C:\tmp\syn_raw\rgb\00415.png'
+frame 415 done
+11:22.062  render           | Saved: 'C:\tmp\syn_raw\rgb\00418.png'
+frame 418 done
+11:28.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00421.png'
+frame 421 done
+11:34.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00424.png'
+frame 424 done
+11:40.906  render           | Saved: 'C:\tmp\syn_raw\rgb\00427.png'
+frame 427 done
+11:44.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00430.png'
+frame 430 done
+11:48.844  render           | Saved: 'C:\tmp\syn_raw\rgb\00433.png'
+frame 433 done
+11:52.734  render           | Saved: 'C:\tmp\syn_raw\rgb\00436.png'
+frame 436 done
+12:00.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00439.png'
+frame 439 done
+12:06.250  render           | Saved: 'C:\tmp\syn_raw\rgb\00442.png'
+frame 442 done
+12:12.125  render           | Saved: 'C:\tmp\syn_raw\rgb\00445.png'
+frame 445 done
+12:17.641  render           | Saved: 'C:\tmp\syn_raw\rgb\00448.png'
+frame 448 done
+12:22.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00451.png'
+frame 451 done
+12:27.047  render           | Saved: 'C:\tmp\syn_raw\rgb\00454.png'
+frame 454 done
+12:31.781  render           | Saved: 'C:\tmp\syn_raw\rgb\00457.png'
+frame 457 done
+12:36.297  render           | Saved: 'C:\tmp\syn_raw\rgb\00460.png'
+frame 460 done
+12:40.344  render           | Saved: 'C:\tmp\syn_raw\rgb\00463.png'
+frame 463 done
+12:42.641  render           | Saved: 'C:\tmp\syn_raw\rgb\00466.png'
+frame 466 done
+12:44.719  render           | Saved: 'C:\tmp\syn_raw\rgb\00469.png'
+frame 469 done
+12:47.016  render           | Saved: 'C:\tmp\syn_raw\rgb\00472.png'
+frame 472 done
+12:49.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00475.png'
+frame 475 done
+12:51.547  render           | Saved: 'C:\tmp\syn_raw\rgb\00478.png'
+frame 478 done
+12:52.891  render           | Saved: 'C:\tmp\syn_raw\rgb\00481.png'
+frame 481 done
+12:54.484  render           | Saved: 'C:\tmp\syn_raw\rgb\00484.png'
+frame 484 done
+12:55.828  render           | Saved: 'C:\tmp\syn_raw\rgb\00487.png'
+frame 487 done
+12:57.375  render           | Saved: 'C:\tmp\syn_raw\rgb\00490.png'
+frame 490 done
+12:58.844  render           | Saved: 'C:\tmp\syn_raw\rgb\00493.png'
+frame 493 done
+13:00.594  render           | Saved: 'C:\tmp\syn_raw\rgb\00496.png'
+frame 496 done
+13:02.000  render           | Saved: 'C:\tmp\syn_raw\rgb\00499.png'
+frame 499 done
+13:04.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00502.png'
+frame 502 done
+13:06.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00505.png'
+frame 505 done
+13:08.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00508.png'
+frame 508 done
+13:10.891  render           | Saved: 'C:\tmp\syn_raw\rgb\00511.png'
+frame 511 done
+13:17.094  render           | Saved: 'C:\tmp\syn_raw\rgb\00514.png'
+frame 514 done
+13:23.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00517.png'
+frame 517 done
+13:29.172  render           | Saved: 'C:\tmp\syn_raw\rgb\00520.png'
+frame 520 done
+13:35.156  render           | Saved: 'C:\tmp\syn_raw\rgb\00523.png'
+frame 523 done
+13:42.609  render           | Saved: 'C:\tmp\syn_raw\rgb\00526.png'
+frame 526 done
+13:44.094  render           | Saved: 'C:\tmp\syn_raw\rgb\00529.png'
+frame 529 done
+13:46.500  render           | Saved: 'C:\tmp\syn_raw\rgb\00532.png'
+frame 532 done
+13:48.594  render           | Saved: 'C:\tmp\syn_raw\rgb\00535.png'
+frame 535 done
+13:55.859  render           | Saved: 'C:\tmp\syn_raw\rgb\00538.png'
+frame 538 done
+14:01.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00541.png'
+frame 541 done
+14:07.312  render           | Saved: 'C:\tmp\syn_raw\rgb\00544.png'
+frame 544 done
+14:13.016  render           | Saved: 'C:\tmp\syn_raw\rgb\00547.png'
+frame 547 done
+14:19.141  render           | Saved: 'C:\tmp\syn_raw\rgb\00550.png'
+frame 550 done
+14:24.891  render           | Saved: 'C:\tmp\syn_raw\rgb\00553.png'
+frame 553 done
+14:30.422  render           | Saved: 'C:\tmp\syn_raw\rgb\00556.png'
+frame 556 done
+14:33.547  render           | Saved: 'C:\tmp\syn_raw\rgb\00559.png'
+frame 559 done
+14:34.969  render           | Saved: 'C:\tmp\syn_raw\rgb\00562.png'
+frame 562 done
+14:36.484  render           | Saved: 'C:\tmp\syn_raw\rgb\00565.png'
+frame 565 done
+14:38.062  render           | Saved: 'C:\tmp\syn_raw\rgb\00568.png'
+frame 568 done
+14:39.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00571.png'
+frame 571 done
+14:43.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00574.png'
+frame 574 done
+14:47.250  render           | Saved: 'C:\tmp\syn_raw\rgb\00577.png'
+frame 577 done
+14:52.297  render           | Saved: 'C:\tmp\syn_raw\rgb\00580.png'
+frame 580 done
+14:55.750  render           | Saved: 'C:\tmp\syn_raw\rgb\00583.png'
+frame 583 done
+14:58.531  render           | Saved: 'C:\tmp\syn_raw\rgb\00586.png'
+frame 586 done
+15:00.344  render           | Saved: 'C:\tmp\syn_raw\rgb\00589.png'
+frame 589 done
+15:04.656  render           | Saved: 'C:\tmp\syn_raw\rgb\00592.png'
+frame 592 done
+15:08.859  render           | Saved: 'C:\tmp\syn_raw\rgb\00595.png'
+frame 595 done
+15:15.578  render           | Saved: 'C:\tmp\syn_raw\rgb\00598.png'
+frame 598 done
+EXPORT DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,35 @@
+{
+ "beats": {
+  "tested": 70,
+  "yolo": 158,
+  "cutoff": 216,
+  "adds": 367,
+  "twelve": 432,
+  "ceiling": 532,
+  "yoloe_match": 611,
+  "speed": 685,
+  "fps": 746,
+  "against": 790
+ },
+ "length": 824,
+ "est_words": 64,
+ "vo": "Then the detector. We tested OWLv2 base and large, YOLO-World and YOLOE. Lowering the confidence cutoff from 0.25 to 0.1 adds about 0.02, but closes only 12% of the detection gap, and no detector beats OWLv2 by more than a hundredth. The detector is now the ceiling.  But YOLOE matches OWLv2's accuracy at nearly three times the speed: 48 frames per second against 17.",
+ "cues": {
+  "tested": "We tested OWLv2 base",
+  "yolo": "YOLO-World and YOLOE",
+  "cutoff": "Lowering the confidence cutoff",
+  "adds": "adds about 0.02",
+  "twelve": "closes only 12%",
+  "ceiling": "detector is now the ceiling",
+  "yoloe_match": "YOLOE matches OWLv2's accuracy",
+  "speed": "nearly three times",
+  "fps": "48 frames per second",
+  "against": "against 17"
+ },
+ "audio": {
+  "stem": "S6_Detect",
+  "start_s": 0.211
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S6_Detect.wav",
+ "audio_offset_frames": 0
+}

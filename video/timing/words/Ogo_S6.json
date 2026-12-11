@@ -1,0 +1,416 @@
+[
+{
+"word": "Then",
+"start": 0.587,
+"end": 0.827,
+"score": 0.946
+},
+{
+"word": "the",
+"start": 0.927,
+"end": 1.027,
+"score": 0.986
+},
+{
+"word": "2D",
+"start": 1.087,
+"end": 1.407,
+"score": 0.775
+},
+{
+"word": "detectors.",
+"start": 1.447,
+"end": 2.048,
+"score": 0.854
+},
+{
+"word": "We",
+"start": 2.828,
+"end": 2.948,
+"score": 0.979
+},
+{
+"word": "tested",
+"start": 2.988,
+"end": 3.308,
+"score": 0.867
+},
+{
+"word": "ALVI",
+"start": 3.448,
+"end": 3.708,
+"score": 0.938
+},
+{
+"word": "2's",
+"start": 3.748,
+"end": 4.028,
+"score": 0.652
+},
+{
+"word": "base",
+"start": 4.108,
+"end": 4.408,
+"score": 0.894
+},
+{
+"word": "and",
+"start": 4.508,
+"end": 4.609,
+"score": 0.883
+},
+{
+"word": "large,",
+"start": 4.669,
+"end": 5.029,
+"score": 0.914
+},
+{
+"word": "YOLO",
+"start": 5.569,
+"end": 5.889,
+"score": 0.902
+},
+{
+"word": "World,",
+"start": 5.929,
+"end": 6.289,
+"score": 0.875
+},
+{
+"word": "and",
+"start": 6.609,
+"end": 6.709,
+"score": 0.863
+},
+{
+"word": "YOLO-E.",
+"start": 6.789,
+"end": 7.45,
+"score": 0.941
+},
+{
+"word": "Lowering",
+"start": 8.23,
+"end": 8.63,
+"score": 0.862
+},
+{
+"word": "the",
+"start": 8.71,
+"end": 8.85,
+"score": 0.988
+},
+{
+"word": "confidence",
+"start": 8.99,
+"end": 9.49,
+"score": 0.96
+},
+{
+"word": "cutoff",
+"start": 9.57,
+"end": 9.97,
+"score": 0.801
+},
+{
+"word": "from",
+"start": 10.211,
+"end": 10.371,
+"score": 0.849
+},
+{
+"word": "0.25",
+"start": 10.391,
+"end": 10.951,
+"score": 0.719
+},
+{
+"word": "to",
+"start": 11.031,
+"end": 11.651,
+"score": 0.696
+},
+{
+"word": "0.1",
+"start": 12.051,
+"end": 12.752,
+"score": 0.61
+},
+{
+"word": "adds",
+"start": 13.232,
+"end": 13.412,
+"score": 0.889
+},
+{
+"word": "about",
+"start": 13.452,
+"end": 13.672,
+"score": 0.889
+},
+{
+"word": "0.02,",
+"start": 13.732,
+"end": 14.732,
+"score": 0.732
+},
+{
+"word": "but",
+"start": 15.212,
+"end": 15.332,
+"score": 0.896
+},
+{
+"word": "closes",
+"start": 15.412,
+"end": 15.793,
+"score": 0.871
+},
+{
+"word": "only",
+"start": 15.893,
+"end": 16.073,
+"score": 0.855
+},
+{
+"word": "12%",
+"start": 16.093,
+"end": 16.793,
+"score": 0.486
+},
+{
+"word": "of",
+"start": 16.873,
+"end": 16.953,
+"score": 0.822
+},
+{
+"word": "the",
+"start": 16.993,
+"end": 17.093,
+"score": 0.705
+},
+{
+"word": "detection",
+"start": 17.173,
+"end": 17.673,
+"score": 0.865
+},
+{
+"word": "gap.",
+"start": 17.733,
+"end": 17.973,
+"score": 0.99
+},
+{
+"word": "And",
+"start": 18.594,
+"end": 18.694,
+"score": 0.884
+},
+{
+"word": "no",
+"start": 18.754,
+"end": 18.914,
+"score": 0.902
+},
+{
+"word": "detector",
+"start": 18.954,
+"end": 19.434,
+"score": 0.889
+},
+{
+"word": "beats",
+"start": 19.574,
+"end": 19.854,
+"score": 0.919
+},
+{
+"word": "ALVI",
+"start": 20.034,
+"end": 20.314,
+"score": 0.948
+},
+{
+"word": "2",
+"start": 20.374,
+"end": 20.614,
+"score": 0.817
+},
+{
+"word": "by",
+"start": 20.814,
+"end": 20.955,
+"score": 0.981
+},
+{
+"word": "more",
+"start": 21.015,
+"end": 21.175,
+"score": 0.845
+},
+{
+"word": "than",
+"start": 21.195,
+"end": 21.355,
+"score": 0.84
+},
+{
+"word": "a",
+"start": 21.375,
+"end": 21.395,
+"score": 0.0
+},
+{
+"word": "hundredth.",
+"start": 21.755,
+"end": 22.155,
+"score": 0.971
+},
+{
+"word": "The",
+"start": 23.527,
+"end": 23.647,
+"score": 0.858
+},
+{
+"word": "detector",
+"start": 23.727,
+"end": 24.188,
+"score": 0.853
+},
+{
+"word": "is",
+"start": 24.228,
+"end": 24.288,
+"score": 0.824
+},
+{
+"word": "now",
+"start": 24.368,
+"end": 24.528,
+"score": 0.87
+},
+{
+"word": "the",
+"start": 24.568,
+"end": 24.668,
+"score": 0.979
+},
+{
+"word": "ceiling,",
+"start": 24.708,
+"end": 25.109,
+"score": 0.881
+},
+{
+"word": "but",
+"start": 25.569,
+"end": 25.669,
+"score": 0.85
+},
+{
+"word": "YOLO-E",
+"start": 25.729,
+"end": 26.27,
+"score": 0.954
+},
+{
+"word": "matches",
+"start": 26.33,
+"end": 26.77,
+"score": 0.843
+},
+{
+"word": "OWLv2's",
+"start": 26.93,
+"end": 27.511,
+"score": 0.651
+},
+{
+"word": "accuracy",
+"start": 27.611,
+"end": 28.152,
+"score": 0.882
+},
+{
+"word": "at",
+"start": 28.512,
+"end": 28.652,
+"score": 0.812
+},
+{
+"word": "nearly",
+"start": 28.812,
+"end": 29.153,
+"score": 0.844
+},
+{
+"word": "three",
+"start": 29.233,
+"end": 29.433,
+"score": 0.809
+},
+{
+"word": "times",
+"start": 29.473,
+"end": 29.693,
+"score": 0.859
+},
+{
+"word": "the",
+"start": 29.733,
+"end": 29.833,
+"score": 0.345
+},
+{
+"word": "speed,",
+"start": 29.893,
+"end": 30.214,
+"score": 0.901
+},
+{
+"word": "with",
+"start": 30.594,
+"end": 30.774,
+"score": 0.828
+},
+{
+"word": "48",
+"start": 30.854,
+"end": 31.135,
+"score": 0.59
+},
+{
+"word": "frames",
+"start": 31.395,
+"end": 31.695,
+"score": 0.776
+},
+{
+"word": "per",
+"start": 31.755,
+"end": 31.895,
+"score": 0.975
+},
+{
+"word": "second",
+"start": 31.935,
+"end": 32.236,
+"score": 0.9
+},
+{
+"word": "against",
+"start": 32.316,
+"end": 32.556,
+"score": 0.936
+},
+{
+"word": "17.",
+"start": 32.576,
+"end": 32.716,
+"score": 0.999
+}
+]

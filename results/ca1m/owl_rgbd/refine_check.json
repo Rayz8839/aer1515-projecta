@@ -1,0 +1,9 @@
+{
+ "depth": "none",
+ "use_2d": false,
+ "use_points": false,
+ "use_weights": true,
+ "robust": true,
+ "lam": 1.0,
+ "prior_w": 0.0
+}

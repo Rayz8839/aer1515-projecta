@@ -1,0 +1,266 @@
+[
+{
+"word": "With",
+"start": 0.091,
+"end": 0.291,
+"score": 0.8
+},
+{
+"word": "true",
+"start": 0.452,
+"end": 0.712,
+"score": 0.927
+},
+{
+"word": "2D",
+"start": 0.792,
+"end": 1.073,
+"score": 0.761
+},
+{
+"word": "boxes,",
+"start": 1.113,
+"end": 1.553,
+"score": 0.879
+},
+{
+"word": "which",
+"start": 1.654,
+"end": 1.794,
+"score": 0.919
+},
+{
+"word": "are",
+"start": 1.854,
+"end": 1.934,
+"score": 0.852
+},
+{
+"word": "projected",
+"start": 1.974,
+"end": 2.435,
+"score": 0.865
+},
+{
+"word": "from",
+"start": 2.495,
+"end": 2.655,
+"score": 0.712
+},
+{
+"word": "the",
+"start": 2.695,
+"end": 2.755,
+"score": 0.959
+},
+{
+"word": "annotated",
+"start": 2.836,
+"end": 3.376,
+"score": 0.861
+},
+{
+"word": "3D",
+"start": 3.396,
+"end": 3.777,
+"score": 0.71
+},
+{
+"word": "boxes",
+"start": 4.098,
+"end": 4.478,
+"score": 0.895
+},
+{
+"word": "onto",
+"start": 4.558,
+"end": 4.779,
+"score": 0.814
+},
+{
+"word": "the",
+"start": 4.799,
+"end": 4.879,
+"score": 0.8
+},
+{
+"word": "current",
+"start": 4.919,
+"end": 5.219,
+"score": 0.884
+},
+{
+"word": "frame",
+"start": 5.259,
+"end": 5.56,
+"score": 0.753
+},
+{
+"word": "and",
+"start": 6.001,
+"end": 6.121,
+"score": 0.631
+},
+{
+"word": "LiDAR,",
+"start": 6.181,
+"end": 6.662,
+"score": 0.91
+},
+{
+"word": "Boxer",
+"start": 7.062,
+"end": 7.443,
+"score": 0.887
+},
+{
+"word": "reaches",
+"start": 7.483,
+"end": 7.804,
+"score": 0.866
+},
+{
+"word": "0.45.",
+"start": 7.864,
+"end": 8.945,
+"score": 0.66
+},
+{
+"word": "Without",
+"start": 9.727,
+"end": 10.187,
+"score": 0.825
+},
+{
+"word": "V2's",
+"start": 10.267,
+"end": 10.788,
+"score": 0.596
+},
+{
+"word": "boxes,",
+"start": 10.828,
+"end": 11.289,
+"score": 0.807
+},
+{
+"word": "0.216.",
+"start": 11.57,
+"end": 12.832,
+"score": 0.772
+},
+{
+"word": "And",
+"start": 13.473,
+"end": 13.573,
+"score": 0.959
+},
+{
+"word": "without",
+"start": 13.633,
+"end": 14.013,
+"score": 0.715
+},
+{
+"word": "depth,",
+"start": 14.094,
+"end": 15.516,
+"score": 0.803
+},
+{
+"word": "0.1.",
+"start": 15.536,
+"end": 15.816,
+"score": 0.898
+},
+{
+"word": "So",
+"start": 16.417,
+"end": 16.598,
+"score": 0.738
+},
+{
+"word": "these",
+"start": 16.678,
+"end": 16.878,
+"score": 0.796
+},
+{
+"word": "are",
+"start": 16.978,
+"end": 17.118,
+"score": 0.612
+},
+{
+"word": "two",
+"start": 17.379,
+"end": 17.579,
+"score": 0.889
+},
+{
+"word": "gaps,",
+"start": 17.639,
+"end": 18.02,
+"score": 0.811
+},
+{
+"word": "a",
+"start": 18.34,
+"end": 18.36,
+"score": 0.975
+},
+{
+"word": "detection",
+"start": 18.421,
+"end": 19.002,
+"score": 0.936
+},
+{
+"word": "gap",
+"start": 19.082,
+"end": 19.382,
+"score": 0.9
+},
+{
+"word": "and",
+"start": 19.542,
+"end": 19.623,
+"score": 0.925
+},
+{
+"word": "depth",
+"start": 19.683,
+"end": 19.923,
+"score": 0.843
+},
+{
+"word": "gap.",
+"start": 19.963,
+"end": 20.264,
+"score": 0.956
+},
+{
+"word": "We",
+"start": 20.644,
+"end": 20.784,
+"score": 0.994
+},
+{
+"word": "attack",
+"start": 20.865,
+"end": 21.245,
+"score": 0.893
+},
+{
+"word": "depth",
+"start": 21.526,
+"end": 21.826,
+"score": 0.806
+},
+{
+"word": "first.",
+"start": 22.006,
+"end": 22.327,
+"score": 0.904
+}
+]

@@ -1,0 +1,2 @@
+ca1m-syn-room: 200 frames, 45 raw boxes/frame, 32.0 frames/s (detector only)
+yoloe_syn: cutoff 0.019 | size filter on | 21.0 boxes/frame | detector 32.3 frames/s

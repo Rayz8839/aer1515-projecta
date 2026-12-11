@@ -1,0 +1,794 @@
+[
+{
+"word": "Boxer",
+"start": 1.194,
+"end": 1.554,
+"score": 0.679
+},
+{
+"word": "works",
+"start": 1.574,
+"end": 1.835,
+"score": 0.734
+},
+{
+"word": "in",
+"start": 1.895,
+"end": 1.995,
+"score": 0.355
+},
+{
+"word": "three",
+"start": 2.095,
+"end": 2.275,
+"score": 0.744
+},
+{
+"word": "steps.",
+"start": 2.315,
+"end": 2.635,
+"score": 0.946
+},
+{
+"word": "A",
+"start": 3.076,
+"end": 3.156,
+"score": 0.464
+},
+{
+"word": "2D",
+"start": 3.296,
+"end": 3.576,
+"score": 0.75
+},
+{
+"word": "detector,",
+"start": 3.616,
+"end": 4.157,
+"score": 0.803
+},
+{
+"word": "Owl",
+"start": 4.437,
+"end": 4.617,
+"score": 0.742
+},
+{
+"word": "V2,",
+"start": 4.637,
+"end": 4.998,
+"score": 0.848
+},
+{
+"word": "draws",
+"start": 5.318,
+"end": 5.618,
+"score": 0.634
+},
+{
+"word": "boxes",
+"start": 5.678,
+"end": 6.019,
+"score": 0.926
+},
+{
+"word": "on",
+"start": 6.099,
+"end": 6.179,
+"score": 0.834
+},
+{
+"word": "each",
+"start": 6.219,
+"end": 6.399,
+"score": 0.898
+},
+{
+"word": "frame.",
+"start": 6.479,
+"end": 6.759,
+"score": 0.896
+},
+{
+"word": "Box",
+"start": 7.34,
+"end": 7.54,
+"score": 0.902
+},
+{
+"word": "on",
+"start": 7.58,
+"end": 7.66,
+"score": 0.833
+},
+{
+"word": "it,",
+"start": 7.7,
+"end": 7.8,
+"score": 0.979
+},
+{
+"word": "a",
+"start": 7.98,
+"end": 8.041,
+"score": 0.878
+},
+{
+"word": "transformer,",
+"start": 8.081,
+"end": 8.801,
+"score": 0.964
+},
+{
+"word": "a",
+"start": 9.102,
+"end": 9.182,
+"score": 0.486
+},
+{
+"word": "Dyno",
+"start": 9.222,
+"end": 9.622,
+"score": 0.84
+},
+{
+"word": "V3",
+"start": 9.662,
+"end": 10.263,
+"score": 0.758
+},
+{
+"word": "features",
+"start": 10.303,
+"end": 10.743,
+"score": 0.892
+},
+{
+"word": "camera",
+"start": 10.903,
+"end": 11.324,
+"score": 0.712
+},
+{
+"word": "rays",
+"start": 11.364,
+"end": 11.604,
+"score": 0.647
+},
+{
+"word": "and",
+"start": 11.684,
+"end": 11.784,
+"score": 0.941
+},
+{
+"word": "sparse",
+"start": 11.824,
+"end": 12.305,
+"score": 0.836
+},
+{
+"word": "depth.",
+"start": 12.505,
+"end": 12.745,
+"score": 0.567
+},
+{
+"word": "Turns",
+"start": 13.345,
+"end": 13.666,
+"score": 0.855
+},
+{
+"word": "each",
+"start": 13.806,
+"end": 13.986,
+"score": 0.856
+},
+{
+"word": "2D",
+"start": 14.066,
+"end": 14.427,
+"score": 0.749
+},
+{
+"word": "box",
+"start": 14.467,
+"end": 14.747,
+"score": 0.976
+},
+{
+"word": "into",
+"start": 14.967,
+"end": 15.207,
+"score": 0.877
+},
+{
+"word": "gravity-aligned",
+"start": 15.247,
+"end": 16.068,
+"score": 0.764
+},
+{
+"word": "7DOF",
+"start": 16.408,
+"end": 17.309,
+"score": 0.78
+},
+{
+"word": "box,",
+"start": 17.369,
+"end": 17.63,
+"score": 0.758
+},
+{
+"word": "center,",
+"start": 18.25,
+"end": 18.63,
+"score": 0.82
+},
+{
+"word": "size,",
+"start": 19.131,
+"end": 19.491,
+"score": 0.977
+},
+{
+"word": "and",
+"start": 19.892,
+"end": 19.972,
+"score": 0.836
+},
+{
+"word": "heading.",
+"start": 20.012,
+"end": 20.292,
+"score": 0.98
+},
+{
+"word": "It",
+"start": 20.993,
+"end": 21.053,
+"score": 0.998
+},
+{
+"word": "predicts",
+"start": 21.113,
+"end": 21.493,
+"score": 0.841
+},
+{
+"word": "the",
+"start": 21.533,
+"end": 21.633,
+"score": 0.95
+},
+{
+"word": "full",
+"start": 21.653,
+"end": 21.874,
+"score": 0.923
+},
+{
+"word": "size,",
+"start": 21.914,
+"end": 22.234,
+"score": 0.993
+},
+{
+"word": "even",
+"start": 22.714,
+"end": 22.874,
+"score": 0.88
+},
+{
+"word": "the",
+"start": 22.914,
+"end": 23.015,
+"score": 0.918
+},
+{
+"word": "far",
+"start": 23.055,
+"end": 23.315,
+"score": 0.834
+},
+{
+"word": "side",
+"start": 23.435,
+"end": 23.695,
+"score": 0.724
+},
+{
+"word": "the",
+"start": 23.735,
+"end": 23.815,
+"score": 0.959
+},
+{
+"word": "camera",
+"start": 23.855,
+"end": 24.236,
+"score": 0.834
+},
+{
+"word": "can't",
+"start": 24.276,
+"end": 24.576,
+"score": 0.776
+},
+{
+"word": "see.",
+"start": 24.636,
+"end": 24.796,
+"score": 0.828
+},
+{
+"word": "Then,",
+"start": 25.777,
+"end": 25.997,
+"score": 0.988
+},
+{
+"word": "boxes",
+"start": 26.437,
+"end": 26.917,
+"score": 0.919
+},
+{
+"word": "of",
+"start": 27.017,
+"end": 27.077,
+"score": 1.0
+},
+{
+"word": "the",
+"start": 27.117,
+"end": 27.217,
+"score": 0.958
+},
+{
+"word": "same",
+"start": 27.277,
+"end": 27.557,
+"score": 0.914
+},
+{
+"word": "object",
+"start": 27.898,
+"end": 28.218,
+"score": 0.838
+},
+{
+"word": "are",
+"start": 28.358,
+"end": 28.458,
+"score": 0.841
+},
+{
+"word": "fused",
+"start": 28.518,
+"end": 28.858,
+"score": 0.813
+},
+{
+"word": "across",
+"start": 29.058,
+"end": 29.438,
+"score": 0.937
+},
+{
+"word": "frames",
+"start": 29.538,
+"end": 29.918,
+"score": 0.805
+},
+{
+"word": "into",
+"start": 30.198,
+"end": 30.438,
+"score": 0.887
+},
+{
+"word": "one",
+"start": 30.658,
+"end": 30.798,
+"score": 0.661
+},
+{
+"word": "room",
+"start": 31.018,
+"end": 31.258,
+"score": 0.926
+},
+{
+"word": "map.",
+"start": 31.318,
+"end": 31.558,
+"score": 0.855
+},
+{
+"word": "Boxer",
+"start": 32.259,
+"end": 32.619,
+"score": 0.781
+},
+{
+"word": "is",
+"start": 32.699,
+"end": 32.779,
+"score": 0.692
+},
+{
+"word": "class",
+"start": 32.859,
+"end": 33.219,
+"score": 0.907
+},
+{
+"word": "agnostic",
+"start": 33.379,
+"end": 34.319,
+"score": 0.927
+},
+{
+"word": "on",
+"start": 34.559,
+"end": 34.639,
+"score": 0.83
+},
+{
+"word": "purpose.",
+"start": 34.679,
+"end": 35.139,
+"score": 0.875
+},
+{
+"word": "It",
+"start": 35.959,
+"end": 36.019,
+"score": 0.999
+},
+{
+"word": "boxes",
+"start": 36.099,
+"end": 36.559,
+"score": 0.798
+},
+{
+"word": "everything",
+"start": 36.78,
+"end": 37.22,
+"score": 0.91
+},
+{
+"word": "and",
+"start": 37.66,
+"end": 37.74,
+"score": 0.963
+},
+{
+"word": "naming",
+"start": 37.8,
+"end": 38.16,
+"score": 0.893
+},
+{
+"word": "can",
+"start": 38.28,
+"end": 38.48,
+"score": 0.868
+},
+{
+"word": "come",
+"start": 38.58,
+"end": 38.84,
+"score": 0.866
+},
+{
+"word": "later.",
+"start": 38.88,
+"end": 39.22,
+"score": 0.894
+},
+{
+"word": "I'll",
+"start": 39.76,
+"end": 39.86,
+"score": 0.105
+},
+{
+"word": "change,",
+"start": 39.9,
+"end": 40.28,
+"score": 0.847
+},
+{
+"word": "replace",
+"start": 40.88,
+"end": 41.401,
+"score": 0.87
+},
+{
+"word": "the",
+"start": 41.441,
+"end": 41.541,
+"score": 0.763
+},
+{
+"word": "lidar",
+"start": 41.581,
+"end": 41.921,
+"score": 0.723
+},
+{
+"word": "with",
+"start": 42.081,
+"end": 42.241,
+"score": 0.97
+},
+{
+"word": "depth",
+"start": 42.341,
+"end": 42.601,
+"score": 0.918
+},
+{
+"word": "predicted",
+"start": 42.741,
+"end": 43.241,
+"score": 0.877
+},
+{
+"word": "from",
+"start": 43.261,
+"end": 43.381,
+"score": 0.963
+},
+{
+"word": "the",
+"start": 43.421,
+"end": 43.481,
+"score": 0.985
+},
+{
+"word": "video",
+"start": 43.521,
+"end": 43.861,
+"score": 0.738
+},
+{
+"word": "itself",
+"start": 43.961,
+"end": 44.381,
+"score": 0.847
+},
+{
+"word": "and",
+"start": 44.981,
+"end": 45.101,
+"score": 0.791
+},
+{
+"word": "then",
+"start": 45.181,
+"end": 45.422,
+"score": 0.876
+},
+{
+"word": "swap",
+"start": 45.862,
+"end": 46.222,
+"score": 0.846
+},
+{
+"word": "the",
+"start": 46.242,
+"end": 46.362,
+"score": 0.305
+},
+{
+"word": "detector.",
+"start": 46.402,
+"end": 46.982,
+"score": 0.74
+},
+{
+"word": "We",
+"start": 47.662,
+"end": 47.822,
+"score": 0.927
+},
+{
+"word": "use",
+"start": 47.922,
+"end": 48.103,
+"score": 0.614
+},
+{
+"word": "Apple's",
+"start": 48.283,
+"end": 48.643,
+"score": 0.794
+},
+{
+"word": "ACA1M",
+"start": 48.924,
+"end": 49.744,
+"score": 0.619
+},
+{
+"word": "iPad",
+"start": 50.385,
+"end": 50.766,
+"score": 0.798
+},
+{
+"word": "video",
+"start": 50.786,
+"end": 51.086,
+"score": 0.523
+},
+{
+"word": "with",
+"start": 51.126,
+"end": 51.266,
+"score": 0.844
+},
+{
+"word": "camera",
+"start": 51.326,
+"end": 51.667,
+"score": 0.716
+},
+{
+"word": "poses",
+"start": 51.687,
+"end": 52.147,
+"score": 0.864
+},
+{
+"word": "that",
+"start": 52.708,
+"end": 52.868,
+"score": 0.376
+},
+{
+"word": "are",
+"start": 52.928,
+"end": 53.028,
+"score": 0.537
+},
+{
+"word": "adept",
+"start": 53.048,
+"end": 53.389,
+"score": 0.77
+},
+{
+"word": "and",
+"start": 53.709,
+"end": 53.809,
+"score": 0.641
+},
+{
+"word": "3D",
+"start": 53.909,
+"end": 54.25,
+"score": 0.698
+},
+{
+"word": "boxes",
+"start": 54.31,
+"end": 54.77,
+"score": 0.852
+},
+{
+"word": "annotated",
+"start": 55.311,
+"end": 55.932,
+"score": 0.866
+},
+{
+"word": "on",
+"start": 55.952,
+"end": 55.992,
+"score": 0.0
+},
+{
+"word": "a",
+"start": 56.372,
+"end": 56.392,
+"score": 0.849
+},
+{
+"word": "laser",
+"start": 56.432,
+"end": 56.672,
+"score": 0.613
+},
+{
+"word": "scan.",
+"start": 56.692,
+"end": 57.033,
+"score": 0.896
+},
+{
+"word": "We",
+"start": 57.694,
+"end": 57.874,
+"score": 0.928
+},
+{
+"word": "evaluate",
+"start": 57.934,
+"end": 58.514,
+"score": 0.564
+},
+{
+"word": "on",
+"start": 58.655,
+"end": 58.715,
+"score": 0.998
+},
+{
+"word": "the",
+"start": 58.735,
+"end": 58.835,
+"score": 0.856
+},
+{
+"word": "same",
+"start": 58.875,
+"end": 59.255,
+"score": 0.906
+},
+{
+"word": "10",
+"start": 59.456,
+"end": 59.776,
+"score": 0.761
+},
+{
+"word": "rooms",
+"start": 59.836,
+"end": 60.136,
+"score": 0.775
+},
+{
+"word": "as",
+"start": 60.497,
+"end": 60.577,
+"score": 0.83
+},
+{
+"word": "a",
+"start": 60.637,
+"end": 60.677,
+"score": 0.733
+},
+{
+"word": "boxer",
+"start": 60.717,
+"end": 61.137,
+"score": 0.958
+},
+{
+"word": "with",
+"start": 61.638,
+"end": 61.758,
+"score": 0.938
+},
+{
+"word": "887",
+"start": 61.778,
+"end": 61.838,
+"score": 0.979
+},
+{
+"word": "objects.",
+"start": 61.858,
+"end": 62.119,
+"score": 0.34
+}
+]

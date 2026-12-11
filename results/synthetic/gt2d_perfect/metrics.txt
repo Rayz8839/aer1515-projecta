@@ -1,0 +1,8 @@
+
+/home/ogo/AER1515_Project/results/synthetic/gt2d_perfect  (1 seqs, 199 GT/pred frames, 199 frames with preds)
+               all   small  medium   large   AP@0.25
+per_frame    0.707   0.666   0.795   0.850   0.767
+per_scene    0.722   0.663   0.861   0.909   0.775
+per_frame: 2,644 true objects, 2,553 predicted boxes; found (recall) at IoU 0.05: 92.5%, at 0.25: 84.0%
+per_scene: 46 true objects, 48 predicted boxes; found (recall) at IoU 0.05: 87.0%, at 0.25: 84.8%
+wrote /home/ogo/AER1515_Project/results/synthetic/gt2d_perfect/metrics.json

@@ -1,22 +1,25 @@
-TABLE A. Class-agnostic 3D mAP on CA-1M (10 validation sequences)
+All numbers: class-agnostic 3D mAP on the 10 CA-1M validation videos (Boxer's), IoU 0.05-0.5.
+per frame = boxes of each frame vs objects visible in it (main metric). per scene = fused room boxes vs all objects.
+found = share of true objects that get any box with IoU >= 0.05 (per frame). gap closed = (x - none) / (LiDAR - none).
 
-Configuration               per-frame   paper  per-scene   paper
-OWLv2 boxes + depth             0.216   0.204      0.288   0.204
-OWLv2 boxes RGB only            0.100   0.081      0.095   0.081
-True 2D boxes + depth           0.450   0.412      0.404   0.434
-True 2D boxes RGB only          0.157   0.126      0.116   0.089
+TABLE A. Reproduction of Boxer (paper = Boxer, ECCV 2026, Tables 2-3)
 
-TABLE B. Per-frame mAP by object size (GT volume)
+Configuration                per-frame   paper  per-scene   paper
+OWLv2 boxes + LiDAR              0.216   0.204      0.288   0.204
+OWLv2 boxes, no depth            0.100   0.081      0.095   0.081
+True 2D boxes + LiDAR            0.450   0.412      0.404   0.434
+True 2D boxes, no depth          0.157   0.126      0.116   0.089
 
-Configuration                  all   small  medium   large  AP@0.25
-OWLv2 boxes + depth          0.216   0.096   0.296   0.388    0.230
-OWLv2 boxes RGB only         0.100   0.027   0.125   0.277    0.095
-True 2D boxes + depth        0.450   0.388   0.566   0.625    0.494
-True 2D boxes RGB only       0.157   0.080   0.218   0.452    0.151
+TABLE B. Per-frame mAP by object size (true volume: small < 0.01 m3 < medium < 0.1 m3 < large)
 
-GT objects counted per frame (summed over frames): small 28,797, medium 18,375, large 18,047
+                                            all  small medium  large  AP@.25  found
+OWLv2 + LiDAR                             0.216  0.096  0.296  0.388   0.230  43.6%
+OWLv2, no depth                           0.100  0.027  0.125  0.277   0.095  33.4%
+True 2D + LiDAR                           0.450  0.388  0.566  0.625   0.494  81.5%
+True 2D, no depth                         0.157  0.080  0.218  0.452   0.151  54.0%
+Ours: YOLOE + DA3-Nested + poses          0.188  0.079  0.229  0.389   0.191  51.6%
 
-TABLE C. Runtime on one RTX 5080 (16 GB), all frames, every sequence
+TABLE C. Runtime of Boxer on one RTX 5080 (16 GB), all frames, every sequence (OWLv2 + BoxerNet + fusion)
 
 Sequence             frames   owl_rgbd    owl_rgb  gt2d_rgbd   gt2d_rgb
 ca1m-val-42897521       565        43s         29s         29s         29s
@@ -30,5 +33,56 @@ ca1m-val-45662921      1134       101s         58s         61s         59s
 ca1m-val-45663113       386        30s         20s         21s         21s
 ca1m-val-47115543       699        53s         36s         38s         37s
 TOTAL                  6157       483s        317s        330s        320s
-frames / second                  12.7        19.4        18.7        19.2 
+frames / second                  12.7        19.4        18.7        19.2
 (owl_rgb reuses the OWLv2 detections from owl_rgbd, so it skips the detector.)
+
+TABLE D. Depth source (OWLv2 boxes, cutoff 0.25). Depth error vs iPad LiDAR over all 6,167 frames.
+
+Depth                              params              inputs  AbsRel  err m    mAP  small  scene  found   gap
+none                                    -                   -       -      -  0.100  0.027  0.095  33.4%    0%
+MoGe-2 ViT-S                          35M             1 image   0.117  0.220  0.072  0.017  0.059  29.5%  -24%
+DA3-Small                             80M   16 frames + poses   0.109  0.206  0.083  0.026  0.072  31.5%  -14%
+DA3-Metric-Large                     350M             1 image   0.087  0.162  0.101  0.031  0.108  34.6%    1%
+MoGe-3 ViT-G                        1.25B             1 image   0.070  0.137  0.116  0.043  0.122  36.2%   14%
+DA3-Nested-Giant-Large-1.1           1.4B   16 frames + poses   0.043  0.087  0.162  0.068  0.183  40.2%   54%
+iPad LiDAR                              -              sensor       -      -  0.216  0.096  0.288  43.6%  100%
+
+TABLE E. OWLv2 confidence cutoff 0.25 (Boxer default) vs 0.1
+
+                       mAP .25  mAP .1 small .25 small .1 found .25 found .1 scene .25 scene .1
+no depth                 0.100   0.110     0.027    0.031     33.4%    43.6%     0.095    0.096
+DA3-Nested + poses       0.162   0.182     0.068    0.078     40.2%    52.2%     0.183    0.184
+LiDAR                    0.216   0.243     0.096    0.111     43.6%    56.8%     0.288    0.280
+Share of the 2D-detection gap (LiDAR: OWLv2 0.216 -> true 2D 0.450) closed by cutoff 0.1: 12%
+
+TABLE F. 2D detector in front of Boxer (made by detect_2d.py; OWLv2 cutoff 0.1, YOLO models at the same boxes/frame).
+Size filter = Boxer's rule: drop 2D boxes under 5% or over 90% of the image. 'no filter' rows keep the same cutoff.
+Columns: per-frame mAP / small-object mAP / objects found (IoU 0.05), then per-scene mAP (scn).
+
+Detector                        cutoff  box/fr   fps   LiDAR  small  found    scn   DA3-N  small  found    scn   none
+OWLv2-B (Boxer's model)            0.1    22.0    17   0.243  0.110  57.4%  0.283   0.184  0.079  52.7%  0.172      -
+OWLv2-L                            0.1    22.0     8   0.235  0.108  57.2%  0.252   0.180  0.077  52.4%  0.163      -
+YOLO-World v2-X                 0.0422    22.0    40   0.213  0.100  55.0%  0.269   0.162  0.073  50.8%  0.184      -
+YOLOE-11L                        0.019    22.0    48   0.249  0.108  56.3%  0.275   0.188  0.079  51.6%  0.175  0.116
+OWLv2-B, no filter                 0.1    42.5    17   0.243  0.145  73.5%  0.207   0.171  0.086  65.0%  0.112      -
+OWLv2-L, no filter                 0.1    42.9     8   0.230  0.133  73.0%  0.188   0.164  0.078  64.5%  0.116      -
+YOLO-World v2-X, no filter      0.0422    35.7    40   0.232  0.153  69.2%  0.245   0.165  0.097  61.6%  0.151      -
+YOLOE-11L, no filter             0.019    38.8    48   0.268  0.165  72.1%  0.265   0.191  0.102  63.7%  0.152      -
+True 2D boxes                        -       -     -   0.450  0.388  81.5%
+
+TABLE G. Multi-view box refinement (refine_boxes.py via run_refine.py). Per-scene mAP only: refinement changes the room boxes.
+
+Variant                                      OWLv2+LiDAR  ours (YOLOE+DA3-N)  YOLOE, no depth
+Boxer averaging (no refinement)                    0.288               0.175            0.093
+box refinement (2D term + point term)              0.153               0.112                -
+box refinement, 2D term only                       0.230               0.162            0.093
+box refinement, point term only                    0.149                   -                -
+box refinement + prior_w 1                         0.241                   -                -
+box refinement + prior_w 10                        0.260               0.173                -
+
+TABLE H. Best camera + IMU configuration: YOLOE-11L 2D boxes + DA3-Nested-Giant (16 frames + CA-1M poses) depth + Boxer averaging
+
+per-frame mAP 0.188, per-scene 0.175, small 0.079, found 51.6%
+vs the paper's two setups (OWLv2 no depth 0.100, OWLv2 + LiDAR 0.216): closes 76% of the gap, +89% vs no depth, 87% of LiDAR
+same YOLOE boxes on every row (no depth 0.116, LiDAR 0.249): closes 55% of the depth gap
+Speed (RTX 5080, not optimised): YOLOE 48 fps + DA3-Nested ~8.5 fps (16-frame chunks) + BoxerNet ~19 fps.

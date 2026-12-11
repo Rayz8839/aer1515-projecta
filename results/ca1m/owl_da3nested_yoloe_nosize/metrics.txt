@@ -1,0 +1,19 @@
+==> filtering out: wall: 49
+==> filtering out: wall: 27
+==> filtering out: floor: 12
+==> filtering out: wall: 33
+==> filtering out: wall: 32
+==> filtering out: wall: 31
+==> filtering out: wall: 38
+==> filtering out: wall: 26
+==> filtering out: floor: 17
+==> filtering out: wall: 42
+==> filtering out: wall: 39
+
+/home/ogo/AER1515_Project/results/ca1m/owl_da3nested_yoloe_nosize  (10 seqs, 6157 GT/pred frames, 6157 frames with preds)
+               all   small  medium   large   AP@0.25
+per_frame    0.191   0.102   0.234   0.402   0.190
+per_scene    0.152   0.108   0.171   0.365   0.155
+per_frame: 65,219 true objects, 211,710 predicted boxes; found (recall) at IoU 0.05: 63.7%, at 0.25: 39.5%
+per_scene: 887 true objects, 1,482 predicted boxes; found (recall) at IoU 0.05: 56.6%, at 0.25: 37.8%
+wrote /home/ogo/AER1515_Project/results/ca1m/owl_da3nested_yoloe_nosize/metrics.json

@@ -1,0 +1,8 @@
+
+results/synthetic/yoloe_nodepth  (1 seqs, 199 GT/pred frames, 199 frames with preds)
+               all   small  medium   large   AP@0.25
+per_frame    0.088   0.014   0.082   0.491   0.077
+per_scene    0.095   0.025   0.093   0.614   0.090
+per_frame: 2,644 true objects, 3,843 predicted boxes; found (recall) at IoU 0.05: 48.3%, at 0.25: 26.6%
+per_scene: 46 true objects, 57 predicted boxes; found (recall) at IoU 0.05: 52.2%, at 0.25: 30.4%
+wrote results/synthetic/yoloe_nodepth/metrics.json

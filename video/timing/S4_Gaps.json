@@ -1,0 +1,30 @@
+{
+ "_note": "placeholder, ~2.5 words/s, 30fps. VO: 'With true 2D boxes and LiDAR, Boxer reaches 0.450. With OWLv2's boxes, 0.216. Without depth, 0.100. So there are two gaps: a detection gap and a depth gap. We attacked depth first.'",
+ "beats": {
+  "true_2d": 213,
+  "owlv2": 281,
+  "without_depth": 394,
+  "two_gaps": 501,
+  "detection_gap": 530,
+  "depth_gap": 566,
+  "depth_first": 606
+ },
+ "length": 654,
+ "est_words": 32,
+ "vo": "With true 2D boxes and LiDAR, Boxer reaches 0.450. With OWLv2's boxes, 0.216. Without depth, 0.100. So there are two gaps: a detection gap and a depth gap. We attacked depth first.",
+ "cues": {
+  "true_2d": "Boxer reaches 0.450",
+  "owlv2": "With OWLv2's boxes",
+  "without_depth": "Without depth, 0.100",
+  "two_gaps": "two gaps",
+  "detection_gap": "a detection gap",
+  "depth_gap": "a depth gap",
+  "depth_first": "attacked depth first"
+ },
+ "audio": {
+  "stem": "S4_Gaps",
+  "start_s": 0.091
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S4_Gaps.wav",
+ "audio_offset_frames": 0
+}

@@ -1,0 +1,51 @@
+{
+  "detector": "owlv2l",
+  "raw_from": "owlv2l",
+  "thresh": 0.1,
+  "size_filter": false,
+  "boxes_per_frame": 42.85,
+  "frames": 6167,
+  "detector_fps": 7.77,
+  "timing": {
+    "ca1m-val-45662921": {
+      "frames": 1135,
+      "seconds": 146.8
+    },
+    "ca1m-val-45261179": {
+      "frames": 280,
+      "seconds": 35.9
+    },
+    "ca1m-val-47115543": {
+      "frames": 700,
+      "seconds": 90.0
+    },
+    "ca1m-val-45261143": {
+      "frames": 660,
+      "seconds": 84.9
+    },
+    "ca1m-val-45261615": {
+      "frames": 518,
+      "seconds": 66.7
+    },
+    "ca1m-val-42897545": {
+      "frames": 335,
+      "seconds": 43.1
+    },
+    "ca1m-val-45261133": {
+      "frames": 1432,
+      "seconds": 184.1
+    },
+    "ca1m-val-42897552": {
+      "frames": 154,
+      "seconds": 19.7
+    },
+    "ca1m-val-45663113": {
+      "frames": 387,
+      "seconds": 49.8
+    },
+    "ca1m-val-42897521": {
+      "frames": 566,
+      "seconds": 72.9
+    }
+  }
+}

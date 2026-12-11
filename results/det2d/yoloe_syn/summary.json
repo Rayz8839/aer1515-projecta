@@ -1,0 +1,15 @@
+{
+  "detector": "yoloe",
+  "raw_from": "yoloe_syn",
+  "thresh": 0.019,
+  "size_filter": true,
+  "boxes_per_frame": 21.05,
+  "frames": 200,
+  "detector_fps": 32.26,
+  "timing": {
+    "ca1m-syn-room": {
+      "frames": 200,
+      "seconds": 6.2
+    }
+  }
+}

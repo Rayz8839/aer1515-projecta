@@ -6,7 +6,7 @@ Two modes:
     Output is converted to metres with DA3's rule depth_m = focal_px * output / 300,
     focal length taken at DA3's processing resolution.
   * multi-view (--chunk N, DA3NESTED-GIANT-LARGE-1.1): N consecutive frames at once,
-    with the iPad's ARKit camera poses and intrinsics (--poses). Output is already in
+    with CA-1M's camera poses (registered to the laser scan) and intrinsics (--poses). Output is already in
     metres; DA3 fits its predicted poses to the given ones and takes the metric
     scale from them (library default, align_to_input_ext_scale=True).
 
@@ -20,7 +20,7 @@ Runs in its own env (.venv-da3). For each frame it:
     .venv-da3/bin/python ca1m_eval/da3_depth.py                 # all 10 sequences
     .venv-da3/bin/python ca1m_eval/da3_depth.py --seqs ca1m-val-42897552 --max_frames 5
     .venv-da3/bin/python ca1m_eval/da3_depth.py --model depth-anything/DA3NESTED-GIANT-LARGE-1.1 \
-        --name da3nested --chunk 16 --poses                    # multi-view with ARKit poses
+        --name da3nested --chunk 16 --poses                    # multi-view with CA-1M poses
 """
 
 import argparse
@@ -65,7 +65,7 @@ def main():
     ap.add_argument("--max_frames", type=int, default=None)
     ap.add_argument("--process_res", type=int, default=504)
     ap.add_argument("--chunk", type=int, default=1, help="frames per multi-view call (1 = single image)")
-    ap.add_argument("--poses", action="store_true", help="give DA3 the ARKit poses + intrinsics (multi-view)")
+    ap.add_argument("--poses", action="store_true", help="give DA3 the CA-1M poses + intrinsics (multi-view)")
     args = ap.parse_args()
     focal_rule = "METRIC" in args.model.upper() and "NESTED" not in args.model.upper()
 

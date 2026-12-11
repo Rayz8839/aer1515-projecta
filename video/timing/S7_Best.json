@@ -1,0 +1,33 @@
+{
+ "beats": {
+  "pipeline": 27,
+  "yoloe": 92,
+  "da3n": 144,
+  "reaches": 241,
+  "better": 274,
+  "lidar": 333,
+  "gap": 348,
+  "same_boxes": 505,
+  "alone": 506
+ },
+ "length": 505,
+ "est_words": 41,
+ "vo": "Our best camera-plus-IMU pipeline is YOLOE boxes, DA3-Nested depth and Boxer's fusion. It reaches 0.188: 89% better than no depth, 87% of LiDAR, closing 76% of the gap. Even with the same YOLOE boxes on every row, depth alone closes 55%.",
+ "cues": {
+  "pipeline": "Our best camera-plus-IMU pipeline",
+  "yoloe": "YOLOE boxes,",
+  "da3n": "DA3-Nested depth",
+  "reaches": "It reaches 0.188:",
+  "better": "89% better than no depth,",
+  "lidar": "87% of LiDAR,",
+  "gap": "closing 76% of the gap.",
+  "same_boxes": "same YOLOE boxes on every row,",
+  "alone": "depth alone closes 55%."
+ },
+ "audio": {
+  "stem": "S7_Best",
+  "start_s": 0.215
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S7_Best.wav",
+ "audio_offset_frames": 0
+}

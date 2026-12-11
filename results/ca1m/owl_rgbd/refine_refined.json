@@ -1,0 +1,10 @@
+{
+ "depth": "lidar",
+ "use_2d": true,
+ "use_points": true,
+ "use_weights": true,
+ "robust": true,
+ "lam": 1.0,
+ "prior_w": 0.0,
+ "two_sided": false
+}

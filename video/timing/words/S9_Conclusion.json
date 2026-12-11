@@ -1,0 +1,500 @@
+[
+{
+"word": "In",
+"start": 0.151,
+"end": 0.231,
+"score": 0.994
+},
+{
+"word": "the",
+"start": 0.271,
+"end": 0.371,
+"score": 0.897
+},
+{
+"word": "end,",
+"start": 0.452,
+"end": 0.612,
+"score": 0.838
+},
+{
+"word": "multi-view",
+"start": 0.732,
+"end": 1.233,
+"score": 0.659
+},
+{
+"word": "depth",
+"start": 1.273,
+"end": 1.513,
+"score": 0.814
+},
+{
+"word": "closes",
+"start": 1.573,
+"end": 1.934,
+"score": 0.867
+},
+{
+"word": "most",
+"start": 1.994,
+"end": 2.194,
+"score": 0.635
+},
+{
+"word": "of",
+"start": 2.214,
+"end": 2.274,
+"score": 0.746
+},
+{
+"word": "the",
+"start": 2.314,
+"end": 2.374,
+"score": 0.993
+},
+{
+"word": "gap",
+"start": 2.414,
+"end": 2.655,
+"score": 0.911
+},
+{
+"word": "to",
+"start": 2.715,
+"end": 2.815,
+"score": 0.899
+},
+{
+"word": "a",
+"start": 2.855,
+"end": 2.895,
+"score": 0.683
+},
+{
+"word": "depth",
+"start": 2.955,
+"end": 3.175,
+"score": 0.882
+},
+{
+"word": "sensor,",
+"start": 3.195,
+"end": 3.576,
+"score": 0.734
+},
+{
+"word": "and",
+"start": 3.916,
+"end": 4.016,
+"score": 0.821
+},
+{
+"word": "YOLO-E",
+"start": 4.076,
+"end": 4.557,
+"score": 0.886
+},
+{
+"word": "makes",
+"start": 4.597,
+"end": 4.797,
+"score": 0.838
+},
+{
+"word": "the",
+"start": 4.817,
+"end": 4.898,
+"score": 0.968
+},
+{
+"word": "pipeline",
+"start": 4.938,
+"end": 5.358,
+"score": 0.748
+},
+{
+"word": "almost",
+"start": 5.418,
+"end": 5.679,
+"score": 0.893
+},
+{
+"word": "three",
+"start": 5.739,
+"end": 5.939,
+"score": 0.911
+},
+{
+"word": "times",
+"start": 5.979,
+"end": 6.239,
+"score": 0.771
+},
+{
+"word": "faster.",
+"start": 6.279,
+"end": 6.76,
+"score": 0.808
+},
+{
+"word": "We",
+"start": 7.161,
+"end": 7.301,
+"score": 0.943
+},
+{
+"word": "use",
+"start": 7.421,
+"end": 7.842,
+"score": 0.791
+},
+{
+"word": "CA-1M's",
+"start": 7.862,
+"end": 8.382,
+"score": 0.535
+},
+{
+"word": "poses,",
+"start": 8.482,
+"end": 8.923,
+"score": 0.983
+},
+{
+"word": "which",
+"start": 9.123,
+"end": 9.283,
+"score": 0.901
+},
+{
+"word": "are",
+"start": 9.364,
+"end": 9.464,
+"score": 0.684
+},
+{
+"word": "registered",
+"start": 9.484,
+"end": 10.004,
+"score": 0.837
+},
+{
+"word": "to",
+"start": 10.125,
+"end": 10.305,
+"score": 0.804
+},
+{
+"word": "a",
+"start": 10.345,
+"end": 10.385,
+"score": 0.974
+},
+{
+"word": "laser",
+"start": 10.445,
+"end": 10.765,
+"score": 0.568
+},
+{
+"word": "scan",
+"start": 10.785,
+"end": 11.086,
+"score": 0.916
+},
+{
+"word": "and",
+"start": 11.326,
+"end": 11.426,
+"score": 0.821
+},
+{
+"word": "cleaner",
+"start": 11.466,
+"end": 11.767,
+"score": 0.892
+},
+{
+"word": "than",
+"start": 11.807,
+"end": 11.967,
+"score": 0.832
+},
+{
+"word": "live",
+"start": 12.047,
+"end": 12.368,
+"score": 0.87
+},
+{
+"word": "IMU",
+"start": 12.508,
+"end": 12.868,
+"score": 0.831
+},
+{
+"word": "data,",
+"start": 12.908,
+"end": 13.249,
+"score": 0.958
+},
+{
+"word": "so",
+"start": 13.649,
+"end": 13.85,
+"score": 0.957
+},
+{
+"word": "fully",
+"start": 14.15,
+"end": 14.45,
+"score": 0.794
+},
+{
+"word": "estimated",
+"start": 14.551,
+"end": 14.931,
+"score": 0.885
+},
+{
+"word": "poses",
+"start": 14.991,
+"end": 15.412,
+"score": 0.917
+},
+{
+"word": "are",
+"start": 15.592,
+"end": 15.692,
+"score": 0.707
+},
+{
+"word": "currently",
+"start": 15.792,
+"end": 16.193,
+"score": 0.824
+},
+{
+"word": "untested.",
+"start": 16.313,
+"end": 16.814,
+"score": 0.932
+},
+{
+"word": "Failures",
+"start": 17.134,
+"end": 17.495,
+"score": 0.855
+},
+{
+"word": "are",
+"start": 17.555,
+"end": 17.655,
+"score": 0.759
+},
+{
+"word": "mostly",
+"start": 17.695,
+"end": 18.015,
+"score": 0.792
+},
+{
+"word": "from",
+"start": 18.075,
+"end": 18.236,
+"score": 0.911
+},
+{
+"word": "small",
+"start": 18.596,
+"end": 18.876,
+"score": 0.835
+},
+{
+"word": "and",
+"start": 18.916,
+"end": 18.997,
+"score": 0.86
+},
+{
+"word": "distant",
+"start": 19.057,
+"end": 19.377,
+"score": 0.912
+},
+{
+"word": "objects,",
+"start": 19.457,
+"end": 19.838,
+"score": 0.872
+},
+{
+"word": "but",
+"start": 20.198,
+"end": 20.318,
+"score": 0.923
+},
+{
+"word": "up",
+"start": 20.398,
+"end": 20.479,
+"score": 0.99
+},
+{
+"word": "close,",
+"start": 20.559,
+"end": 20.919,
+"score": 0.895
+},
+{
+"word": "we",
+"start": 21.019,
+"end": 21.159,
+"score": 0.974
+},
+{
+"word": "do",
+"start": 21.22,
+"end": 21.4,
+"score": 0.887
+},
+{
+"word": "match",
+"start": 21.46,
+"end": 21.7,
+"score": 0.959
+},
+{
+"word": "LiDAR's",
+"start": 21.76,
+"end": 22.101,
+"score": 0.606
+},
+{
+"word": "performance.",
+"start": 22.161,
+"end": 22.682,
+"score": 0.888
+},
+{
+"word": "For",
+"start": 23.022,
+"end": 23.182,
+"score": 0.944
+},
+{
+"word": "a",
+"start": 23.202,
+"end": 23.222,
+"score": 0.014
+},
+{
+"word": "robot,",
+"start": 23.282,
+"end": 23.683,
+"score": 0.762
+},
+{
+"word": "that's",
+"start": 23.783,
+"end": 24.003,
+"score": 0.709
+},
+{
+"word": "forgiving,",
+"start": 24.043,
+"end": 24.464,
+"score": 0.96
+},
+{
+"word": "because",
+"start": 24.524,
+"end": 24.824,
+"score": 0.84
+},
+{
+"word": "as",
+"start": 25.005,
+"end": 25.105,
+"score": 0.592
+},
+{
+"word": "it",
+"start": 25.185,
+"end": 25.245,
+"score": 0.894
+},
+{
+"word": "explores",
+"start": 25.345,
+"end": 25.826,
+"score": 0.747
+},
+{
+"word": "and",
+"start": 25.886,
+"end": 25.946,
+"score": 0.992
+},
+{
+"word": "gets",
+"start": 25.986,
+"end": 26.166,
+"score": 0.896
+},
+{
+"word": "closer,",
+"start": 26.226,
+"end": 26.667,
+"score": 0.813
+},
+{
+"word": "these",
+"start": 26.787,
+"end": 26.947,
+"score": 0.797
+},
+{
+"word": "objects",
+"start": 27.027,
+"end": 27.328,
+"score": 0.88
+},
+{
+"word": "come",
+"start": 27.388,
+"end": 27.548,
+"score": 0.907
+},
+{
+"word": "into",
+"start": 27.568,
+"end": 27.788,
+"score": 0.86
+},
+{
+"word": "range.",
+"start": 27.868,
+"end": 28.129,
+"score": 0.933
+},
+{
+"word": "Thanks",
+"start": 28.93,
+"end": 29.13,
+"score": 0.914
+},
+{
+"word": "for",
+"start": 29.15,
+"end": 29.27,
+"score": 0.746
+},
+{
+"word": "watching.",
+"start": 29.29,
+"end": 29.631,
+"score": 0.546
+}
+]

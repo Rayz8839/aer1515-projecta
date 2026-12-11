@@ -7,7 +7,7 @@
 #   gt2d_rgbd   GT         yes                  0.412 / 0.434
 #   gt2d_rgb    GT         no                   0.126 / 0.089
 #   owl_da3metric OWLv2    DA3METRIC-LARGE, single image        (ours, no paper number)
-#   owl_da3nested OWLv2    DA3NESTED-GIANT-LARGE-1.1, 16 frames + ARKit poses (ours)
+#   owl_da3nested OWLv2    DA3NESTED-GIANT-LARGE-1.1, 16 frames + CA-1M poses (ours)
 #   owl_<name>    OWLv2    any depth in results/depth/<name>/<seq>/<frame>.png (uint16 mm)
 #
 # Usage:  bash ca1m_eval/run_baselines.sh [config ...]      (default: all four)

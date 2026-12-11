@@ -1,0 +1,368 @@
+[
+{
+"word": "Then",
+"start": 0.211,
+"end": 0.452,
+"score": 0.926
+},
+{
+"word": "the",
+"start": 0.552,
+"end": 0.652,
+"score": 0.994
+},
+{
+"word": "2D",
+"start": 0.812,
+"end": 1.032,
+"score": 0.81
+},
+{
+"word": "detectors.",
+"start": 1.092,
+"end": 1.673,
+"score": 0.883
+},
+{
+"word": "We",
+"start": 2.134,
+"end": 2.254,
+"score": 0.941
+},
+{
+"word": "tested",
+"start": 2.314,
+"end": 2.614,
+"score": 0.905
+},
+{
+"word": "Owl",
+"start": 2.635,
+"end": 2.855,
+"score": 0.769
+},
+{
+"word": "V2's",
+"start": 2.875,
+"end": 3.335,
+"score": 0.758
+},
+{
+"word": "base",
+"start": 3.416,
+"end": 3.716,
+"score": 0.931
+},
+{
+"word": "and",
+"start": 3.836,
+"end": 3.916,
+"score": 0.515
+},
+{
+"word": "large,",
+"start": 3.976,
+"end": 4.357,
+"score": 0.98
+},
+{
+"word": "Yolo",
+"start": 4.878,
+"end": 5.198,
+"score": 0.966
+},
+{
+"word": "World,",
+"start": 5.238,
+"end": 5.619,
+"score": 0.849
+},
+{
+"word": "and",
+"start": 5.939,
+"end": 6.039,
+"score": 0.787
+},
+{
+"word": "Yolo",
+"start": 6.099,
+"end": 6.48,
+"score": 0.939
+},
+{
+"word": "E.",
+"start": 6.62,
+"end": 6.76,
+"score": 0.914
+},
+{
+"word": "Lowering",
+"start": 7.181,
+"end": 7.561,
+"score": 0.922
+},
+{
+"word": "the",
+"start": 7.641,
+"end": 7.802,
+"score": 0.81
+},
+{
+"word": "confidence",
+"start": 7.942,
+"end": 8.442,
+"score": 0.937
+},
+{
+"word": "cutoff",
+"start": 8.502,
+"end": 8.923,
+"score": 0.886
+},
+{
+"word": "from",
+"start": 9.163,
+"end": 9.304,
+"score": 0.872
+},
+{
+"word": "0.25",
+"start": 9.324,
+"end": 9.884,
+"score": 0.713
+},
+{
+"word": "to",
+"start": 9.984,
+"end": 10.185,
+"score": 0.863
+},
+{
+"word": "0.1",
+"start": 10.285,
+"end": 11.707,
+"score": 0.701
+},
+{
+"word": "adds",
+"start": 12.187,
+"end": 12.368,
+"score": 0.86
+},
+{
+"word": "about",
+"start": 12.408,
+"end": 12.628,
+"score": 0.837
+},
+{
+"word": "0.02,",
+"start": 12.668,
+"end": 13.689,
+"score": 0.74
+},
+{
+"word": "but",
+"start": 14.17,
+"end": 14.29,
+"score": 0.978
+},
+{
+"word": "closes",
+"start": 14.37,
+"end": 14.751,
+"score": 0.871
+},
+{
+"word": "only",
+"start": 14.851,
+"end": 15.031,
+"score": 0.743
+},
+{
+"word": "12%",
+"start": 15.051,
+"end": 15.752,
+"score": 0.472
+},
+{
+"word": "of",
+"start": 15.832,
+"end": 15.892,
+"score": 0.841
+},
+{
+"word": "the",
+"start": 15.953,
+"end": 16.053,
+"score": 0.823
+},
+{
+"word": "detection",
+"start": 16.113,
+"end": 16.633,
+"score": 0.865
+},
+{
+"word": "gap.",
+"start": 16.674,
+"end": 16.914,
+"score": 0.96
+},
+{
+"word": "The",
+"start": 17.515,
+"end": 17.635,
+"score": 0.951
+},
+{
+"word": "detector",
+"start": 17.715,
+"end": 18.196,
+"score": 0.767
+},
+{
+"word": "is",
+"start": 18.236,
+"end": 18.296,
+"score": 0.742
+},
+{
+"word": "now",
+"start": 18.356,
+"end": 18.516,
+"score": 0.907
+},
+{
+"word": "the",
+"start": 18.576,
+"end": 18.676,
+"score": 0.917
+},
+{
+"word": "ceiling,",
+"start": 18.696,
+"end": 19.097,
+"score": 0.889
+},
+{
+"word": "but",
+"start": 19.557,
+"end": 19.678,
+"score": 0.852
+},
+{
+"word": "Yolo",
+"start": 19.718,
+"end": 20.058,
+"score": 0.958
+},
+{
+"word": "E",
+"start": 20.178,
+"end": 20.278,
+"score": 0.813
+},
+{
+"word": "matches",
+"start": 20.318,
+"end": 20.759,
+"score": 0.954
+},
+{
+"word": "Owl",
+"start": 20.919,
+"end": 21.039,
+"score": 0.494
+},
+{
+"word": "V2's",
+"start": 21.059,
+"end": 21.5,
+"score": 0.784
+},
+{
+"word": "accuracy",
+"start": 21.6,
+"end": 22.141,
+"score": 0.894
+},
+{
+"word": "at",
+"start": 22.501,
+"end": 22.662,
+"score": 0.769
+},
+{
+"word": "nearly",
+"start": 22.802,
+"end": 23.142,
+"score": 0.825
+},
+{
+"word": "three",
+"start": 23.222,
+"end": 23.423,
+"score": 0.841
+},
+{
+"word": "times",
+"start": 23.463,
+"end": 23.683,
+"score": 0.891
+},
+{
+"word": "the",
+"start": 23.723,
+"end": 23.823,
+"score": 0.561
+},
+{
+"word": "speed,",
+"start": 23.883,
+"end": 24.204,
+"score": 0.995
+},
+{
+"word": "with",
+"start": 24.584,
+"end": 24.764,
+"score": 0.74
+},
+{
+"word": "48",
+"start": 24.845,
+"end": 25.125,
+"score": 0.674
+},
+{
+"word": "frames",
+"start": 25.385,
+"end": 25.686,
+"score": 0.809
+},
+{
+"word": "per",
+"start": 25.766,
+"end": 25.886,
+"score": 0.836
+},
+{
+"word": "second",
+"start": 25.946,
+"end": 26.246,
+"score": 0.814
+},
+{
+"word": "against",
+"start": 26.307,
+"end": 26.547,
+"score": 0.852
+},
+{
+"word": "17.",
+"start": 26.567,
+"end": 26.627,
+"score": 0.882
+}
+]

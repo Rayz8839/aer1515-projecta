@@ -1,0 +1,50 @@
+{
+ "_note": "placeholder, ~2.5 words/s, 30fps, section starts at frame 1. beat = VO cue word",
+ "beats": {
+  "unreleased": 41,
+  "predicted_box": 132,
+  "iou": 197,
+  "threshold": 279,
+  "precision_recall": 336,
+  "area_under": 412,
+  "averages": 495,
+  "iou_range": 591,
+  "shift": 740,
+  "iou_falls": 861,
+  "ten_centimetre": 946,
+  "one_centimetre": 1016,
+  "reproduction": 1050,
+  "with_lidar": 1135,
+  "without": 1192,
+  "paper": 1223,
+  "validated": 1400
+ },
+ "length": 1449,
+ "est_words": 100,
+ "vo": "Boxer's evaluation code is unreleased, so we reimplemented it. A predicted box is correct if its 3D intersection over union with a true box passes a threshold. That gives precision and recall; AP is the area under the precision\u2013recall curve, and mAP averages it over IoU thresholds from 0.05 to 0.5.  3D IoU is harsh. Shift a box by 10% of its size on each axis and IoU falls to 0.57. For a ten-centimetre mug, that's one centimetre.  Our reproduction gives 0.216 with LiDAR and 0.100 without, against the paper's 0.204 and 0.081. Same ranking, so our scorer is validated.",
+ "cues": {
+  "unreleased": "code is unreleased",
+  "predicted_box": "A predicted box is correct",
+  "iou": "intersection over union",
+  "threshold": "passes a threshold",
+  "precision_recall": "precision and recall",
+  "area_under": "area under the",
+  "averages": "mAP averages it",
+  "iou_range": "from 0.05 to 0.5",
+  "shift": "Shift a box by",
+  "iou_falls": "IoU falls to 0.57",
+  "ten_centimetre": "ten-centimetre mug",
+  "one_centimetre": "one centimetre",
+  "reproduction": "Our reproduction gives",
+  "with_lidar": "with LiDAR",
+  "without": "0.100 without",
+  "paper": "against the paper's",
+  "validated": "our scorer is validated"
+ },
+ "audio": {
+  "stem": "S3_Eval",
+  "start_s": 0.237
+ },
+ "audio_file": "C:\\AER1515_Video\\assets\\audio\\vo\\S3_Eval.wav",
+ "audio_offset_frames": 0
+}

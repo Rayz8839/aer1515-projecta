@@ -1,0 +1,51 @@
+{
+  "detector": "yoloworld",
+  "raw_from": "yoloworld",
+  "thresh": 0.0422,
+  "size_filter": false,
+  "boxes_per_frame": 35.68,
+  "frames": 6167,
+  "detector_fps": 40.05,
+  "timing": {
+    "ca1m-val-45662921": {
+      "frames": 1135,
+      "seconds": 28.8
+    },
+    "ca1m-val-45261179": {
+      "frames": 280,
+      "seconds": 7.1
+    },
+    "ca1m-val-47115543": {
+      "frames": 700,
+      "seconds": 17.2
+    },
+    "ca1m-val-45261143": {
+      "frames": 660,
+      "seconds": 16.3
+    },
+    "ca1m-val-45261615": {
+      "frames": 518,
+      "seconds": 12.8
+    },
+    "ca1m-val-42897545": {
+      "frames": 335,
+      "seconds": 8.5
+    },
+    "ca1m-val-45261133": {
+      "frames": 1432,
+      "seconds": 35.2
+    },
+    "ca1m-val-42897552": {
+      "frames": 154,
+      "seconds": 3.9
+    },
+    "ca1m-val-45663113": {
+      "frames": 387,
+      "seconds": 9.8
+    },
+    "ca1m-val-42897521": {
+      "frames": 566,
+      "seconds": 14.4
+    }
+  }
+}

@@ -1,0 +1,626 @@
+[
+{
+"word": "Single",
+"start": 2.67,
+"end": 3.05,
+"score": 0.904
+},
+{
+"word": "image",
+"start": 3.21,
+"end": 3.571,
+"score": 0.919
+},
+{
+"word": "depth",
+"start": 3.651,
+"end": 3.951,
+"score": 0.868
+},
+{
+"word": "barely",
+"start": 4.051,
+"end": 4.411,
+"score": 0.856
+},
+{
+"word": "helped.",
+"start": 4.491,
+"end": 5.512,
+"score": 0.711
+},
+{
+"word": "Depth",
+"start": 5.532,
+"end": 6.273,
+"score": 0.567
+},
+{
+"word": "18.3",
+"start": 6.593,
+"end": 6.893,
+"score": 0.793
+},
+{
+"word": "metric",
+"start": 7.113,
+"end": 7.474,
+"score": 0.934
+},
+{
+"word": "has",
+"start": 7.554,
+"end": 7.774,
+"score": 0.859
+},
+{
+"word": "under",
+"start": 7.974,
+"end": 8.414,
+"score": 0.89
+},
+{
+"word": "9%",
+"start": 8.455,
+"end": 8.875,
+"score": 0.662
+},
+{
+"word": "depth",
+"start": 8.915,
+"end": 9.095,
+"score": 0.444
+},
+{
+"word": "error,",
+"start": 9.215,
+"end": 9.495,
+"score": 0.911
+},
+{
+"word": "yet",
+"start": 10.036,
+"end": 10.196,
+"score": 0.989
+},
+{
+"word": "closes",
+"start": 10.276,
+"end": 10.596,
+"score": 0.86
+},
+{
+"word": "only",
+"start": 10.656,
+"end": 10.776,
+"score": 0.868
+},
+{
+"word": "1%",
+"start": 10.856,
+"end": 10.936,
+"score": 0.674
+},
+{
+"word": "of",
+"start": 11.177,
+"end": 11.257,
+"score": 0.434
+},
+{
+"word": "the",
+"start": 11.357,
+"end": 11.477,
+"score": 0.478
+},
+{
+"word": "gap.",
+"start": 11.517,
+"end": 11.737,
+"score": 0.846
+},
+{
+"word": "MOGE",
+"start": 12.478,
+"end": 13.038,
+"score": 0.868
+},
+{
+"word": "3,",
+"start": 13.298,
+"end": 13.619,
+"score": 0.636
+},
+{
+"word": "the",
+"start": 13.919,
+"end": 14.039,
+"score": 0.92
+},
+{
+"word": "best",
+"start": 14.099,
+"end": 14.379,
+"score": 0.886
+},
+{
+"word": "single",
+"start": 14.519,
+"end": 14.859,
+"score": 0.927
+},
+{
+"word": "image",
+"start": 15.02,
+"end": 15.3,
+"score": 0.942
+},
+{
+"word": "model,",
+"start": 15.36,
+"end": 15.68,
+"score": 0.921
+},
+{
+"word": "closes",
+"start": 16.16,
+"end": 16.481,
+"score": 0.887
+},
+{
+"word": "14%.",
+"start": 16.581,
+"end": 17.341,
+"score": 0.716
+},
+{
+"word": "A",
+"start": 17.622,
+"end": 17.662,
+"score": 0.99
+},
+{
+"word": "few",
+"start": 17.722,
+"end": 17.902,
+"score": 0.934
+},
+{
+"word": "percent",
+"start": 17.962,
+"end": 18.302,
+"score": 0.847
+},
+{
+"word": "error",
+"start": 18.402,
+"end": 18.642,
+"score": 0.892
+},
+{
+"word": "is",
+"start": 18.742,
+"end": 18.823,
+"score": 0.629
+},
+{
+"word": "still",
+"start": 18.843,
+"end": 19.103,
+"score": 0.858
+},
+{
+"word": "10",
+"start": 19.243,
+"end": 19.403,
+"score": 0.814
+},
+{
+"word": "centimeters",
+"start": 19.463,
+"end": 20.084,
+"score": 0.704
+},
+{
+"word": "or",
+"start": 20.264,
+"end": 20.344,
+"score": 0.33
+},
+{
+"word": "three",
+"start": 20.644,
+"end": 20.904,
+"score": 0.862
+},
+{
+"word": "meters",
+"start": 20.984,
+"end": 21.385,
+"score": 0.768
+},
+{
+"word": "bigger",
+"start": 21.965,
+"end": 22.265,
+"score": 0.985
+},
+{
+"word": "than",
+"start": 22.385,
+"end": 22.525,
+"score": 0.952
+},
+{
+"word": "any",
+"start": 22.646,
+"end": 22.846,
+"score": 0.849
+},
+{
+"word": "object.",
+"start": 23.426,
+"end": 25.288,
+"score": 0.988
+},
+{
+"word": "Multi-view",
+"start": 25.308,
+"end": 25.888,
+"score": 0.813
+},
+{
+"word": "depth",
+"start": 25.948,
+"end": 26.188,
+"score": 0.678
+},
+{
+"word": "is",
+"start": 26.268,
+"end": 26.348,
+"score": 0.63
+},
+{
+"word": "what",
+"start": 26.428,
+"end": 26.669,
+"score": 0.812
+},
+{
+"word": "worked.",
+"start": 26.749,
+"end": 27.009,
+"score": 0.672
+},
+{
+"word": "D8.3",
+"start": 27.609,
+"end": 28.61,
+"score": 0.828
+},
+{
+"word": "nested",
+"start": 28.93,
+"end": 29.311,
+"score": 0.852
+},
+{
+"word": "takes",
+"start": 29.551,
+"end": 30.071,
+"score": 0.696
+},
+{
+"word": "16",
+"start": 30.191,
+"end": 30.291,
+"score": 0.914
+},
+{
+"word": "frames",
+"start": 30.351,
+"end": 30.672,
+"score": 0.816
+},
+{
+"word": "with",
+"start": 30.852,
+"end": 31.052,
+"score": 0.556
+},
+{
+"word": "the",
+"start": 31.092,
+"end": 31.232,
+"score": 0.836
+},
+{
+"word": "camera",
+"start": 31.252,
+"end": 31.652,
+"score": 0.83
+},
+{
+"word": "poses.",
+"start": 31.673,
+"end": 32.113,
+"score": 0.924
+},
+{
+"word": "which",
+"start": 32.673,
+"end": 32.873,
+"score": 0.913
+},
+{
+"word": "gives",
+"start": 33.013,
+"end": 33.254,
+"score": 0.479
+},
+{
+"word": "it",
+"start": 33.334,
+"end": 33.454,
+"score": 0.66
+},
+{
+"word": "metric",
+"start": 33.814,
+"end": 34.174,
+"score": 0.9
+},
+{
+"word": "scale",
+"start": 34.194,
+"end": 34.555,
+"score": 0.766
+},
+{
+"word": "and",
+"start": 35.035,
+"end": 35.155,
+"score": 0.945
+},
+{
+"word": "keep",
+"start": 35.275,
+"end": 35.636,
+"score": 0.94
+},
+{
+"word": "depth",
+"start": 35.836,
+"end": 36.096,
+"score": 0.848
+},
+{
+"word": "consistent",
+"start": 36.156,
+"end": 36.797,
+"score": 0.884
+},
+{
+"word": "between",
+"start": 36.857,
+"end": 37.197,
+"score": 0.865
+},
+{
+"word": "frames.",
+"start": 37.317,
+"end": 37.638,
+"score": 0.906
+},
+{
+"word": "It",
+"start": 38.358,
+"end": 38.498,
+"score": 0.8
+},
+{
+"word": "halves",
+"start": 38.558,
+"end": 39.379,
+"score": 0.706
+},
+{
+"word": "the",
+"start": 39.519,
+"end": 39.78,
+"score": 0.698
+},
+{
+"word": "arrow",
+"start": 40.3,
+"end": 40.961,
+"score": 0.581
+},
+{
+"word": "to",
+"start": 41.181,
+"end": 41.441,
+"score": 0.544
+},
+{
+"word": "4.3%",
+"start": 41.501,
+"end": 41.962,
+"score": 0.786
+},
+{
+"word": "and",
+"start": 42.522,
+"end": 42.642,
+"score": 0.878
+},
+{
+"word": "reaches",
+"start": 42.702,
+"end": 43.423,
+"score": 0.871
+},
+{
+"word": "0.162,",
+"start": 44.024,
+"end": 44.924,
+"score": 0.752
+},
+{
+"word": "closing",
+"start": 45.385,
+"end": 45.785,
+"score": 0.8
+},
+{
+"word": "54%",
+"start": 45.865,
+"end": 46.065,
+"score": 0.847
+},
+{
+"word": "of",
+"start": 46.186,
+"end": 46.306,
+"score": 0.691
+},
+{
+"word": "the",
+"start": 46.366,
+"end": 46.726,
+"score": 0.57
+},
+{
+"word": "gap.",
+"start": 47.006,
+"end": 47.227,
+"score": 0.773
+},
+{
+"word": "It",
+"start": 48.107,
+"end": 48.147,
+"score": 0.892
+},
+{
+"word": "does",
+"start": 48.187,
+"end": 48.328,
+"score": 0.824
+},
+{
+"word": "not",
+"start": 48.368,
+"end": 48.608,
+"score": 0.537
+},
+{
+"word": "need",
+"start": 48.788,
+"end": 48.948,
+"score": 0.924
+},
+{
+"word": "the",
+"start": 48.988,
+"end": 49.068,
+"score": 0.863
+},
+{
+"word": "camera",
+"start": 49.108,
+"end": 49.589,
+"score": 0.747
+},
+{
+"word": "to",
+"start": 49.609,
+"end": 49.729,
+"score": 0.572
+},
+{
+"word": "move",
+"start": 49.769,
+"end": 50.049,
+"score": 0.831
+},
+{
+"word": "under",
+"start": 50.59,
+"end": 50.87,
+"score": 0.897
+},
+{
+"word": "10cm",
+"start": 50.99,
+"end": 51.771,
+"score": 0.716
+},
+{
+"word": "of",
+"start": 51.811,
+"end": 51.911,
+"score": 0.918
+},
+{
+"word": "its",
+"start": 51.951,
+"end": 52.071,
+"score": 0.653
+},
+{
+"word": "motion.",
+"start": 52.131,
+"end": 52.551,
+"score": 0.919
+},
+{
+"word": "Arrow",
+"start": 53.172,
+"end": 53.432,
+"score": 0.726
+},
+{
+"word": "climbs",
+"start": 53.472,
+"end": 53.793,
+"score": 0.729
+},
+{
+"word": "to",
+"start": 53.873,
+"end": 53.973,
+"score": 0.994
+},
+{
+"word": "11%.",
+"start": 53.993,
+"end": 54.133,
+"score": 0.813
+},
+{
+"word": "Over",
+"start": 54.173,
+"end": 54.393,
+"score": 0.716
+},
+{
+"word": "40,",
+"start": 54.413,
+"end": 54.573,
+"score": 0.973
+},
+{
+"word": "it's",
+"start": 54.633,
+"end": 54.894,
+"score": 0.341
+},
+{
+"word": "3.4%.",
+"start": 54.914,
+"end": 55.654,
+"score": 0.83
+}
+]

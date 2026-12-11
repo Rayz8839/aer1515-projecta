@@ -1,0 +1,554 @@
+[
+{
+"word": "So,",
+"start": 2.243,
+"end": 2.483,
+"score": 0.993
+},
+{
+"word": "the",
+"start": 3.044,
+"end": 3.144,
+"score": 0.934
+},
+{
+"word": "multi-view",
+"start": 3.164,
+"end": 3.644,
+"score": 0.712
+},
+{
+"word": "depth",
+"start": 3.684,
+"end": 3.924,
+"score": 0.811
+},
+{
+"word": "closes",
+"start": 3.984,
+"end": 4.344,
+"score": 0.816
+},
+{
+"word": "most",
+"start": 4.465,
+"end": 4.705,
+"score": 0.892
+},
+{
+"word": "of",
+"start": 4.745,
+"end": 4.805,
+"score": 0.991
+},
+{
+"word": "the",
+"start": 4.825,
+"end": 4.925,
+"score": 0.369
+},
+{
+"word": "gap",
+"start": 4.965,
+"end": 5.285,
+"score": 0.831
+},
+{
+"word": "to",
+"start": 5.625,
+"end": 5.745,
+"score": 0.878
+},
+{
+"word": "a",
+"start": 5.765,
+"end": 5.825,
+"score": 0.63
+},
+{
+"word": "depth",
+"start": 5.906,
+"end": 6.186,
+"score": 0.905
+},
+{
+"word": "sensor.",
+"start": 6.246,
+"end": 6.686,
+"score": 0.824
+},
+{
+"word": "YOLO-E",
+"start": 7.286,
+"end": 7.867,
+"score": 0.862
+},
+{
+"word": "makes",
+"start": 7.987,
+"end": 8.267,
+"score": 0.78
+},
+{
+"word": "the",
+"start": 8.307,
+"end": 8.407,
+"score": 0.314
+},
+{
+"word": "pipeline",
+"start": 8.427,
+"end": 9.008,
+"score": 0.708
+},
+{
+"word": "almost",
+"start": 9.188,
+"end": 9.568,
+"score": 0.917
+},
+{
+"word": "three",
+"start": 9.828,
+"end": 10.088,
+"score": 0.759
+},
+{
+"word": "times",
+"start": 10.168,
+"end": 10.409,
+"score": 0.764
+},
+{
+"word": "faster",
+"start": 10.489,
+"end": 10.989,
+"score": 0.92
+},
+{
+"word": "at",
+"start": 11.249,
+"end": 11.329,
+"score": 0.824
+},
+{
+"word": "the",
+"start": 11.349,
+"end": 11.449,
+"score": 0.833
+},
+{
+"word": "same",
+"start": 11.509,
+"end": 11.789,
+"score": 0.83
+},
+{
+"word": "accuracy.",
+"start": 12.03,
+"end": 12.63,
+"score": 0.969
+},
+{
+"word": "And",
+"start": 13.491,
+"end": 13.611,
+"score": 0.758
+},
+{
+"word": "the",
+"start": 13.671,
+"end": 13.771,
+"score": 0.965
+},
+{
+"word": "2D",
+"start": 13.791,
+"end": 14.351,
+"score": 0.876
+},
+{
+"word": "detector,",
+"start": 14.391,
+"end": 14.932,
+"score": 0.912
+},
+{
+"word": "not",
+"start": 15.152,
+"end": 15.352,
+"score": 0.993
+},
+{
+"word": "depth,",
+"start": 15.472,
+"end": 15.712,
+"score": 0.864
+},
+{
+"word": "is",
+"start": 16.132,
+"end": 16.252,
+"score": 0.752
+},
+{
+"word": "now",
+"start": 16.333,
+"end": 16.553,
+"score": 0.954
+},
+{
+"word": "the",
+"start": 16.573,
+"end": 16.633,
+"score": 0.0
+},
+{
+"word": "bottleneck.",
+"start": 16.793,
+"end": 17.313,
+"score": 0.689
+},
+{
+"word": "Limits.",
+"start": 18.014,
+"end": 18.374,
+"score": 0.955
+},
+{
+"word": "We",
+"start": 18.954,
+"end": 19.154,
+"score": 0.775
+},
+{
+"word": "use",
+"start": 19.255,
+"end": 19.735,
+"score": 0.846
+},
+{
+"word": "CA1M's",
+"start": 19.755,
+"end": 20.255,
+"score": 0.676
+},
+{
+"word": "poses,",
+"start": 20.355,
+"end": 20.856,
+"score": 0.856
+},
+{
+"word": "which",
+"start": 20.996,
+"end": 21.136,
+"score": 0.906
+},
+{
+"word": "are",
+"start": 21.196,
+"end": 21.276,
+"score": 0.795
+},
+{
+"word": "registered",
+"start": 21.316,
+"end": 21.836,
+"score": 0.802
+},
+{
+"word": "to",
+"start": 21.876,
+"end": 21.976,
+"score": 0.985
+},
+{
+"word": "a",
+"start": 22.016,
+"end": 22.036,
+"score": 0.927
+},
+{
+"word": "laser",
+"start": 22.096,
+"end": 22.337,
+"score": 0.619
+},
+{
+"word": "scan,",
+"start": 22.357,
+"end": 22.697,
+"score": 0.841
+},
+{
+"word": "and",
+"start": 23.197,
+"end": 23.297,
+"score": 0.963
+},
+{
+"word": "cleaner",
+"start": 23.357,
+"end": 23.697,
+"score": 0.87
+},
+{
+"word": "than",
+"start": 23.718,
+"end": 23.878,
+"score": 0.849
+},
+{
+"word": "the",
+"start": 23.898,
+"end": 23.958,
+"score": 0.21
+},
+{
+"word": "live",
+"start": 23.998,
+"end": 24.278,
+"score": 0.682
+},
+{
+"word": "R",
+"start": 24.538,
+"end": 24.638,
+"score": 0.883
+},
+{
+"word": "kit",
+"start": 24.698,
+"end": 24.918,
+"score": 0.649
+},
+{
+"word": "tracking.",
+"start": 24.998,
+"end": 25.379,
+"score": 0.861
+},
+{
+"word": "So",
+"start": 26.019,
+"end": 26.199,
+"score": 0.954
+},
+{
+"word": "fully",
+"start": 26.239,
+"end": 26.579,
+"score": 0.912
+},
+{
+"word": "estimated",
+"start": 26.7,
+"end": 27.22,
+"score": 0.632
+},
+{
+"word": "poses",
+"start": 27.26,
+"end": 27.74,
+"score": 0.76
+},
+{
+"word": "are",
+"start": 27.96,
+"end": 28.1,
+"score": 0.082
+},
+{
+"word": "untested.",
+"start": 28.261,
+"end": 28.861,
+"score": 0.844
+},
+{
+"word": "Failures",
+"start": 29.683,
+"end": 30.104,
+"score": 0.886
+},
+{
+"word": "are",
+"start": 30.184,
+"end": 30.244,
+"score": 0.608
+},
+{
+"word": "mostly",
+"start": 30.264,
+"end": 30.605,
+"score": 0.918
+},
+{
+"word": "small",
+"start": 30.645,
+"end": 30.985,
+"score": 0.954
+},
+{
+"word": "and",
+"start": 31.005,
+"end": 31.065,
+"score": 0.004
+},
+{
+"word": "distant",
+"start": 31.546,
+"end": 31.867,
+"score": 0.726
+},
+{
+"word": "objects.",
+"start": 31.907,
+"end": 32.267,
+"score": 0.775
+},
+{
+"word": "Up",
+"start": 32.788,
+"end": 32.868,
+"score": 0.606
+},
+{
+"word": "close,",
+"start": 32.908,
+"end": 33.209,
+"score": 0.886
+},
+{
+"word": "we",
+"start": 33.229,
+"end": 33.349,
+"score": 0.964
+},
+{
+"word": "match",
+"start": 33.389,
+"end": 33.649,
+"score": 0.704
+},
+{
+"word": "later.",
+"start": 33.71,
+"end": 34.05,
+"score": 0.771
+},
+{
+"word": "For",
+"start": 34.631,
+"end": 34.771,
+"score": 0.99
+},
+{
+"word": "a",
+"start": 34.791,
+"end": 34.811,
+"score": 0.005
+},
+{
+"word": "robot",
+"start": 34.851,
+"end": 35.192,
+"score": 0.877
+},
+{
+"word": "that's",
+"start": 35.212,
+"end": 35.412,
+"score": 0.847
+},
+{
+"word": "forgiving,",
+"start": 35.472,
+"end": 36.033,
+"score": 0.884
+},
+{
+"word": "as",
+"start": 36.654,
+"end": 36.714,
+"score": 0.978
+},
+{
+"word": "it",
+"start": 36.795,
+"end": 36.875,
+"score": 0.364
+},
+{
+"word": "explodes",
+"start": 36.915,
+"end": 37.315,
+"score": 0.77
+},
+{
+"word": "and",
+"start": 37.355,
+"end": 37.436,
+"score": 0.624
+},
+{
+"word": "gets",
+"start": 37.476,
+"end": 37.656,
+"score": 0.886
+},
+{
+"word": "closer,",
+"start": 37.756,
+"end": 38.197,
+"score": 0.916
+},
+{
+"word": "those",
+"start": 38.217,
+"end": 38.898,
+"score": 0.812
+},
+{
+"word": "objects",
+"start": 38.978,
+"end": 39.279,
+"score": 0.904
+},
+{
+"word": "come",
+"start": 39.359,
+"end": 39.539,
+"score": 0.75
+},
+{
+"word": "into",
+"start": 39.559,
+"end": 39.739,
+"score": 0.838
+},
+{
+"word": "range.",
+"start": 39.799,
+"end": 40.1,
+"score": 0.898
+},
+{
+"word": "Thanks",
+"start": 40.741,
+"end": 40.961,
+"score": 0.617
+},
+{
+"word": "for",
+"start": 40.981,
+"end": 41.081,
+"score": 0.194
+},
+{
+"word": "watching.",
+"start": 41.121,
+"end": 41.422,
+"score": 0.968
+}
+]
