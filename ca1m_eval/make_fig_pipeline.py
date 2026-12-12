@@ -209,7 +209,7 @@ def main():
     lx, ly = 0.605, 0.045
     panel(lx, ly, 0.15, 0.235, "#9a9994")
     txt(lx + 0.075, 0.25, "Our changes", fontsize=6.1, weight="bold")
-    for k, (letter, col, line) in enumerate([("A", GREEN, "depth from RGB (done)"),
+    for k, (letter, col, line) in enumerate([("A", GREEN, "depth from RGB (this work)"),
                                              ("B", PURPLE, "multi-view refinement"),
                                              ("C", BLUE, "estimated pose, gravity")]):
         yy = 0.195 - k * 0.055

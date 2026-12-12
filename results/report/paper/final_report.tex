@@ -1,0 +1,316 @@
+\documentclass[conference,letterpaper]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage[ruled,linesnumbered,vlined]{algorithm2e}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../final/}{./}}
+\SetAlFnt{\small}
+\newcommand{\mAP}{\mathrm{mAP}}
+
+\begin{document}
+
+\title{Camera-Only Metric 3D Object Boxes\\ from Monocular Video}
+\author{\IEEEauthorblockN{Syed Rayyan Albeez (1013902859) and Ogo-Oluwa Alege (1008240244)}
+\IEEEauthorblockA{AER1515 Perception for Robotics, University of Toronto}}
+\maketitle
+
+\begin{abstract}
+Robots and augmented-reality devices need the position, size and heading of nearby objects in metres. Boxer, a recent open-world method, lifts 2D detections to metric 3D boxes, but its accuracy more than halves without a depth sensor. We ask how much of that loss a camera and an inertial sensor can recover, and which component recovers it. We reimplement Boxer's unreleased evaluation and reproduce its published per-frame scores on CA-1M to within 0.04~mAP. We then replace the depth sensor with predicted depth and swap the 2D detector. Single-image depth recovers almost nothing, even at 8.7\% mean error, whereas multi-view depth conditioned on camera poses (4.3\% error) closes 54\% of the gap. A faster detector raises per-frame mAP to 0.188, against 0.100 without depth and 0.216 with LiDAR in the published setup. A short derivation shows why 3D overlap scoring rewards only centimetre-level depth, and our results show that the remaining gap is set mainly by the 2D detector.
+\end{abstract}
+
+\section{Introduction}
+A robot that should answer ``where is my mug?'' must know which objects are around it, where each one is and how big it is. The answer is a set of metric 3D bounding boxes, ideally for any object rather than a fixed list of classes. Depth sensors make this easier, but most phones and low-cost robots do not have one, sensors fail on dark or shiny surfaces, and recorded video has no depth at all. We therefore ask what a single moving camera can do. By \emph{camera-only} we mean no depth sensor: the input is RGB video plus the camera pose and gravity direction that almost any phone, headset or robot already obtains from a camera and an IMU through visual--inertial tracking.
+
+\textbf{Related work.} Direct methods regress 3D boxes from an image for a fixed set of classes and are evaluated on benchmarks such as Omni3D~\cite{omni3d}. Indoor scenes are harder because they contain many small and partly hidden objects. Cubify Anything and its CA-1M dataset~\cite{ca1m} annotate nearly every object on laser scans and train a transformer detector (CuTR) for them. Boxer~\cite{boxer} splits the problem in two: an open-vocabulary 2D detector such as OWLv2~\cite{owlv2} finds objects, and a transformer conditioned on DINOv3 features~\cite{dinov3}, camera rays and optional depth lifts each 2D box to 3D. Its accuracy therefore depends on both the detector and the depth input, and on CA-1M it falls from 0.204 to 0.081~mAP when depth is removed~\cite{boxer}. Both inputs are improving quickly. Single-image models such as MoGe~\cite{moge,moge2,moge3}, UniDepth~\cite{unidepth} and Depth Anything~3 (DA3)~\cite{da3} infer metric scale from image content, whereas multi-view models such as VGGT~\cite{vggt}, MapAnything~\cite{mapanything} and DA3 reason over several frames, and some accept camera poses that fix the scale. Open-vocabulary detectors range from OWLv2 to much faster ones such as YOLO-World~\cite{yoloworld} and YOLOE~\cite{yoloe}. How these two inputs trade off inside one lifting model under a strict 3D metric has not been measured; that is the subject of this paper.
+
+\textbf{Contributions.}
+\begin{itemize}
+\item We reimplement Boxer's unreleased evaluation and validate it against the published numbers (Sec.~\ref{sec:repro}).
+\item We compare five depth models inside Boxer and show that only multi-view, pose-conditioned depth closes a large part of the gap, and that it needs camera motion (Sec.~\ref{sec:depth}).
+\item We compare four 2D detectors and two confidence cutoffs and identify the detector as the new bottleneck (Sec.~\ref{sec:det}).
+\item We derive why 3D IoU is so strict, which explains why only small depth errors help (Sec.~\ref{sec:iou}).
+\end{itemize}
+The work builds on course material on 2D and 3D detection and its evaluation with average precision (AP), monocular and multi-view depth estimation, camera geometry and projection, and the fusion of repeated measurements of one object across views.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_pipeline.pdf}
+\caption{Boxer's pipeline on a CA-1M frame: 2D detection (1), lifting of each 2D box to 3D by BoxerNet from image patches, camera pose, gravity and optional depth (2), and fusion across frames into a room map, seen from above with predictions solid and true boxes dashed (3). Badge A marks the input we replace: LiDAR depth becomes depth predicted from the images. Badges B (multi-view box refinement) and C (estimated pose and gravity) mark components outside the scope of this paper. The patch grid is drawn four times coarser than the real $60\times60$ grid.}
+\label{fig:pipeline}
+\end{figure*}
+
+\section{Problem Formulation}
+The input is a video of $N$ frames of a static indoor scene. Frame $f$ has an RGB image $I_f$, intrinsics $K_f$, a camera pose $T_f\in SE(3)$ in a world frame whose $z$ axis points up, and, depending on the setup, a depth map $D_f$. The output is a set of gravity-aligned boxes $B=(\mathbf{c},\mathbf{s},\psi)$ with centre $\mathbf{c}\in\mathbb{R}^3$, size $\mathbf{s}\in\mathbb{R}^3_{>0}$ and yaw $\psi$ about the vertical axis, each with a confidence. We want one box per object and no class labels. Poses and gravity come from the dataset, as in Boxer; on a device they come from visual--inertial tracking such as ARKit.
+
+\textbf{Metric.} The 3D intersection over union (IoU) of two boxes is their shared volume divided by their combined volume. Predictions are ranked by the mean of the detector's 2D score and BoxerNet's 3D confidence; each takes the unmatched true box it overlaps most, and counts as correct if that IoU is at least a threshold $\tau$. AP is the area under the resulting precision--recall curve (COCO 101-point interpolation). Following~\cite{boxer,omni3d}, mAP is the mean AP over $\tau\in\{0.05,0.10,\dots,0.50\}$. \emph{Per-frame} mAP compares each frame's boxes with the objects visible in that frame, with detections pooled over all frames; \emph{per-scene} mAP compares the fused room map with all objects. We also report the share of objects \emph{found} (any box with IoU $\ge 0.05$). To compare setups we use the share of the gap closed,
+\begin{equation}
+g(m)=\frac{\mAP_m-\mAP_{\text{no depth}}}{\mAP_{\text{LiDAR}}-\mAP_{\text{no depth}}}.
+\label{eq:gap}
+\end{equation}
+Depth quality is the mean absolute relative error against iPad LiDAR, $\mathrm{AbsRel}=\frac{1}{|P|}\sum_{p\in P}|\hat d_p-d_p|/d_p$, over pixels $P$ with valid LiDAR depth, averaged over frames.
+
+\section{Method}
+\subsection{Baseline: Boxer}
+Boxer has three stages (Fig.~\ref{fig:pipeline}). A 2D detector (OWLv2, prompted with 1{,}219 object names) returns 2D boxes and scores. BoxerNet resizes the image to $960\times960$ pixels and splits it into $60\times60$ patches; each patch is described by its DINOv3 feature, the direction of its viewing ray (from the pose and $K_f$) and, optionally, its mean depth. Each 2D box attends to these patches and predicts one gravity-aligned 3D box and a confidence. Because the network learned the full extent of objects, it also places the unseen back of a box. Fusion then merges boxes from different frames whose 3D IoU exceeds 0.3 (at least four detections per object) by confidence-weighted averaging, giving one box per object for the room. BoxerNet's released weights were trained by~\cite{boxer} on several datasets that include CA-1M; we evaluate on CA-1M's validation videos, as~\cite{boxer} does.
+
+
+
+\subsection{Predicted depth as BoxerNet's input}
+We keep the detector and BoxerNet fixed, so any change in accuracy comes from the depth input alone. Predicted depth is supplied to BoxerNet in exactly the same format as LiDAR depth. We test two kinds of source:
+\begin{itemize}
+\item \emph{Single image:} DA3-Metric-Large~\cite{da3}, MoGe-3 ViT-G~\cite{moge3} and MoGe-2 ViT-S~\cite{moge2}. Metric scale must be inferred from image content.
+\item \emph{Multi-view with poses:} DA3-Nested-Giant and DA3-Small~\cite{da3}. Each takes a chunk of 16 consecutive frames with their intrinsics and world-to-camera extrinsics $T_f^{-1}$. The poses fix the metric scale and keep depth consistent across the chunk.
+\end{itemize}
+Images are processed at 504 pixels. DA3-Metric returns depth in units that depend on the focal length, so we convert it to metres with the focal length $f_\text{proc}$ at processing resolution,
+\begin{equation}
+d=d_\text{raw}\,\frac{f_\text{proc}}{300},\qquad f_\text{proc}=\tfrac12\!\left(K_{xx}\tfrac{w}{W}+K_{yy}\tfrac{h}{H}\right),
+\label{eq:da3}
+\end{equation}
+where $(w,h)$ and $(W,H)$ are the processing and image sizes. The other models output metres directly. Algorithm~\ref{alg:pipe} summarises the pipeline.
+
+\begin{algorithm}[t]
+\caption{Camera-only lifting with predicted depth}
+\label{alg:pipe}
+\KwIn{frames $I_f$, intrinsics $K_f$, poses $T_f$, depth model $M$ (chunk size $n$), detector with cutoff $c$}
+\KwOut{one 3D box per object in the room}
+\For{each chunk of $n$ consecutive frames}{
+$\hat D_f \leftarrow M(I_f,K_f,T_f^{-1})$ for all $f$ in the chunk ($n{=}16$; $n{=}1$ and no poses for single-image $M$)\;
+\lIf{$M$ is DA3-Metric}{$\hat D_f\leftarrow \hat D_f\, f_\text{proc}/300$}
+}
+\For{each frame $f$}{
+$\{b_i\}\leftarrow$ detector boxes with score $\ge c$; drop boxes under 5\% or over 90\% of the image; per-class NMS at 0.5\;
+sample $\hat D_f$ on a uniform grid at image resolution\;
+$\{(B_i,\text{conf}_i)\}\leftarrow \text{BoxerNet}(I_f,K_f,T_f,\hat D_f,\{b_i\})$\;
+}
+merge boxes with 3D IoU $>0.3$ across frames by confidence-weighted averaging\;
+\end{algorithm}
+
+\subsection{2D detector and confidence cutoff}
+\label{sec:detmethod}
+A 3D box can only exist for an object that was first detected in 2D, so we also compare detectors: OWLv2 base and large~\cite{owlv2}, YOLO-World v2-X~\cite{yoloworld} and YOLOE-11L~\cite{yoloe}. All receive Boxer's vocabulary of 1{,}219 names, since BoxerNet uses only the box and its score, and all pass through Boxer's size filter and per-class NMS. None of the detectors was trained on CA-1M, and we use their public weights without fine-tuning, so 2D detection is zero-shot. We lower OWLv2's cutoff from 0.25 to 0.1. For the YOLO models the cutoff is set so that they return the same average number of boxes per frame as OWLv2 at 0.1 (22); this rule uses no ground truth.
+
+\subsection{Why 3D IoU is strict}
+\label{sec:iou}
+Consider a cube of side $L$ and a prediction of the correct size shifted by $\epsilon L$ along every axis. In $d$ dimensions the overlap is $L^d(1-\epsilon)^d$ and the union is $2L^d-L^d(1-\epsilon)^d$, so
+\begin{equation}
+\mathrm{IoU}_d=\frac{(1-\epsilon)^d}{2-(1-\epsilon)^d}.
+\label{eq:iou}
+\end{equation}
+A 10\% shift gives 0.82 in 1D, 0.68 in 2D and only 0.57 in 3D (Fig.~\ref{fig:iou}). The largest shift that still reaches IoU $\ge 0.5$ is 33\% in 1D but 12.6\% in 3D, so the centre of a 10\,cm object must be correct to about 1.3\,cm on every axis. A depth error of a few percent, which is 10\,cm at a range of 3\,m, is therefore enough to erase the benefit of depth, and absolute mAP stays low even with a depth sensor.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{fig_iou_harsh.pdf}
+\caption{IoU of a correctly sized box shifted by the same fraction of its size on every axis, in one, two and three dimensions (Eq.~\ref{eq:iou}).}
+\label{fig:iou}
+\end{figure}
+
+\section{Experiments}
+\subsection{Data and protocol}
+We use the ten CA-1M validation videos that Boxer~\cite{boxer} reports on, from CA-1M~\cite{ca1m}: iPad video with 6{,}157 frames and 887 distinct objects. The true 3D boxes were annotated on a separate laser scan, so they are independent of the iPad depth. Frames come with iPad LiDAR depth, our upper bound, and with camera poses registered to the laser scan. As in~\cite{boxer}, floors, walls and objects larger than 3\,m are removed and box sides below 5\,cm are expanded to 5\,cm. Of the 65.2k per-frame object instances, 28.8k are small ($<0.01$\,m$^3$). Per-frame mAP is our main metric. All runs use one RTX~5080 GPU.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{qual_good.pdf}
+\caption{One CA-1M frame (living room, 20 objects), with YOLOE 2D boxes in all three predictions. Top: 3D boxes on the image. Bottom: the same boxes from above, with the camera as a dot and arrow and true boxes dashed grey. Our camera-only boxes match the LiDAR boxes; without depth the boxes are placed too close to the camera.}
+\label{fig:good}
+\end{figure*}
+
+\subsection{Reproducing Boxer}
+\label{sec:repro}
+Since Boxer's evaluation code is not released, we wrote our own and checked it against the paper (Table~\ref{tab:repro}). Per-frame scores lie within 0.01--0.04 of the published values with the same ranking, so we use them as our reference. Per-scene scores agree less well (0.288 against 0.204 with LiDAR) for reasons we could not identify, so we draw no conclusion from per-scene values alone. Table~\ref{tab:repro} shows two separate gaps. The \emph{depth gap} (0.216 vs.\ 0.100 with OWLv2 boxes) comes from the missing sensor; the \emph{detection gap} (0.450 with true 2D boxes vs.\ 0.216) comes from the 2D detector. We address the depth gap first.
+
+\begin{table}[t]
+\caption{Reproduction of Boxer on CA-1M (per-frame mAP).}
+\label{tab:repro}
+\centering
+\begin{tabular}{llccc}
+\toprule
+2D boxes & Depth & Paper~\cite{boxer} & Ours & Found\\
+\midrule
+OWLv2 & LiDAR & 0.204 & 0.216 & 43.6\%\\
+OWLv2 & none & 0.081 & 0.100 & 33.4\%\\
+True & LiDAR & 0.412 & 0.450 & 81.5\%\\
+True & none & 0.126 & 0.157 & 54.0\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Predicted depth}
+\label{sec:depth}
+Table~\ref{tab:depth} compares depth sources with OWLv2 boxes at the default cutoff.
+
+\textbf{Single-image depth barely helps.} DA3-Metric has a mean error of 8.7\% (16\,cm), yet it matches the no-depth score (0.101 vs.\ 0.100). The best single-image model, MoGe-3, closes 14\% of the gap, and the two small models make Boxer worse than no depth at all. A few percent of depth error is larger than many objects at room scale (Sec.~\ref{sec:iou}).
+
+\textbf{Multi-view depth with poses works.} DA3-Nested halves the error to 4.3\%, reaches 0.162~mAP and closes 54\% of the gap; small-object mAP rises from 0.027 to 0.068. The poses give it metric scale, so it does not carry the per-frame scale error of single-image models. It does depend on camera motion, because a nearly still camera gives little parallax (Fig.~\ref{fig:motion}): the error is 11.0\% when the camera moves less than 10\,cm within a chunk and 3.4\% above 40\,cm. A moving robot provides this motion naturally.
+
+\begin{table}[t]
+\caption{Depth source inside Boxer (OWLv2 boxes, cutoff 0.25). AbsRel against LiDAR over all frames; $g$ is Eq.~\eqref{eq:gap}; fps is the depth model's speed on one RTX~5080.}
+\label{tab:depth}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llcccrr}
+\toprule
+Depth & Input & AbsRel & mAP & Small & $g$ & fps\\
+\midrule
+none & -- & -- & 0.100 & 0.027 & 0\% & --\\
+MoGe-2 ViT-S & 1 image & 11.7\% & 0.072 & 0.017 & $-24$\% & 15.9\\
+DA3-Small & 16 fr.\ + poses & 10.9\% & 0.083 & 0.026 & $-14$\% & 32.2\\
+DA3-Metric-L & 1 image & 8.7\% & 0.101 & 0.031 & 1\% & 19.3\\
+MoGe-3 ViT-G & 1 image & 7.0\% & 0.116 & 0.043 & 14\% & 1.2\\
+DA3-Nested-G & 16 fr.\ + poses & \textbf{4.3\%} & \textbf{0.162} & \textbf{0.068} & \textbf{54\%} & 8.5\\
+iPad LiDAR & sensor & ref. & 0.216 & 0.096 & 100\% & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{fig_depth_motion.pdf}
+\caption{DA3-Nested depth error against camera movement within its 16-frame chunk.}
+\label{fig:motion}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{fig_gallery.pdf}
+\caption{Our camera-only 3D boxes (top) and the true boxes (bottom) in four further CA-1M rooms. Titles give the number of objects in the frame boxed at 3D IoU $\ge 0.25$ by our pipeline and without depth.}
+\label{fig:gallery}
+\end{figure*}
+
+\subsection{Closing the detection gap}
+\label{sec:det}
+Lowering OWLv2's cutoff from 0.25 to 0.1 raises the share of objects found with LiDAR from 43.6\% to 56.8\% and mAP from 0.216 to 0.243 (Fig.~\ref{fig:thresh}), but this closes only 12\% of the detection gap. At matched box counts no detector beats OWLv2-B by more than 0.006~mAP (Table~\ref{tab:det}), and OWLv2-L is slightly worse than the base model. Removing Boxer's 5\% size filter raises the share of objects found by YOLOE from 51.6\% to 63.7\% and small-object mAP from 0.079 to 0.102, but adds duplicate room boxes and lowers per-scene mAP from 0.175 to 0.152, so we keep the filter. The practical difference is speed: YOLOE matches OWLv2 at 48 instead of 17 frames per second.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_threshold.pdf}
+\caption{Effect of OWLv2's confidence cutoff on per-frame mAP (left) and on the share of objects found at IoU 0.25 (right).}
+\label{fig:thresh}
+\end{figure}
+
+\begin{table}[t]
+\caption{2D detector in front of Boxer (per-frame mAP). The DA3-Nested column uses 16 frames with poses.}
+\label{tab:det}
+\centering
+\begin{tabular}{lcccc}
+\toprule
+Detector & Cutoff & Det.\ fps & LiDAR & DA3-Nested\\
+\midrule
+OWLv2-B (Boxer's) & 0.1 & 17 & 0.243 & 0.184\\
+OWLv2-L & 0.1 & 8 & 0.235 & 0.180\\
+YOLO-World v2-X & 0.042 & 40 & 0.213 & 0.162\\
+YOLOE-11L & 0.019 & \textbf{48} & \textbf{0.249} & \textbf{0.188}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.49\textwidth]{fig_per_video.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig_distance.pdf}
+\caption{Share of objects boxed (3D IoU $\ge 0.25$ in that frame). Left: in each CA-1M validation video, with YOLOE 2D boxes in every setup, sorted by the LiDAR result. Right: by camera-to-object distance, for all objects and for small objects.}
+\label{fig:pervideo}
+\end{figure*}
+
+\subsection{Best camera-only pipeline}
+YOLOE-11L boxes, DA3-Nested depth with poses and Boxer's fusion give a per-frame mAP of 0.188 (Table~\ref{tab:size}), which closes 76\% of the gap between the two published setups (0.100 without depth, 0.216 with LiDAR). Because this also changes the detector, we repeat the comparison with YOLOE boxes on every row (0.116 without depth, 0.249 with LiDAR): depth alone then closes 55\%, almost the same as the 54\% with OWLv2, so the depth result does not depend on the detector. The share of objects found rises from 33.4\% without depth to 51.6\%, above the 43.6\% of the published LiDAR setup. Run sequentially at the measured rates (YOLOE 48\,fps, DA3-Nested 8.5\,fps, BoxerNet 19\,fps), the pipeline processes about 5 frames per second without optimisation.
+
+\textbf{By object size and IoU.} The gain over no depth holds at every IoU threshold (Fig.~\ref{fig:results}a) and for every size (Fig.~\ref{fig:results}b). On large objects our pipeline reaches 0.389, equal to OWLv2 with LiDAR (0.388). Small objects remain the weak point (0.079 vs.\ 0.108 for YOLOE with LiDAR), because they need centimetre accuracy (Sec.~\ref{sec:iou}).
+
+\begin{table}[t]
+\caption{Per-frame mAP by object volume (small $<0.01$\,m$^3$, medium 0.01--0.1\,m$^3$, large $>0.1$\,m$^3$), AP at IoU 0.25, and share of objects found.}
+\label{tab:size}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+Setup & All & Small & Med. & Large & AP@.25 & Found\\
+\midrule
+OWLv2, no depth & 0.100 & 0.027 & 0.125 & 0.277 & 0.095 & 33.4\%\\
+YOLOE, no depth & 0.116 & 0.033 & 0.146 & 0.313 & 0.112 & 42.6\%\\
+\textbf{Ours} (YOLOE + DA3-N.) & \textbf{0.188} & \textbf{0.079} & \textbf{0.229} & \textbf{0.389} & \textbf{0.191} & \textbf{51.6\%}\\
+OWLv2 + LiDAR & 0.216 & 0.096 & 0.296 & 0.388 & 0.230 & 43.6\%\\
+YOLOE + LiDAR & 0.249 & 0.108 & 0.333 & 0.451 & 0.264 & 56.3\%\\
+True 2D + LiDAR & 0.450 & 0.388 & 0.566 & 0.625 & 0.494 & 81.5\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../final/fig_results.pdf}
+\caption{(a) Per-frame AP against the 3D IoU threshold. (b) Per-frame mAP by object volume for no depth (OWLv2), ours and LiDAR (OWLv2).}
+\label{fig:results}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{qual_fail.pdf}
+\caption{Failure case (bedroom, 13 objects). Top and middle rows as in Fig.~\ref{fig:good}. Bottom: camera image, LiDAR depth, DA3-Nested depth and its relative error. The camera moved only 6\,cm within the 16-frame chunk, so DA3-Nested places everything 21\% too close (scale $\times0.79$) and our boxes shift toward the camera.}
+\label{fig:fail}
+\end{figure*}
+
+\subsection{Across scenes and distances}
+Fig.~\ref{fig:good} shows a living-room frame with 20 objects: with the same YOLOE boxes, our pipeline boxes 11 of them at IoU $\ge0.25$, exactly as many as LiDAR, while no depth boxes none, because its boxes are pulled toward the camera. Fig.~\ref{fig:gallery} shows four more rooms with different object types and clutter. Fig.~\ref{fig:pervideo} (left) confirms that this holds across the dataset: in every one of the ten videos our pipeline boxes more objects than no depth, and reaches 68--89\% of the LiDAR share.
+
+Fig.~\ref{fig:pervideo} (right) breaks the share of objects boxed down by distance. Within 2.5\,m our pipeline matches OWLv2 with LiDAR (0.40--0.51 vs.\ 0.40--0.48), and it falls behind beyond 2.5\,m, consistent with Eq.~\eqref{eq:iou}: the same relative depth error is a larger absolute error at long range. Small objects beyond 2\,m are rarely boxed by any setup, yet with true 2D boxes and LiDAR 37\% are still boxed beyond 3\,m, so these objects are lost by the detector rather than by depth. A mobile robot, which approaches objects as it explores, benefits from the near-range accuracy.
+
+
+
+
+
+
+
+
+
+\section{Discussion and Limitations}
+\textbf{Depth quality matters more than depth presence.} In Table~\ref{tab:depth}, sources with 8.7\% error or more give no gain or a loss, 7.0\% gives 14\%, and 4.3\% gives 54\%. Depth helps only once its error is small enough for centimetre-scale boxes (Sec.~\ref{sec:iou}).
+
+\textbf{The detector is now the bottleneck.} With true 2D boxes and LiDAR, mAP is 0.450. No detector with Boxer's size filter finds more than 57\% of the objects, and lowering the cutoff trades recall for duplicates. Better detection, not better depth, is the larger remaining opportunity.
+
+\textbf{Failure case.} Fig.~\ref{fig:fail} shows where the pipeline breaks. Within this frame's 16-frame chunk the camera moved only 6\,cm, the least of the video's 33 chunks (median 40\,cm). Without parallax the poses cannot fix the scale, the predicted depth is 21\% too close everywhere, and our pipeline boxes none of the 13 objects, against 11 with LiDAR and 6 without depth. Wrong depth is worse than no depth.
+
+\textbf{Limitations.} First, we use poses registered to the laser scan, which are cleaner than live visual--inertial tracking, so pose error is not included in our numbers. Second, our per-scene scores do not match the published ones, so we lead with per-frame scores. Third, CA-1M contains iPad captures of indoor scenes, so other cameras and outdoor scenes are untested. Fourth, evaluation treats all boxes as upright, although a few true boxes are tilted by up to about 13$^\circ$; scoring them with full rotation changes mAP by 0.01 or less. Finally, the best configuration was chosen among about ten options on the same ten videos, so its score is slightly optimistic; the choices were coarse (detector, depth model), not tuned parameters.
+
+
+
+\section{Conclusion and Future Work}
+We asked how much of Boxer's loss from removing depth a camera and an inertial sensor can recover. Multi-view depth conditioned on camera poses closes 54\% of the gap on its own, single-image depth closes almost none of it, and a faster detector brings per-frame mAP to 0.188, against 0.216 for the published LiDAR setup. The 3D IoU derivation explains why only centimetre-level depth helps. Four directions follow.
+
+\emph{Live poses and motion-aware chunks.} The dataset poses should be replaced by live visual--inertial poses (e.g. ARKit) or learned estimators such as MASt3R-SLAM~\cite{mast3rslam} and GeoCalib~\cite{geocalib}, with evaluation on a second dataset such as ScanNet++~\cite{scannetpp}. Choosing each chunk's frames by camera travel instead of taking 16 consecutive frames should remove the failures of Fig.~\ref{fig:fail}.
+
+\emph{Detection of small objects.} The detector is now the main gap (0.450 with perfect boxes vs.\ 0.249 with YOLOE). Fine-tuning the zero-shot detectors on CA-1M training scenes, relaxing the 5\% size filter while removing duplicates in 3D rather than 2D, and running the detector on high-resolution crops are direct ways to recover the small objects that dominate indoor scenes.
+
+\emph{An end-to-end model.} The pipeline runs three networks (detector, depth model, BoxerNet), each with its own image encoder. A single transformer in the style of DA3-Nested that predicts metric depth and 3D boxes from shared features could learn object size directly from appearance and geometry, giving accurate metric boxes from a single view while still improving with more views. One shared encoder would also cut computation roughly threefold and remove the hand-off of depth maps between stages.
+
+\emph{Labels and deployment.} Boxes are currently class-agnostic. Labels can be added during lifting, by carrying each detector label through BoxerNet and fusing labels across frames by confidence-weighted voting, or after fusion, by projecting each fused box into its clearest views and classifying the crops with a vision--language model; either needs a dataset with semantic labels for evaluation. At about 5 frames per second on a desktop GPU the current pipeline is too slow for a phone, but it can run as a client--server split, with the device tracking its pose and sending keyframes and a server returning boxes. A single end-to-end model, distilled to a small size, would make on-device use practical.
+
+\begin{thebibliography}{99}
+\bibitem{boxer} D. DeTone \emph{et al.}, ``Boxer: Robust lifting of open-world 2D bounding boxes to 3D,'' arXiv:2604.05212, 2026.
+\bibitem{ca1m} J. Lazarow, D. Griffiths, G. Kohavi, F. Crespo, and A. Dehghan, ``Cubify Anything: Scaling indoor 3D object detection,'' in \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2025.
+\bibitem{omni3d} G. Brazil, A. Kumar, J. Straub, N. Ravi, J. Johnson, and G. Gkioxari, ``Omni3D: A large benchmark and model for 3D object detection in the wild,'' in \emph{Proc. CVPR}, 2023.
+\bibitem{owlv2} M. Minderer, A. Gritsenko, and N. Houlsby, ``Scaling open-vocabulary object detection,'' in \emph{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~36, 2023.
+\bibitem{dinov3} O. Sim\'eoni \emph{et al.}, ``DINOv3,'' arXiv:2508.10104, 2025.
+\bibitem{da3} H. Lin \emph{et al.}, ``Depth Anything 3: Recovering the visual space from any views,'' arXiv:2511.10647, 2025.
+\bibitem{moge} R. Wang, S. Xu, C. Dai, J. Xiang, Y. Deng, X. Tong, and J. Yang, ``MoGe: Unlocking accurate monocular geometry estimation for open-domain images with optimal training supervision,'' in \emph{Proc. CVPR}, 2025.
+\bibitem{moge2} R. Wang \emph{et al.}, ``MoGe-2: Accurate monocular geometry with metric scale and sharp details,'' arXiv:2507.02546, 2025.
+\bibitem{moge3} L. Kong \emph{et al.}, ``Fine-detail monocular geometry estimation with self-guided sparse volumetric refinement,'' arXiv:2607.17967, 2026.
+\bibitem{unidepth} L. Piccinelli \emph{et al.}, ``UniDepth: Universal monocular metric depth estimation,'' in \emph{Proc. CVPR}, 2024.
+\bibitem{vggt} J. Wang, M. Chen, N. Karaev, A. Vedaldi, C. Rupprecht, and D. Novotny, ``VGGT: Visual geometry grounded transformer,'' in \emph{Proc. CVPR}, 2025.
+\bibitem{mapanything} N. Keetha \emph{et al.}, ``MapAnything: Universal feed-forward metric 3D reconstruction,'' arXiv:2509.13414, 2025.
+\bibitem{yoloworld} T. Cheng, L. Song, Y. Ge, W. Liu, X. Wang, and Y. Shan, ``YOLO-World: Real-time open-vocabulary object detection,'' in \emph{Proc. CVPR}, 2024.
+\bibitem{yoloe} A. Wang, L. Liu, H. Chen, Z. Lin, J. Han, and G. Ding, ``YOLOE: Real-time seeing anything,'' in \emph{Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)}, 2025.
+\bibitem{mast3rslam} R. Murai, E. Dexheimer, and A. J. Davison, ``MASt3R-SLAM: Real-time dense SLAM with 3D reconstruction priors,'' in \emph{Proc. CVPR}, 2025.
+\bibitem{geocalib} A. Veicht, P.-E. Sarlin, P. Lindenberger, and M. Pollefeys, ``GeoCalib: Learning single-image calibration with geometric optimization,'' in \emph{Proc. Eur. Conf. Comput. Vis. (ECCV)}, 2024.
+\bibitem{scannetpp} C. Yeshwanth, Y.-C. Liu, M. Nie{\ss}ner, and A. Dai, ``ScanNet++: A high-fidelity dataset of 3D indoor scenes,'' in \emph{Proc. ICCV}, 2023.
+\end{thebibliography}
+
+\end{document}

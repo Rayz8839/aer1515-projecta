@@ -70,10 +70,6 @@ def fig_gaps():
     ax.set_xlabel("mAP, per frame (IoU 0.05–0.5)")
     ax.set_xlim(0, 0.56)
     ax.grid(axis="y", visible=False)
-    g2d, gdep, ours = rows[0][1] - rows[1][1], rows[1][1] - rows[3][1], rows[2][1]
-    closed = (ours - rows[3][1]) / gdep
-    ax.set_title(f"2D-detection gap {g2d:.3f} | depth gap {gdep:.3f} | ours closes {closed:.0%} of the depth gap",
-                 fontsize=6.5, loc="left")
     save(fig, "fig_gaps")
 
 
@@ -187,7 +183,7 @@ def fig_size_filter():
 # --------------------------------------------------------------------------- 4. confidence threshold
 def fig_threshold():
     groups = [("no depth", "owl_rgb"), ("DA3-Nested + poses", "owl_da3nested"), ("LiDAR", "owl_rgbd")]
-    fig, axs = plt.subplots(1, 2, figsize=(3.6, 1.8))
+    fig, axs = plt.subplots(1, 2, figsize=(3.6, 1.9))
     for ax, (what, key, ylab) in zip(axs, [("mAP", lambda c: mAP(c), "mAP, per frame"),
                                            ("recall", lambda c: M(c)["all"]["recall"]["0.25"], "objects found (IoU 0.25)")]):
         x = np.arange(len(groups))
@@ -196,7 +192,7 @@ def fig_threshold():
             cols = [C["none"], C["ours"], C["lidar"]]
             b = ax.bar(x + (j - 0.5) * 0.38, v, 0.36, color=cols, alpha=alpha)
             ax.bar([0], [0], color=C["grey"], alpha=alpha, label=lab)
-            label_bars(ax, b, fmt="{:.2f}", dy=0.003, size=5)
+            label_bars(ax, b, fmt="{:.2f}", dy=0.003, size=4.3)
         ax.set_xticks(x, ["no\ndepth", "DA3-Nested\n+ poses", "LiDAR"], fontsize=5.5)
         ax.set_ylabel(ylab, fontsize=6)
         ax.set_ylim(0, ax.get_ylim()[1] * 1.25)
@@ -220,7 +216,7 @@ def fig_results():
     a.axvline(0.25, color=C["grey"], lw=0.8)
     a.set_xlabel("3D IoU threshold")
     a.set_ylabel("AP (per frame)")
-    a.set_ylim(0, 0.8)
+    a.set_ylim(0, 1.0)
     a.set_title("(a)", fontsize=7, loc="left")
     a.legend(fontsize=4.8, loc="upper right", handlelength=1.8, labelspacing=0.25)
     sizes = ["small", "medium", "large"]
@@ -228,7 +224,6 @@ def fig_results():
     w = 0.27
     for j, (k, lab, col) in enumerate(bars):
         bb = b.bar([i + (j - 1) * (w + 0.015) for i in range(3)], [mAP(k, size=s) for s in sizes], w, color=col, label=lab)
-        label_bars(b, bb, fmt="{:.2f}", dy=0.004, size=3.8)
     b.set_ylim(0, 0.46)
     b.set_xticks(range(3), ["small\n<0.01 m³", "medium", "large\n>0.1 m³"], fontsize=6)
     b.set_ylabel("mAP (per frame)")
@@ -277,9 +272,34 @@ def fig_distance():
         ax.set_xlabel("camera-to-object distance (m)", fontsize=6)
         ax.set_title(title, fontsize=6.5, loc="left")
     axs[0].set_ylabel("share of objects boxed\n(3D IoU ≥ 0.25 in that frame)", fontsize=6)
-    axs[1].legend(fontsize=4.8, loc="upper right")
-    fig.tight_layout(w_pad=0.6)
+    h, lab = axs[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="lower center", ncol=4, fontsize=5.3, bbox_to_anchor=(0.5, -0.02), handlelength=1.6)
+    fig.tight_layout(w_pad=0.6, rect=(0, 0.08, 1, 1))
     save(fig, "fig_distance")
+
+
+# --------------------------------------------------------------------------- 7c. every video
+def fig_per_video():
+    """Share of objects boxed (IoU >= 0.25, per frame) in each of the 10 videos, same YOLOE boxes on every bar."""
+    from collections import defaultdict
+    setups = [("owl_rgb_yoloe", "no depth", C["none"]), ("owl_da3nested_yoloe", "ours: DA3-Nested + poses", C["ours"]),
+              ("owl_rgbd_yoloe", "LiDAR", C["lidar"])]
+    hit = defaultdict(lambda: defaultdict(list))
+    for r in csv.DictReader(open(os.path.join(OUT, "object_stats.csv"))):
+        for cfg, _, _ in setups:
+            hit[r["seq"]][cfg].append(float(r[f"iou_{cfg}"]) >= 0.25)
+    seqs = sorted(hit, key=lambda s: np.mean(hit[s]["owl_rgbd_yoloe"]))
+    fig, ax = plt.subplots(figsize=(3.6, 1.8))
+    x = np.arange(len(seqs))
+    for j, (cfg, lab, col) in enumerate(setups):
+        ax.bar(x + (j - 1) * 0.27, [np.mean(hit[s][cfg]) for s in seqs], 0.26, color=col, label=lab)
+    ax.set_xticks(x, [s.split("-")[-1][-4:] for s in seqs], fontsize=5.5)
+    ax.set_xlabel("CA-1M validation video (last digits of its id)", fontsize=6)
+    ax.set_ylabel("share of objects boxed\n(3D IoU ≥ 0.25 in that frame)", fontsize=6)
+    ax.set_ylim(0, 0.75)
+    ax.grid(axis="x", visible=False)
+    ax.legend(fontsize=5.3, loc="upper left", ncol=3)
+    save(fig, "fig_per_video")
 
 
 # --------------------------------------------------------------------------- 7b. multi-view depth needs motion
@@ -363,3 +383,4 @@ if __name__ == "__main__":
     if os.path.exists(os.path.join(OUT, "object_stats.csv")):
         fig_distance()
         fig_depth_motion()
+        fig_per_video()

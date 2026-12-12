@@ -34,7 +34,8 @@ STYLE = {  # source -> (title, colour)
     "owl_rgbd": ("LiDAR depth", "#2a78d6"),
     "owl_da3metric": ("DA3 depth (ours)", "#6250d6"),
     "owl_da3nested": ("DA3-Nested + poses", "#6250d6"),
-    "owl_da3nested_yoloe": ("YOLOE + DA3-Nested (ours)", "#6250d6"),
+    "owl_da3nested_yoloe": ("Ours (DA3-Nested)", "#6250d6"),
+    "owl_rgbd_yoloe": ("LiDAR depth", "#2a78d6"),
     "owl_rgb": ("No depth", "#eb6834"),
     "owl_rgb_yoloe": ("YOLOE, no depth", "#eb6834"),
     "gt": ("True 3D boxes", "#1baf7a"),
@@ -68,6 +69,7 @@ def main():
     ap.add_argument("--seq", default="ca1m-val-42897552")
     ap.add_argument("--frame", type=int, default=125, help="frame index, same as boxer_viz_<frame>.jpg")
     ap.add_argument("--panels", nargs="+", default=["owl_rgbd", "owl_da3metric", "owl_rgb", "gt"])
+    ap.add_argument("--time", type=int, default=None, help="pick the frame by its timestamp (time_ns) instead")
     ap.add_argument("--depth_row", default=None, help="add LiDAR vs results/depth/<name> depth maps + error")
     ap.add_argument("--out", default="paper/fig_qualitative", help="path under results/report/, no extension")
     args = ap.parse_args()
@@ -75,6 +77,8 @@ def main():
     preds = [k for k in args.panels if k != "gt"]
 
     loader = CALoader(args.seq, start_frame=1, skip_frames=1, max_frames=99999, resize=None)
+    if args.time is not None:
+        args.frame = loader.image_tags.index(str(args.time))
     d = loader.load(args.frame)
     img = (d["img0"][0].permute(1, 2, 0).numpy() * 255).astype(np.uint8)
     cam, T_wr, t = d["cam0"], d["T_world_rig0"], int(d["time_ns0"])
