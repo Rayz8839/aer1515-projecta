@@ -39,6 +39,11 @@ STYLE = {  # source -> (title, colour)
     "owl_rgb_yoloe": ("YOLOE, no depth", "#eb6834"),
     "gt": ("True 3D boxes", "#1baf7a"),
 }
+DEPTH_NAMES = {  # results/depth/<name> -> name printed in the figure
+    "da3nested": "DA3-Nested", "da3metric": "DA3-Metric", "da3small": "DA3-Small",
+    "moge2s": "MoGe-2 ViT-S", "moge3g": "MoGe-3 ViT-G",
+}
+FS = 8.5  # title font size; the figure is printed at full page width (7.16 in)
 
 
 def rgb255(h):
@@ -85,8 +90,8 @@ def main():
     fwd = T_wc.R.numpy().reshape(3, 3)[:, 2]
 
     nrow = 3 if args.depth_row else 2
-    fig, axes = plt.subplots(nrow, len(PANELS), figsize=(7.16, 3.9 if nrow == 2 else 5.4),
-                             gridspec_kw={"height_ratios": [0.62, 1.0, 0.62][:nrow]})
+    fig, axes = plt.subplots(nrow, len(PANELS), figsize=(7.16, 4.4 if nrow == 2 else 6.2),
+                             gridspec_kw={"height_ratios": [1.0, 0.85, 1.0][:nrow]})
     gt_fp = footprints(sets["gt"])
     allpts = np.concatenate(gt_fp + [fp for c in preds for fp in footprints(sets[c])]
                             + [cpos[None, :2]])
@@ -95,11 +100,11 @@ def main():
     for k, (src, title, col) in enumerate(PANELS):
         o = sets[src]
         viz = np.ascontiguousarray(img.copy())
-        draw_bb3s(viz, T_wr, cam, o, draw_label=True, colors=[rgb255(col)] * len(o),
+        draw_bb3s(viz, T_wr, cam, o, draw_label=False, colors=[rgb255(col)] * len(o),
                   thickness=2, text_sz=0.9)
         ax = axes[0, k]
         ax.imshow(viz)
-        ax.set_title(f"{title} ({len(o)} boxes)", fontsize=6.8, loc="left")
+        ax.set_title(f"{title}\n({len(o)} boxes)", fontsize=FS, loc="left")
         ax.axis("off")
 
         ax = axes[1, k]
@@ -117,10 +122,10 @@ def main():
         ax.set_xlim(lo[0], hi[0])
         ax.set_ylim(lo[1], hi[1])
         ax.set_aspect("equal")
-        ax.tick_params(labelsize=6)
+        ax.tick_params(labelsize=7)
         ax.grid(color="#e4e3df", lw=0.5)
         if k == 0:
-            ax.set_ylabel("metres, seen from above", fontsize=6.5)
+            ax.set_ylabel("metres, seen from above", fontsize=FS)
     if args.depth_row:
         draw_depth_row(axes[2], loader, args.frame, args.seq, args.depth_row, img)
     fig.tight_layout(pad=0.3, w_pad=0.4, h_pad=0.6)
@@ -141,22 +146,23 @@ def draw_depth_row(axs, loader, frame, seq, name, img):
     m = (lid > 0) & (pr > 0)
     err = np.where(m, (pr - lid) / np.maximum(lid, 1e-6), np.nan)
     vmax = np.percentile(lid[lid > 0], 98)
+    nice = DEPTH_NAMES.get(name, name)
     panels = [(img, None, "Camera image"), (lid, "viridis", "LiDAR depth"),
-              (pr, "viridis", f"{name} depth"), (err, "RdBu_r", f"{name} error (red = too far)")]
+              (pr, "viridis", f"{nice} depth"), (err, "RdBu_r", "")]
     for ax, (im, cm, title) in zip(axs, panels):
         if cm is None:
             ax.imshow(im)
         elif cm == "RdBu_r":
             h = ax.imshow(im, cmap=cm, vmin=-0.3, vmax=0.3)
             cb = plt.colorbar(h, ax=ax, fraction=0.046, pad=0.02, format=lambda x, _: f"{x:+.0%}")
-            cb.ax.tick_params(labelsize=5)
+            cb.ax.tick_params(labelsize=6.5)
         else:
             ax.imshow(im, cmap=cm, vmin=0, vmax=vmax)
-        ax.set_title(title, fontsize=6.8, loc="left")
+        ax.set_title(title, fontsize=FS, loc="left")
         ax.axis("off")
     rel = np.abs(err[m])
-    axs[-1].set_title(f"{name} error, median {np.median(rel):.0%}, scale x{np.median(pr[m] / lid[m]):.2f}",
-                      fontsize=6.8, loc="left")
+    axs[-1].set_title(f"{nice} error vs LiDAR\n(median {np.median(rel):.0%}, "
+                      f"scale \u00d7{np.median(pr[m] / lid[m]):.2f}, red = too far)", fontsize=FS, loc="left")
     for ax in axs[len(panels):]:
         ax.axis("off")
 
